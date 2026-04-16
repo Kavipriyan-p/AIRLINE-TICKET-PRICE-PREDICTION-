@@ -1,0 +1,92 @@
+{% extends "base.html" %}
+{% block title %}Dashboard{% endblock %}
+
+{% block content %}
+<div class="container pt-5 mt-5">
+    <div class="row mb-5">
+        <div class="col-12 text-center fade-in">
+            <h2 class="fw-bold">Exploratory Data Analysis & Metrics</h2>
+            <p class="text-muted">Analyze underlying trends in the dataset and evaluate our model's performance.</p>
+        </div>
+    </div>
+
+    {% if metrics %}
+    <!-- Metrics Cards -->
+    <div class="row g-4 mb-5 fade-in delay-1">
+        <h4 class="mb-3">Model Performance (Random Forest Focus)</h4>
+        
+        <div class="col-md-3">
+            <div class="glass-card text-center p-4 h-100">
+                <h5 class="text-muted mb-2">R² Score</h5>
+                <h2 class="text-gradient fw-bold">{{ metrics.random_forest.R2 }}</h2>
+                <p class="small text-muted m-0">Variance Explained</p>
+            </div>
+        </div>
+        
+        <div class="col-md-3">
+            <div class="glass-card text-center p-4 h-100">
+                <h5 class="text-muted mb-2">RMSE</h5>
+                <h2 class="text-white fw-bold">₹{{ metrics.random_forest.RMSE }}</h2>
+                <p class="small text-muted m-0">Root Mean Squared Error</p>
+            </div>
+        </div>
+        
+        <div class="col-md-3">
+            <div class="glass-card text-center p-4 h-100">
+                <h5 class="text-muted mb-2">MAE</h5>
+                <h2 class="text-white fw-bold">₹{{ metrics.random_forest.MAE }}</h2>
+                <p class="small text-muted m-0">Mean Absolute Error</p>
+            </div>
+        </div>
+        
+        <div class="col-md-3">
+            <div class="glass-card text-center p-4 h-100 bg-highlight">
+                <h5 class="mb-2">Linear Reg R²</h5>
+                <h2 class="fw-bold">{{ metrics.linear.R2 }}</h2>
+                <p class="small m-0 opacity-75">Baseline Comparison</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Visualizations -->
+    <div class="row g-4 mb-5 fade-in delay-2">
+        <div class="col-lg-6">
+            <div class="glass-card p-4">
+                <h5 class="mb-3">Ticket Price Distribution</h5>
+                <img src="{{ url_for('static', filename='visualizations/price_dist.png') }}" class="img-fluid rounded w-100 vis-img" alt="Price Distribution">
+            </div>
+        </div>
+        
+        <div class="col-lg-6">
+            <div class="glass-card p-4">
+                <h5 class="mb-3">Feature Importances (RF)</h5>
+                <img src="{{ url_for('static', filename='visualizations/feature_importance.png') }}" class="img-fluid rounded w-100 vis-img" alt="Feature Importance">
+            </div>
+        </div>
+
+        <div class="col-lg-12">
+            <div class="glass-card p-4">
+                <h5 class="mb-3">Airline vs Price (Boxplot)</h5>
+                <img src="{{ url_for('static', filename='visualizations/airline_vs_price.png') }}" class="img-fluid rounded w-100 vis-img" alt="Airline vs Price">
+            </div>
+        </div>
+        
+        <div class="col-lg-12">
+            <div class="glass-card p-4">
+                <h5 class="mb-3">Total Stops vs Price</h5>
+                <img src="{{ url_for('static', filename='visualizations/stops_vs_price.png') }}" class="img-fluid rounded w-100 vis-img" style="max-height: 400px; object-fit: contain" alt="Stops vs Price">
+            </div>
+        </div>
+    </div>
+    
+    {% else %}
+    <div class="row">
+        <div class="col-12 text-center p-5 glass-card fade-in">
+            <h4 class="text-muted">No Dashboard Data Available</h4>
+            <p>Please upload a dataset and train the model first to view EDA metrics and charts.</p>
+            <a href="{{ url_for('upload') }}" class="btn btn-primary mt-3 btn-glow">Go to Upload</a>
+        </div>
+    </div>
+    {% endif %}
+</div>
+{% endblock %}

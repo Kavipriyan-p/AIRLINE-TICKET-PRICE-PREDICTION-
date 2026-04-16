@@ -1,0 +1,102 @@
+{% extends "base.html" %}
+{% block title %}Predict Price{% endblock %}
+
+{% block content %}
+<div class="container pt-5 mt-5 mb-5 fade-in">
+    <div class="row align-items-center">
+        <!-- Prediction Form -->
+        <div class="col-lg-7 mb-4 mb-lg-0">
+            <div class="glass-card p-5">
+                <h3 class="fw-bold mb-4">Flight Fare Estimator</h3>
+                
+                <form id="predictForm">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label class="form-label form-label-sm">Airline</label>
+                            <select class="form-select dark-select" id="airline" required>
+                                <option value="" disabled selected>Select Airline</option>
+                                <option value="IndiGo">IndiGo</option>
+                                <option value="Air India">Air India</option>
+                                <option value="Jet Airways">Jet Airways</option>
+                                <option value="SpiceJet">SpiceJet</option>
+                                <option value="Multiple carriers">Multiple carriers</option>
+                                <option value="GoAir">GoAir</option>
+                                <option value="Vistara">Vistara</option>
+                                <option value="Air Asia">Air Asia</option>
+                            </select>
+                        </div>
+                        
+                        <div class="col-md-6">
+                            <label class="form-label form-label-sm">Date of Journey</label>
+                            <input type="date" class="form-control dark-input" id="date" required>
+                        </div>
+                        
+                        <div class="col-md-6">
+                            <label class="form-label form-label-sm">Source</label>
+                            <select class="form-select dark-select" id="source" required>
+                                <option value="" disabled selected>Select Source</option>
+                                <option value="Bangalore">Bangalore</option>
+                                <option value="Kolkata">Kolkata</option>
+                                <option value="Delhi">Delhi</option>
+                                <option value="Chennai">Chennai</option>
+                                <option value="Mumbai">Mumbai</option>
+                            </select>
+                        </div>
+                        
+                        <div class="col-md-6">
+                            <label class="form-label form-label-sm">Destination</label>
+                            <select class="form-select dark-select" id="destination" required>
+                                <option value="" disabled selected>Select Destination</option>
+                                <option value="New Delhi">New Delhi</option>
+                                <option value="Bangalore">Bangalore</option>
+                                <option value="Cochin">Cochin</option>
+                                <option value="Kolkata">Kolkata</option>
+                                <option value="Delhi">Delhi</option>
+                                <option value="Hyderabad">Hyderabad</option>
+                            </select>
+                        </div>
+                        
+                        <div class="col-md-4">
+                            <label class="form-label form-label-sm">Departure Time</label>
+                            <input type="time" class="form-control dark-input" id="dep_time" required>
+                        </div>
+                        
+                        <div class="col-md-4">
+                            <label class="form-label form-label-sm">Duration (Minutes)</label>
+                            <input type="number" class="form-control dark-input" id="duration" placeholder="e.g. 150" min="45" max="3000" required>
+                        </div>
+                        
+                        <div class="col-md-4">
+                            <label class="form-label form-label-sm">Total Stops</label>
+                            <select class="form-select dark-select" id="stops" required>
+                                <option value="0">Non-Stop</option>
+                                <option value="1">1 Stop</option>
+                                <option value="2">2 Stops</option>
+                                <option value="3">3 Stops</option>
+                                <option value="4">4 Stops</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-lg w-100 mt-4 btn-glow">Predict Ticket Price</button>
+                </form>
+            </div>
+        </div>
+        
+        <!-- Output Section -->
+        <div class="col-lg-5">
+            <div class="prediction-result-card text-center p-5 d-flex flex-column justify-content-center h-100 position-relative overflow-hidden" id="resultCard">
+                <div class="result-content position-relative z-1">
+                    <p class="text-muted text-uppercase letter-spacing-1 mb-2">Estimated Fare</p>
+                    <h1 class="display-3 fw-bold text-white mb-0" id="priceOutput">₹ --</h1>
+                    <p class="text-success mt-3 mb-0" id="confidenceMsg" style="display: none;">
+                        <i class="bi bi-shield-check me-1"></i> Based on Random Forest Regressor
+                    </p>
+                </div>
+                <!-- Interactive bg effects -->
+                <div class="result-glow"></div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

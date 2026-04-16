@@ -1,0 +1,2001 @@
+Airline,Date_of_Journey,Source,Destination,Route,Dep_Time,Arrival_Time,Duration,Total_Stops,Additional_Info,Price
+Jet Airways,11/08/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,01:30,17:47,16h 17m,2 stops,No info,22558
+Multiple carriers,21/07/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,07:45,08:58,1h 13m,non-stop,No info,4733
+Multiple carriers,11/10/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,22:30,00:53,26h 23m,3 stops,No info,32558
+Multiple carriers,01/08/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,23:00,00:39,1h 39m,non-stop,No info,2964
+SpiceJet,29/09/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,15:00,23:19,8h 19m,1 stop,No info,8461
+SpiceJet,05/12/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,10:30,12:26,1h 56m,non-stop,No info,1500
+Air India,14/08/2023,Chennai,Delhi,SYNTHETIC_ROUTE,10:00,14:37,4h 37m,1 stop,No info,6768
+Air India,20/10/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,15:00,06:02,15h 2m,2 stops,No info,12622
+Air India,22/09/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,09:30,09:13,23h 43m,3 stops,No info,21973
+Air Asia,21/02/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,13:15,02:50,13h 35m,2 stops,No info,10039
+Air Asia,22/11/2023,Chennai,Cochin,SYNTHETIC_ROUTE,05:15,20:59,15h 44m,2 stops,No info,10364
+Air Asia,18/10/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,11:45,17:14,29h 29m,3 stops,No info,21177
+Jet Airways,24/09/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,15:15,13:30,22h 15m,3 stops,No info,28280
+IndiGo,31/07/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,15:15,18:09,2h 54m,non-stop,No info,5152
+SpiceJet,02/07/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,19:30,08:23,12h 53m,2 stops,No info,9410
+GoAir,22/03/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,03:30,06:15,2h 45m,non-stop,No info,2331
+Vistara,11/12/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,09:30,18:17,8h 47m,1 stop,No info,10893
+Air India,10/06/2023,Chennai,Cochin,SYNTHETIC_ROUTE,13:15,15:41,26h 26m,3 stops,No info,20875
+Jet Airways,04/08/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,11:00,17:06,6h 6m,1 stop,No info,11722
+IndiGo,12/07/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,23:30,07:53,8h 23m,1 stop,No info,6482
+GoAir,15/03/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,08:45,10:30,1h 45m,non-stop,No info,2151
+Vistara,03/08/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,23:00,07:27,8h 27m,1 stop,No info,13174
+Vistara,29/11/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,10:15,21:59,11h 44m,2 stops,No info,15654
+IndiGo,01/05/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,10:45,16:16,5h 31m,1 stop,No info,3994
+SpiceJet,19/10/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,21:15,04:23,7h 8m,1 stop,No info,8008
+SpiceJet,17/05/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,02:30,14:27,11h 57m,2 stops,No info,9158
+SpiceJet,01/04/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,05:30,16:53,11h 23m,2 stops,No info,10654
+GoAir,02/10/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,02:30,22:40,20h 10m,3 stops,No info,15588
+IndiGo,19/11/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,04:30,07:13,2h 43m,non-stop,No info,3127
+GoAir,20/11/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,21:15,12:49,15h 34m,2 stops,No info,11905
+IndiGo,05/03/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,13:45,08:20,18h 35m,2 stops,No info,12983
+Vistara,02/01/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,15:00,20:14,5h 14m,1 stop,No info,8964
+Jet Airways,28/01/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,17:15,18:20,1h 5m,non-stop,No info,5732
+Multiple carriers,04/06/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,05:45,12:10,6h 25m,1 stop,No info,12358
+Air Asia,27/10/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,05:00,21:12,16h 12m,2 stops,No info,11450
+Jet Airways,04/11/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,23:15,00:45,25h 30m,3 stops,No info,30924
+Air Asia,02/07/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,11:00,07:59,20h 59m,3 stops,No info,14750
+Jet Airways,17/09/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,09:00,11:48,2h 48m,non-stop,No info,6844
+Vistara,12/07/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,10:45,12:38,1h 53m,non-stop,No info,4491
+SpiceJet,21/12/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,23:00,00:24,1h 24m,non-stop,No info,2724
+Air India,13/01/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,11:00,23:37,12h 37m,2 stops,No info,13507
+Multiple carriers,08/11/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,06:30,23:57,17h 27m,2 stops,No info,22321
+Multiple carriers,02/07/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,03:15,16:50,13h 35m,2 stops,No info,18848
+SpiceJet,14/10/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,03:45,16:25,12h 40m,2 stops,No info,11974
+Multiple carriers,21/06/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,22:45,03:33,4h 48m,1 stop,No info,10707
+Air Asia,20/03/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,08:00,13:35,29h 35m,3 stops,No info,18371
+Air India,07/10/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,17:30,19:18,1h 48m,non-stop,No info,2418
+Air Asia,22/07/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,10:00,14:11,28h 11m,3 stops,No info,17826
+Air Asia,11/12/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,10:15,13:32,27h 17m,3 stops,No info,17655
+IndiGo,14/02/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,00:15,19:17,19h 2m,2 stops,No info,12543
+GoAir,03/10/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,01:45,03:48,2h 3m,non-stop,No info,2467
+Multiple carriers,16/03/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,19:00,15:29,20h 29m,3 stops,No info,28180
+Vistara,19/08/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,23:30,00:08,24h 38m,3 stops,No info,31971
+Air India,01/10/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,18:15,04:13,9h 58m,1 stop,No info,10574
+Air Asia,27/12/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,09:45,18:15,8h 30m,1 stop,No info,8840
+Vistara,31/12/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,13:00,20:56,7h 56m,1 stop,No info,11562
+Air India,03/01/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,15:15,21:05,29h 50m,3 stops,No info,23901
+IndiGo,31/08/2023,Chennai,Delhi,SYNTHETIC_ROUTE,17:15,22:50,5h 35m,1 stop,No info,6671
+Air Asia,28/03/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,09:30,10:54,1h 24m,non-stop,No info,1500
+Jet Airways,09/06/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,22:00,15:09,17h 9m,2 stops,No info,22723
+GoAir,16/02/2023,Delhi,Cochin,SYNTHETIC_ROUTE,07:00,17:26,10h 26m,2 stops,No info,10142
+Multiple carriers,06/11/2023,Delhi,Cochin,SYNTHETIC_ROUTE,17:30,02:09,8h 39m,1 stop,No info,12998
+IndiGo,24/07/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,15:45,17:42,1h 57m,non-stop,No info,1500
+SpiceJet,12/09/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,16:00,18:27,26h 27m,3 stops,No info,20211
+GoAir,23/02/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,17:15,03:49,10h 34m,2 stops,No info,10414
+GoAir,06/03/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,17:45,22:12,4h 27m,1 stop,No info,5656
+Jet Airways,27/06/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,08:45,10:52,2h 7m,non-stop,No info,5261
+IndiGo,17/10/2023,Chennai,Cochin,SYNTHETIC_ROUTE,12:30,18:42,6h 12m,1 stop,No info,5172
+Air Asia,24/02/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,09:00,00:28,15h 28m,2 stops,No info,12316
+GoAir,28/09/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,23:45,00:59,1h 14m,non-stop,No info,2382
+SpiceJet,10/07/2023,Delhi,Cochin,SYNTHETIC_ROUTE,05:00,06:57,1h 57m,non-stop,No info,1669
+Air India,05/04/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,17:45,19:06,1h 21m,non-stop,No info,4967
+Jet Airways,02/04/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,15:45,20:46,29h 1m,3 stops,No info,32710
+Air India,04/04/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,21:00,22:19,1h 19m,non-stop,No info,2990
+Vistara,20/05/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,08:45,11:11,2h 26m,non-stop,No info,3811
+Air Asia,03/03/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,16:45,18:35,1h 50m,non-stop,No info,4926
+Vistara,26/09/2023,Chennai,Cochin,SYNTHETIC_ROUTE,06:45,08:45,2h 0m,non-stop,No info,5400
+IndiGo,24/03/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,19:00,21:32,2h 32m,non-stop,No info,4664
+Air Asia,25/03/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,17:30,08:26,14h 56m,2 stops,No info,13628
+Air India,17/10/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,03:30,10:56,7h 26m,1 stop,No info,7133
+Air Asia,23/06/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,02:45,09:51,7h 6m,1 stop,No info,7270
+Air Asia,11/08/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,14:45,01:19,10h 34m,2 stops,No info,11370
+Air India,16/03/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,10:00,11:08,1h 8m,non-stop,No info,1500
+SpiceJet,25/09/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,12:00,13:46,1h 46m,non-stop,No info,4778
+IndiGo,19/08/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,19:15,03:15,8h 0m,1 stop,No info,6138
+Jet Airways,24/09/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,13:45,04:32,14h 47m,2 stops,No info,21312
+SpiceJet,19/06/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,01:15,14:31,13h 16m,2 stops,No info,9883
+Multiple carriers,21/12/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,10:00,12:31,2h 31m,non-stop,No info,4608
+Air Asia,27/10/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,07:00,04:13,21h 13m,3 stops,No info,15614
+IndiGo,13/01/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,12:30,13:59,1h 29m,non-stop,No info,1500
+GoAir,26/01/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,21:45,17:07,19h 22m,2 stops,No info,15005
+Multiple carriers,01/06/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,16:30,00:49,8h 19m,1 stop,No info,12677
+Air Asia,12/10/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,09:00,23:07,14h 7m,2 stops,No info,10665
+Jet Airways,20/12/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,19:00,20:46,1h 46m,non-stop,No info,3931
+Air Asia,07/08/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,07:15,02:25,19h 10m,2 stops,No info,15468
+IndiGo,11/12/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,01:30,17:26,15h 56m,2 stops,No info,12679
+Multiple carriers,18/08/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,11:45,15:40,3h 55m,1 stop,No info,10654
+IndiGo,13/03/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,02:30,15:29,12h 59m,2 stops,No info,11687
+Air Asia,09/08/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,02:45,04:45,2h 0m,non-stop,No info,4924
+Air India,20/11/2023,Delhi,Cochin,SYNTHETIC_ROUTE,08:15,15:22,7h 7m,1 stop,No info,8039
+Air India,05/07/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,21:45,09:47,12h 2m,2 stops,No info,10737
+SpiceJet,17/10/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,19:45,17:02,21h 17m,3 stops,No info,16254
+Multiple carriers,09/12/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,22:30,08:08,9h 38m,1 stop,No info,14700
+Multiple carriers,12/11/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,15:00,16:17,1h 17m,non-stop,No info,3659
+Jet Airways,30/10/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,13:00,09:40,20h 40m,3 stops,No info,26685
+Jet Airways,10/04/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,23:15,03:11,27h 56m,3 stops,No info,31875
+Multiple carriers,30/08/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,08:00,21:11,13h 11m,2 stops,No info,17533
+Jet Airways,23/10/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,14:00,18:41,4h 41m,1 stop,No info,10828
+Vistara,23/07/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,07:15,09:38,2h 23m,non-stop,No info,7131
+SpiceJet,06/01/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,05:15,08:00,2h 45m,non-stop,No info,4438
+SpiceJet,08/08/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,17:45,19:06,1h 21m,non-stop,No info,3440
+SpiceJet,03/04/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,23:45,02:44,2h 59m,non-stop,No info,5465
+Jet Airways,06/01/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,01:30,02:48,1h 18m,non-stop,No info,2825
+SpiceJet,08/10/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,14:15,15:51,25h 36m,3 stops,No info,18881
+Air India,29/11/2023,Delhi,Cochin,SYNTHETIC_ROUTE,08:15,16:22,8h 7m,1 stop,No info,9948
+Air India,07/08/2023,Chennai,Cochin,SYNTHETIC_ROUTE,03:15,05:58,2h 43m,non-stop,No info,5463
+Jet Airways,22/05/2023,Chennai,Cochin,SYNTHETIC_ROUTE,08:00,09:29,1h 29m,non-stop,No info,3832
+Multiple carriers,27/04/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,07:30,13:09,5h 39m,1 stop,No info,9515
+Multiple carriers,15/07/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,07:15,14:58,7h 43m,1 stop,No info,13162
+GoAir,08/11/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,13:45,05:52,16h 7m,2 stops,No info,11668
+Jet Airways,25/06/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,12:00,16:57,4h 57m,1 stop,No info,7791
+Jet Airways,20/07/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,14:30,00:23,9h 53m,1 stop,No info,14524
+Air Asia,29/05/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,23:00,01:46,2h 46m,non-stop,No info,4820
+IndiGo,25/03/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,05:45,01:01,19h 16m,2 stops,No info,15245
+Vistara,20/03/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,01:00,08:13,7h 13m,1 stop,No info,10183
+Jet Airways,14/02/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,16:00,23:31,7h 31m,1 stop,No info,11753
+GoAir,22/09/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,08:45,03:26,18h 41m,2 stops,No info,13680
+Vistara,05/05/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,08:15,23:24,15h 9m,2 stops,No info,19403
+Multiple carriers,23/06/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,01:00,08:50,7h 50m,1 stop,No info,13920
+IndiGo,23/09/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,09:45,15:42,29h 57m,3 stops,No info,21188
+Air Asia,11/02/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,22:30,00:40,2h 10m,non-stop,No info,2440
+IndiGo,02/06/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,13:45,11:40,21h 55m,3 stops,No info,14250
+SpiceJet,16/06/2023,Delhi,Cochin,SYNTHETIC_ROUTE,13:15,03:47,14h 32m,2 stops,No info,10755
+Jet Airways,15/04/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,04:30,19:43,15h 13m,2 stops,No info,19489
+Vistara,15/07/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,08:30,13:12,4h 42m,1 stop,No info,9566
+Multiple carriers,04/02/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,01:00,08:40,7h 40m,1 stop,No info,12030
+Multiple carriers,21/06/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,05:00,00:13,19h 13m,2 stops,No info,25440
+Vistara,05/12/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,19:30,23:03,27h 33m,3 stops,No info,33520
+Air Asia,19/09/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,02:15,12:10,9h 55m,1 stop,No info,9877
+Multiple carriers,17/03/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,04:00,05:46,1h 46m,non-stop,No info,5301
+Vistara,09/05/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,06:45,16:49,10h 4m,2 stops,No info,14253
+GoAir,30/01/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,09:45,21:28,11h 43m,2 stops,No info,11205
+IndiGo,08/04/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,20:00,04:01,8h 1m,1 stop,No info,8499
+Jet Airways,24/05/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,12:00,01:35,13h 35m,2 stops,No info,17085
+IndiGo,31/10/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,14:30,19:51,29h 21m,3 stops,No info,18435
+IndiGo,24/09/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,11:45,14:02,2h 17m,non-stop,No info,2035
+GoAir,17/09/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,08:30,11:39,3h 9m,1 stop,No info,4752
+GoAir,24/06/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,10:45,08:27,21h 42m,3 stops,No info,16080
+Air India,13/08/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,02:45,02:55,24h 10m,3 stops,No info,23114
+SpiceJet,08/08/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,17:30,22:40,29h 10m,3 stops,No info,18413
+Air Asia,21/08/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,03:30,00:15,20h 45m,3 stops,No info,17073
+Jet Airways,31/07/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,12:30,05:17,16h 47m,2 stops,No info,21509
+IndiGo,30/09/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,10:15,22:37,12h 22m,2 stops,No info,9807
+Vistara,03/02/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,02:30,20:18,17h 48m,2 stops,No info,24295
+GoAir,20/04/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,08:00,17:48,9h 48m,1 stop,No info,7134
+Multiple carriers,13/01/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,16:00,17:18,1h 18m,non-stop,No info,4343
+Multiple carriers,28/08/2023,Chennai,Cochin,SYNTHETIC_ROUTE,19:15,16:20,21h 5m,3 stops,No info,28471
+SpiceJet,10/04/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,23:30,10:26,10h 56m,2 stops,No info,10569
+Multiple carriers,11/01/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,12:00,13:19,1h 19m,non-stop,No info,4694
+SpiceJet,16/01/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,04:00,20:54,16h 54m,2 stops,No info,13469
+Air Asia,16/11/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,18:45,20:11,1h 26m,non-stop,No info,4688
+Jet Airways,09/07/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,04:45,07:36,2h 51m,non-stop,No info,3985
+IndiGo,11/03/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,00:00,15:08,15h 8m,2 stops,No info,13175
+Air Asia,11/06/2023,Chennai,Delhi,SYNTHETIC_ROUTE,04:45,23:39,18h 54m,2 stops,No info,12138
+IndiGo,03/02/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,01:30,02:24,24h 54m,3 stops,No info,18049
+SpiceJet,14/02/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,20:15,13:45,17h 30m,2 stops,No info,14206
+Jet Airways,17/12/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,20:15,15:44,19h 29m,2 stops,No info,25126
+GoAir,29/06/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,19:45,21:05,1h 20m,non-stop,No info,1500
+Vistara,18/04/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,07:00,10:43,3h 43m,1 stop,No info,7896
+IndiGo,15/07/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,11:15,18:08,6h 53m,1 stop,No info,6522
+SpiceJet,11/11/2023,Delhi,Cochin,SYNTHETIC_ROUTE,06:30,18:10,11h 40m,2 stops,No info,10512
+SpiceJet,29/09/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,22:15,02:24,28h 9m,3 stops,No info,18487
+SpiceJet,04/06/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,06:00,02:07,20h 7m,3 stops,No info,16755
+Air Asia,29/11/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,23:15,23:54,24h 39m,3 stops,No info,18182
+SpiceJet,17/04/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,07:45,12:51,5h 6m,1 stop,No info,7237
+SpiceJet,12/09/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,04:30,06:35,2h 5m,non-stop,No info,4333
+SpiceJet,08/10/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,00:30,02:26,25h 56m,3 stops,No info,16360
+SpiceJet,06/12/2023,Chennai,Delhi,SYNTHETIC_ROUTE,01:30,15:42,14h 12m,2 stops,No info,11932
+Air Asia,03/04/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,07:15,12:43,5h 28m,1 stop,No info,4926
+GoAir,11/06/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,18:00,13:08,19h 8m,2 stops,No info,15297
+GoAir,09/07/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,12:45,20:26,7h 41m,1 stop,No info,8511
+GoAir,20/03/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,05:00,07:08,2h 8m,non-stop,No info,3446
+SpiceJet,06/11/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,21:00,18:01,21h 1m,3 stops,No info,15932
+IndiGo,12/04/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,07:00,11:38,4h 38m,1 stop,No info,4232
+Vistara,19/09/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,10:30,11:38,1h 8m,non-stop,No info,2557
+SpiceJet,09/05/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,05:30,08:22,2h 52m,non-stop,No info,1884
+Vistara,13/06/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,05:15,14:26,9h 11m,1 stop,No info,15049
+Multiple carriers,05/05/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,06:15,09:03,2h 48m,non-stop,No info,4842
+Air India,09/06/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,16:45,22:32,29h 47m,3 stops,No info,24431
+Air Asia,11/08/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,07:45,07:52,24h 7m,3 stops,No info,19132
+Air Asia,27/09/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,21:30,00:59,27h 29m,3 stops,No info,19815
+Air India,06/07/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,12:45,01:29,12h 44m,2 stops,No info,13258
+Multiple carriers,11/01/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,05:15,07:31,26h 16m,3 stops,No info,29887
+Air Asia,27/05/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,05:00,01:20,20h 20m,3 stops,No info,14912
+Air Asia,01/08/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,18:00,22:18,28h 18m,3 stops,No info,19116
+GoAir,02/07/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,21:15,14:51,17h 36m,2 stops,No info,14839
+Multiple carriers,19/09/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,22:45,01:17,2h 32m,non-stop,No info,3868
+SpiceJet,26/01/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,23:45,11:03,11h 18m,2 stops,No info,9583
+Air Asia,26/03/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,23:15,00:23,25h 8m,3 stops,No info,17300
+SpiceJet,08/11/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,08:30,09:43,1h 13m,non-stop,No info,4192
+Air Asia,04/01/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,19:15,14:28,19h 13m,2 stops,No info,14999
+IndiGo,08/02/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,23:30,02:30,3h 0m,non-stop,No info,3451
+IndiGo,12/08/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,09:00,22:56,13h 56m,2 stops,No info,12046
+GoAir,27/07/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,22:15,12:59,14h 44m,2 stops,No info,10710
+Jet Airways,13/10/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,10:30,12:26,1h 56m,non-stop,No info,3577
+IndiGo,30/03/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,04:00,06:14,2h 14m,non-stop,No info,4876
+Air India,05/11/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,14:45,15:32,24h 47m,3 stops,No info,20729
+Multiple carriers,29/05/2023,Chennai,Cochin,SYNTHETIC_ROUTE,06:45,05:25,22h 40m,3 stops,No info,28674
+SpiceJet,25/12/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,11:00,13:34,2h 34m,non-stop,No info,1500
+Air Asia,02/09/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,18:15,19:30,25h 15m,3 stops,No info,18048
+Multiple carriers,19/08/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,23:15,02:14,2h 59m,non-stop,No info,7349
+SpiceJet,17/06/2023,Chennai,Cochin,SYNTHETIC_ROUTE,05:00,14:02,9h 2m,1 stop,No info,6838
+SpiceJet,09/01/2023,Delhi,Cochin,SYNTHETIC_ROUTE,17:15,06:42,13h 27m,2 stops,No info,12711
+SpiceJet,14/06/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,18:15,09:13,14h 58m,2 stops,No info,11554
+Air Asia,09/01/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,23:30,01:58,2h 28m,non-stop,No info,2982
+IndiGo,01/11/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,22:00,05:07,7h 7m,1 stop,No info,5537
+IndiGo,01/11/2023,Chennai,Delhi,SYNTHETIC_ROUTE,10:45,16:49,6h 4m,1 stop,No info,7655
+Air Asia,19/07/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,09:15,00:04,14h 49m,2 stops,No info,11429
+Jet Airways,19/04/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,05:30,06:47,25h 17m,3 stops,No info,32462
+Air Asia,10/05/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,17:00,19:39,2h 39m,non-stop,No info,2221
+IndiGo,14/09/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,13:30,16:00,2h 30m,non-stop,No info,4046
+Air Asia,23/08/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,15:15,08:30,17h 15m,2 stops,No info,10827
+Multiple carriers,21/06/2023,Chennai,Delhi,SYNTHETIC_ROUTE,14:30,17:26,2h 56m,non-stop,No info,7014
+Multiple carriers,28/04/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,01:15,04:49,3h 34m,1 stop,No info,7579
+IndiGo,13/12/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,16:00,19:45,3h 45m,1 stop,No info,4450
+SpiceJet,09/05/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,17:30,20:51,3h 21m,1 stop,No info,5382
+Vistara,11/10/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,23:15,03:01,27h 46m,3 stops,No info,31686
+Vistara,08/11/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,08:45,11:18,2h 33m,non-stop,No info,7137
+IndiGo,25/09/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,22:15,02:10,3h 55m,1 stop,No info,5912
+Air India,12/10/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,06:45,17:08,10h 23m,2 stops,No info,13048
+Air Asia,16/11/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,05:30,06:38,25h 8m,3 stops,No info,17248
+Multiple carriers,23/08/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,09:15,00:11,14h 56m,2 stops,No info,20036
+Air India,30/05/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,06:15,15:45,9h 30m,1 stop,No info,9899
+Jet Airways,11/08/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,22:15,15:55,17h 40m,2 stops,No info,23191
+Multiple carriers,20/08/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,15:15,16:35,1h 20m,non-stop,No info,2538
+SpiceJet,23/10/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,05:15,07:38,2h 23m,non-stop,No info,2520
+SpiceJet,17/04/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,19:15,05:44,10h 29m,2 stops,No info,8174
+Air Asia,01/05/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,07:30,13:59,6h 29m,1 stop,No info,4689
+Jet Airways,07/10/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,20:45,23:34,2h 49m,non-stop,No info,5524
+Vistara,23/03/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,11:45,14:20,2h 35m,non-stop,No info,3743
+GoAir,31/07/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,07:45,15:58,8h 13m,1 stop,No info,7593
+IndiGo,26/09/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,03:30,06:27,2h 57m,non-stop,No info,1528
+Multiple carriers,14/08/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,04:00,08:05,28h 5m,3 stops,No info,32388
+Jet Airways,03/08/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,15:45,20:56,5h 11m,1 stop,No info,9201
+Jet Airways,10/09/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,16:30,23:49,7h 19m,1 stop,No info,11687
+Air Asia,02/11/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,15:45,12:23,20h 38m,3 stops,No info,16280
+IndiGo,06/04/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,21:15,15:22,18h 7m,2 stops,No info,13078
+GoAir,19/08/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,01:00,12:36,11h 36m,2 stops,No info,10711
+Air India,07/07/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,22:00,23:12,1h 12m,non-stop,No info,3067
+Multiple carriers,28/06/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,15:45,11:19,19h 34m,2 stops,No info,23486
+Jet Airways,26/07/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,02:30,20:05,17h 35m,2 stops,No info,20601
+Multiple carriers,09/01/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,04:00,13:39,9h 39m,1 stop,No info,12104
+GoAir,07/03/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,09:15,09:18,24h 3m,3 stops,No info,19058
+Jet Airways,11/11/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,19:00,21:14,26h 14m,3 stops,No info,29713
+Air Asia,27/05/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,10:45,15:32,28h 47m,3 stops,No info,17714
+IndiGo,20/12/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,21:45,23:09,1h 24m,non-stop,No info,4366
+GoAir,03/03/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,00:30,01:46,1h 16m,non-stop,No info,2677
+Jet Airways,31/07/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,08:00,19:06,11h 6m,2 stops,No info,17070
+GoAir,04/10/2023,Delhi,Cochin,SYNTHETIC_ROUTE,21:00,23:29,2h 29m,non-stop,No info,2153
+Jet Airways,01/06/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,11:45,00:08,12h 23m,2 stops,No info,15932
+GoAir,17/11/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,20:15,23:32,27h 17m,3 stops,No info,18790
+IndiGo,17/10/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,03:00,13:32,10h 32m,2 stops,No info,8698
+GoAir,06/11/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,23:15,04:52,29h 37m,3 stops,No info,20839
+Jet Airways,06/05/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,15:45,20:29,28h 44m,3 stops,No info,34756
+SpiceJet,20/02/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,03:30,07:24,27h 54m,3 stops,No info,21030
+Jet Airways,05/02/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,14:15,20:21,6h 6m,1 stop,No info,11694
+IndiGo,11/09/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,11:30,14:54,3h 24m,1 stop,No info,5255
+Jet Airways,27/07/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,03:15,12:44,9h 29m,1 stop,No info,12581
+Air Asia,22/02/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,21:30,00:11,2h 41m,non-stop,No info,4516
+GoAir,31/10/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,11:15,19:14,7h 59m,1 stop,No info,7623
+Multiple carriers,21/07/2023,Delhi,Cochin,SYNTHETIC_ROUTE,16:15,08:33,16h 18m,2 stops,No info,21769
+Air Asia,20/08/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,16:15,18:08,1h 53m,non-stop,No info,2230
+Multiple carriers,08/06/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,03:15,09:59,6h 44m,1 stop,No info,12843
+GoAir,07/11/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,23:30,03:39,4h 9m,1 stop,No info,4677
+Jet Airways,22/01/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,15:45,04:14,12h 29m,2 stops,No info,19049
+Jet Airways,03/09/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,19:00,22:29,3h 29m,1 stop,No info,6500
+Air Asia,11/10/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,21:45,19:34,21h 49m,3 stops,No info,14909
+SpiceJet,20/02/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,23:15,07:28,8h 13m,1 stop,No info,6592
+Jet Airways,15/11/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,23:30,01:54,26h 24m,3 stops,No info,33029
+Jet Airways,01/03/2023,Chennai,Delhi,SYNTHETIC_ROUTE,13:30,16:04,2h 34m,non-stop,No info,5180
+Vistara,04/08/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,16:45,18:43,1h 58m,non-stop,No info,3179
+Jet Airways,25/07/2023,Chennai,Delhi,SYNTHETIC_ROUTE,19:15,22:24,3h 9m,1 stop,No info,9382
+Jet Airways,06/01/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,22:00,07:57,9h 57m,1 stop,No info,14451
+Air Asia,07/01/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,22:45,22:08,23h 23m,3 stops,No info,16912
+GoAir,24/08/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,09:00,12:51,3h 51m,1 stop,No info,4813
+GoAir,04/04/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,04:00,14:14,10h 14m,2 stops,No info,11079
+Air India,10/07/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,21:45,03:22,5h 37m,1 stop,No info,5800
+Jet Airways,30/03/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,20:15,21:30,1h 15m,non-stop,No info,4422
+Jet Airways,17/04/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,06:00,04:02,22h 2m,3 stops,No info,29806
+Vistara,06/07/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,06:00,07:03,1h 3m,non-stop,No info,6023
+Air Asia,24/11/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,22:30,01:21,2h 51m,non-stop,No info,3381
+Air India,08/06/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,15:45,19:28,27h 43m,3 stops,No info,22442
+Air Asia,02/08/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,05:45,11:26,29h 41m,3 stops,No info,19790
+Vistara,09/10/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,06:00,12:06,6h 6m,1 stop,No info,8636
+Air India,26/02/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,09:15,01:04,15h 49m,2 stops,No info,13438
+Air Asia,25/10/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,20:45,22:30,1h 45m,non-stop,No info,4673
+Jet Airways,05/09/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,02:15,09:15,7h 0m,1 stop,No info,11306
+Air India,20/12/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,03:45,11:04,7h 19m,1 stop,No info,9983
+Jet Airways,11/10/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,09:30,06:17,20h 47m,3 stops,No info,27807
+IndiGo,18/02/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,09:45,18:05,8h 20m,1 stop,No info,8403
+Air India,15/07/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,22:45,01:20,2h 35m,non-stop,No info,4350
+Vistara,21/09/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,22:45,14:28,15h 43m,2 stops,No info,21184
+SpiceJet,13/04/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,20:15,18:11,21h 56m,3 stops,No info,17153
+GoAir,07/05/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,11:00,09:07,22h 7m,3 stops,No info,17419
+Jet Airways,29/06/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,16:00,01:49,9h 49m,1 stop,No info,14592
+IndiGo,20/10/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,11:15,06:12,18h 57m,2 stops,No info,14320
+GoAir,11/02/2023,Delhi,Cochin,SYNTHETIC_ROUTE,03:45,01:40,21h 55m,3 stops,No info,16600
+IndiGo,20/12/2023,Chennai,Delhi,SYNTHETIC_ROUTE,20:45,22:15,1h 30m,non-stop,No info,3939
+Vistara,11/01/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,08:45,13:26,4h 41m,1 stop,No info,10818
+IndiGo,26/12/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,18:30,06:22,11h 52m,2 stops,No info,10915
+Vistara,15/10/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,05:45,08:00,2h 15m,non-stop,No info,5490
+GoAir,05/04/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,09:45,08:44,22h 59m,3 stops,No info,17110
+Air India,04/06/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,08:15,12:44,28h 29m,3 stops,No info,22287
+SpiceJet,07/11/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,18:15,00:57,6h 42m,1 stop,No info,7862
+Multiple carriers,11/11/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,02:15,13:15,11h 0m,2 stops,No info,15678
+Air Asia,26/02/2023,Chennai,Delhi,SYNTHETIC_ROUTE,09:00,11:50,2h 50m,non-stop,No info,2667
+Air India,16/10/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,04:45,11:03,6h 18m,1 stop,No info,7822
+Air Asia,18/03/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,20:45,22:56,2h 11m,non-stop,No info,4317
+Jet Airways,02/05/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,08:30,14:40,6h 10m,1 stop,No info,10350
+Jet Airways,24/03/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,08:15,01:37,17h 22m,2 stops,No info,21606
+IndiGo,24/07/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,16:15,20:54,4h 39m,1 stop,No info,5454
+GoAir,01/04/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,05:00,10:59,5h 59m,1 stop,No info,7856
+Air India,01/03/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,22:45,13:57,15h 12m,2 stops,No info,16226
+GoAir,08/03/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,07:45,09:28,25h 43m,3 stops,No info,16908
+Air India,19/09/2023,Chennai,Delhi,SYNTHETIC_ROUTE,08:15,05:35,21h 20m,3 stops,No info,19900
+Jet Airways,02/03/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,10:45,11:52,1h 7m,non-stop,No info,2679
+GoAir,23/11/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,09:30,12:26,2h 56m,non-stop,No info,2599
+Jet Airways,04/10/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,20:15,04:55,8h 40m,1 stop,No info,14031
+Jet Airways,15/09/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,16:30,21:25,4h 55m,1 stop,No info,9956
+GoAir,27/09/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,05:30,06:05,24h 35m,3 stops,No info,16688
+SpiceJet,04/02/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,04:15,05:09,24h 54m,3 stops,No info,17917
+SpiceJet,24/12/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,07:00,16:47,9h 47m,1 stop,No info,8940
+Vistara,28/11/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,13:45,16:37,26h 52m,3 stops,No info,31803
+Jet Airways,15/12/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,17:00,04:58,11h 58m,2 stops,No info,16923
+SpiceJet,02/02/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,02:15,09:57,7h 42m,1 stop,No info,5563
+GoAir,02/05/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,05:30,14:12,8h 42m,1 stop,No info,8490
+Air Asia,06/08/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,05:30,22:39,17h 9m,2 stops,No info,13072
+Jet Airways,23/07/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,03:30,08:49,5h 19m,1 stop,No info,9286
+Vistara,18/04/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,20:30,18:49,22h 19m,3 stops,No info,28847
+Jet Airways,08/05/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,05:45,07:29,1h 44m,non-stop,No info,5000
+IndiGo,21/11/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,13:45,09:58,20h 13m,3 stops,No info,15612
+GoAir,01/10/2023,Chennai,Cochin,SYNTHETIC_ROUTE,16:00,17:04,1h 4m,non-stop,No info,1500
+Multiple carriers,26/05/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,14:15,00:31,10h 16m,2 stops,No info,14956
+GoAir,02/11/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,11:00,12:35,1h 35m,non-stop,No info,3715
+IndiGo,01/05/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,02:00,00:11,22h 11m,3 stops,No info,15312
+SpiceJet,05/01/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,14:15,15:26,1h 11m,non-stop,No info,3977
+Multiple carriers,01/10/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,22:00,04:43,6h 43m,1 stop,No info,10342
+SpiceJet,30/11/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,07:00,08:43,1h 43m,non-stop,No info,4202
+GoAir,22/03/2023,Chennai,Cochin,SYNTHETIC_ROUTE,01:00,03:42,2h 42m,non-stop,No info,5256
+Multiple carriers,07/08/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,05:00,10:19,5h 19m,1 stop,No info,9091
+IndiGo,20/11/2023,Chennai,Delhi,SYNTHETIC_ROUTE,06:45,12:32,5h 47m,1 stop,No info,5553
+Air Asia,24/01/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,17:30,15:35,22h 5m,3 stops,No info,15910
+Air India,04/04/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,18:30,20:30,2h 0m,non-stop,No info,3668
+GoAir,16/05/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,06:00,15:50,9h 50m,1 stop,No info,6268
+IndiGo,29/11/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,06:15,20:46,14h 31m,2 stops,No info,12460
+GoAir,08/12/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,12:45,21:06,8h 21m,1 stop,No info,6832
+IndiGo,17/08/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,05:15,11:28,6h 13m,1 stop,No info,7220
+Jet Airways,17/05/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,16:30,18:30,2h 0m,non-stop,No info,3755
+Air India,29/01/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,04:30,03:51,23h 21m,3 stops,No info,20956
+Jet Airways,13/06/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,12:45,06:26,17h 41m,2 stops,No info,23690
+Jet Airways,17/07/2023,Delhi,Cochin,SYNTHETIC_ROUTE,14:00,09:56,19h 56m,2 stops,No info,25171
+Vistara,03/06/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,01:30,08:36,7h 6m,1 stop,No info,9918
+SpiceJet,28/06/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,14:30,17:33,3h 3m,1 stop,No info,5779
+IndiGo,01/03/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,17:00,09:13,16h 13m,2 stops,No info,12847
+Vistara,09/06/2023,Chennai,Delhi,SYNTHETIC_ROUTE,08:45,10:14,1h 29m,non-stop,No info,5205
+Jet Airways,25/11/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,19:15,01:42,6h 27m,1 stop,No info,10361
+IndiGo,05/10/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,01:45,17:17,15h 32m,2 stops,No info,11782
+SpiceJet,04/04/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,11:30,16:33,5h 3m,1 stop,No info,6729
+SpiceJet,07/09/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,12:45,14:38,1h 53m,non-stop,No info,4576
+IndiGo,27/07/2023,Chennai,Cochin,SYNTHETIC_ROUTE,13:45,16:16,26h 31m,3 stops,No info,19550
+Multiple carriers,15/08/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,03:00,05:45,2h 45m,non-stop,No info,6410
+Air India,13/03/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,10:45,12:09,1h 24m,non-stop,No info,3814
+GoAir,26/08/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,02:30,03:02,24h 32m,3 stops,No info,18568
+Air Asia,01/05/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,06:30,08:04,1h 34m,non-stop,No info,4129
+SpiceJet,23/04/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,15:30,02:13,10h 43m,2 stops,No info,10979
+Air Asia,02/12/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,17:30,20:55,3h 25m,1 stop,No info,5868
+GoAir,25/10/2023,Chennai,Delhi,SYNTHETIC_ROUTE,22:45,18:14,19h 29m,2 stops,No info,12011
+Air India,10/05/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,08:30,14:02,5h 32m,1 stop,No info,8644
+Multiple carriers,22/08/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,01:15,02:27,25h 12m,3 stops,No info,29559
+Air Asia,15/11/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,21:45,14:27,16h 42m,2 stops,No info,11488
+GoAir,13/07/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,16:15,00:53,8h 38m,1 stop,No info,7965
+SpiceJet,26/02/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,11:00,12:57,1h 57m,non-stop,No info,3033
+SpiceJet,27/12/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,10:15,22:22,12h 7m,2 stops,No info,9975
+GoAir,18/03/2023,Chennai,Cochin,SYNTHETIC_ROUTE,20:15,02:15,6h 0m,1 stop,No info,7975
+Air India,01/12/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,17:30,12:31,19h 1m,2 stops,No info,17760
+IndiGo,18/06/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,11:15,02:52,15h 37m,2 stops,No info,12518
+Air Asia,21/02/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,16:45,17:49,1h 4m,non-stop,No info,2497
+Air India,28/07/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,21:30,11:23,13h 53m,2 stops,No info,13440
+SpiceJet,30/10/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,14:15,16:59,26h 44m,3 stops,No info,16919
+SpiceJet,18/04/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,05:00,06:51,1h 51m,non-stop,No info,2756
+Multiple carriers,18/06/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,16:15,14:03,21h 48m,3 stops,No info,26837
+Air Asia,03/11/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,16:15,18:44,2h 29m,non-stop,No info,5257
+Vistara,22/05/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,03:45,23:34,19h 49m,2 stops,No info,25197
+Multiple carriers,14/03/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,09:15,09:13,23h 58m,3 stops,No info,31501
+Vistara,03/10/2023,Chennai,Delhi,SYNTHETIC_ROUTE,11:15,07:31,20h 16m,3 stops,No info,26211
+Vistara,28/08/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,21:15,23:04,1h 49m,non-stop,No info,5187
+Multiple carriers,18/09/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,13:15,21:16,8h 1m,1 stop,No info,12458
+Air India,27/02/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,21:30,06:41,9h 11m,1 stop,No info,7755
+Multiple carriers,22/02/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,16:00,00:36,8h 36m,1 stop,No info,11806
+Vistara,17/10/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,19:30,02:16,6h 46m,1 stop,No info,11195
+Air India,27/07/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,23:30,18:40,19h 10m,2 stops,No info,17272
+SpiceJet,30/01/2023,Chennai,Delhi,SYNTHETIC_ROUTE,22:30,04:15,29h 45m,3 stops,No info,19104
+GoAir,06/01/2023,Chennai,Cochin,SYNTHETIC_ROUTE,05:15,07:04,1h 49m,non-stop,No info,2638
+Air Asia,22/11/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,03:15,10:28,7h 13m,1 stop,No info,5197
+Air Asia,27/04/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,05:00,06:55,1h 55m,non-stop,No info,4858
+GoAir,02/03/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,14:30,17:10,2h 40m,non-stop,No info,4212
+GoAir,27/06/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,16:45,21:43,28h 58m,3 stops,No info,19125
+IndiGo,18/12/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,09:00,23:02,14h 2m,2 stops,No info,10962
+GoAir,19/12/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,15:15,16:50,1h 35m,non-stop,No info,4859
+Multiple carriers,11/06/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,10:30,10:37,24h 7m,3 stops,No info,30686
+SpiceJet,24/06/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,17:15,18:19,1h 4m,non-stop,No info,3608
+Vistara,24/07/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,18:30,20:18,1h 48m,non-stop,No info,4594
+Air India,10/04/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,11:30,13:42,26h 12m,3 stops,No info,22643
+GoAir,08/09/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,13:15,14:49,1h 34m,non-stop,No info,2071
+Vistara,02/07/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,05:45,23:47,18h 2m,2 stops,No info,21200
+Air India,28/10/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,01:45,15:19,13h 34m,2 stops,No info,13958
+SpiceJet,14/07/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,06:45,08:39,1h 54m,non-stop,No info,1500
+Air Asia,15/11/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,06:15,06:15,24h 0m,3 stops,No info,16643
+Jet Airways,29/10/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,12:15,15:21,3h 6m,1 stop,No info,9568
+Jet Airways,16/01/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,09:15,22:39,13h 24m,2 stops,No info,17611
+SpiceJet,10/06/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,05:00,08:59,27h 59m,3 stops,No info,19582
+Jet Airways,26/08/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,11:45,11:56,24h 11m,3 stops,No info,31365
+GoAir,20/11/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,05:00,19:02,14h 2m,2 stops,No info,12114
+Vistara,12/03/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,00:15,05:45,29h 30m,3 stops,No info,33768
+Jet Airways,16/01/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,06:45,15:24,8h 39m,1 stop,No info,14100
+GoAir,25/01/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,06:15,03:51,21h 36m,3 stops,No info,15931
+Jet Airways,22/11/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,05:45,06:53,1h 8m,non-stop,No info,6002
+Air India,30/01/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,23:30,01:01,1h 31m,non-stop,No info,4974
+Air Asia,15/11/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,20:15,03:05,6h 50m,1 stop,No info,7780
+Multiple carriers,20/12/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,14:30,19:33,5h 3m,1 stop,No info,11626
+IndiGo,27/06/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,01:45,07:46,6h 1m,1 stop,No info,4346
+SpiceJet,09/08/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,16:45,20:05,27h 20m,3 stops,No info,19685
+SpiceJet,11/05/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,14:15,03:56,13h 41m,2 stops,No info,9799
+IndiGo,21/10/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,08:45,09:51,1h 6m,non-stop,No info,4595
+Vistara,24/04/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,04:15,09:54,5h 39m,1 stop,No info,11135
+Air Asia,30/09/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,23:45,17:03,17h 18m,2 stops,No info,13800
+Vistara,30/06/2023,Chennai,Cochin,SYNTHETIC_ROUTE,23:30,19:49,20h 19m,3 stops,No info,28584
+Vistara,23/04/2023,Chennai,Delhi,SYNTHETIC_ROUTE,20:30,06:28,9h 58m,1 stop,No info,12672
+Air Asia,11/03/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,22:45,20:03,21h 18m,3 stops,No info,14209
+Jet Airways,24/06/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,16:00,18:55,2h 55m,non-stop,No info,7369
+Vistara,21/04/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,06:30,01:39,19h 9m,2 stops,No info,22021
+Air India,21/07/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,22:15,00:20,2h 5m,non-stop,No info,2964
+Vistara,22/12/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,06:00,16:00,10h 0m,1 stop,No info,12319
+SpiceJet,16/07/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,01:30,09:59,8h 29m,1 stop,No info,8613
+Air Asia,24/03/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,08:30,13:57,29h 27m,3 stops,No info,19632
+Jet Airways,13/08/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,13:15,08:29,19h 14m,2 stops,No info,24592
+Air India,13/10/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,17:00,19:07,2h 7m,non-stop,No info,5070
+IndiGo,17/02/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,03:15,09:01,29h 46m,3 stops,No info,20717
+IndiGo,10/11/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,19:45,02:42,6h 57m,1 stop,No info,6330
+Jet Airways,20/04/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,10:00,06:13,20h 13m,3 stops,No info,27545
+IndiGo,13/08/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,09:15,03:37,18h 22m,2 stops,No info,12008
+Vistara,07/11/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,19:45,22:17,2h 32m,non-stop,No info,5940
+GoAir,26/09/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,16:45,18:50,2h 5m,non-stop,No info,2163
+Vistara,04/07/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,08:00,17:28,9h 28m,1 stop,No info,12942
+Multiple carriers,27/04/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,09:15,05:31,20h 16m,3 stops,No info,27356
+Jet Airways,15/03/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,11:15,14:50,27h 35m,3 stops,No info,30997
+Vistara,14/03/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,03:15,23:03,19h 48m,2 stops,No info,23916
+SpiceJet,23/07/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,07:15,11:33,28h 18m,3 stops,No info,18876
+IndiGo,29/07/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,23:15,05:34,6h 19m,1 stop,No info,5582
+Vistara,02/01/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,05:00,10:13,5h 13m,1 stop,No info,10476
+GoAir,18/11/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,00:30,21:48,21h 18m,3 stops,No info,14596
+Jet Airways,10/04/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,19:00,14:47,19h 47m,2 stops,No info,25871
+Air India,14/10/2023,Delhi,Cochin,SYNTHETIC_ROUTE,22:00,00:12,2h 12m,non-stop,No info,2922
+GoAir,12/01/2023,Chennai,Delhi,SYNTHETIC_ROUTE,08:30,08:08,23h 38m,3 stops,No info,15133
+IndiGo,12/11/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,00:45,03:43,2h 58m,non-stop,No info,5122
+GoAir,01/12/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,06:15,15:57,9h 42m,1 stop,No info,9941
+Multiple carriers,29/03/2023,Chennai,Cochin,SYNTHETIC_ROUTE,02:15,03:11,24h 56m,3 stops,No info,30963
+Air India,27/03/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,03:30,05:55,2h 25m,non-stop,No info,5826
+Jet Airways,07/12/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,21:30,05:44,8h 14m,1 stop,No info,13739
+Air India,06/03/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,01:30,00:00,22h 30m,3 stops,No info,22237
+IndiGo,07/10/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,19:45,16:42,20h 57m,3 stops,No info,15026
+SpiceJet,31/10/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,10:15,16:20,6h 5m,1 stop,No info,5900
+SpiceJet,17/09/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,08:30,13:56,29h 26m,3 stops,No info,21746
+Air India,18/03/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,02:45,05:04,2h 19m,non-stop,No info,2717
+Multiple carriers,07/08/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,08:15,16:44,8h 29m,1 stop,No info,12380
+Vistara,25/12/2023,Delhi,Cochin,SYNTHETIC_ROUTE,06:45,08:29,1h 44m,non-stop,No info,5610
+IndiGo,29/11/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,16:30,18:45,2h 15m,non-stop,No info,4892
+Multiple carriers,04/01/2023,Chennai,Delhi,SYNTHETIC_ROUTE,18:15,23:16,29h 1m,3 stops,No info,34749
+SpiceJet,07/05/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,21:30,14:03,16h 33m,2 stops,No info,12608
+SpiceJet,30/11/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,21:45,03:54,6h 9m,1 stop,No info,7819
+SpiceJet,19/02/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,11:30,10:54,23h 24m,3 stops,No info,17772
+Air India,27/12/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,09:15,04:42,19h 27m,2 stops,No info,17473
+Jet Airways,21/07/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,22:15,02:31,28h 16m,3 stops,No info,31622
+Air Asia,29/01/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,02:00,02:14,24h 14m,3 stops,No info,18626
+GoAir,09/11/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,08:30,10:17,1h 47m,non-stop,No info,3875
+Jet Airways,19/10/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,18:30,10:15,15h 45m,2 stops,No info,19570
+Vistara,06/06/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,23:45,02:08,2h 23m,non-stop,No info,4605
+Vistara,03/09/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,18:30,11:34,17h 4m,2 stops,No info,22477
+GoAir,06/08/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,04:15,12:07,7h 52m,1 stop,No info,6711
+Multiple carriers,26/01/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,10:00,00:23,14h 23m,2 stops,No info,18855
+SpiceJet,23/02/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,04:15,08:58,4h 43m,1 stop,No info,4035
+Air India,11/04/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,04:30,09:45,29h 15m,3 stops,No info,23997
+IndiGo,30/03/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,15:15,16:47,1h 32m,non-stop,No info,4286
+Air India,20/03/2023,Chennai,Cochin,SYNTHETIC_ROUTE,19:30,11:07,15h 37m,2 stops,No info,15506
+SpiceJet,10/07/2023,Chennai,Cochin,SYNTHETIC_ROUTE,13:15,15:21,2h 6m,non-stop,No info,1500
+Multiple carriers,02/10/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,15:15,16:36,1h 21m,non-stop,No info,5754
+IndiGo,23/03/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,16:30,14:26,21h 56m,3 stops,No info,17954
+SpiceJet,01/12/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,22:30,00:19,1h 49m,non-stop,No info,3176
+SpiceJet,07/03/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,23:30,02:25,2h 55m,non-stop,No info,1814
+SpiceJet,12/04/2023,Chennai,Delhi,SYNTHETIC_ROUTE,17:30,18:52,25h 22m,3 stops,No info,18524
+Air Asia,02/02/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,06:15,08:34,2h 19m,non-stop,No info,3221
+Air India,08/03/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,22:00,17:36,19h 36m,2 stops,No info,15887
+Air India,09/06/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,13:00,18:34,5h 34m,1 stop,No info,6698
+SpiceJet,28/04/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,15:15,18:37,27h 22m,3 stops,No info,17588
+IndiGo,05/02/2023,Chennai,Delhi,SYNTHETIC_ROUTE,00:30,13:51,13h 21m,2 stops,No info,12527
+Jet Airways,02/03/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,09:45,17:34,7h 49m,1 stop,No info,10778
+Air India,20/10/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,09:00,12:17,27h 17m,3 stops,No info,22875
+GoAir,04/06/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,03:15,17:37,14h 22m,2 stops,No info,12343
+IndiGo,19/11/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,01:30,06:40,29h 10m,3 stops,No info,18653
+SpiceJet,12/07/2023,Chennai,Cochin,SYNTHETIC_ROUTE,00:30,19:34,19h 4m,2 stops,No info,14471
+IndiGo,13/10/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,11:00,14:22,3h 22m,1 stop,No info,4005
+Air Asia,10/09/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,12:30,08:04,19h 34m,2 stops,No info,13451
+Air India,19/03/2023,Chennai,Delhi,SYNTHETIC_ROUTE,21:15,18:02,20h 47m,3 stops,No info,21389
+Air Asia,10/02/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,12:30,03:35,15h 5m,2 stops,No info,10010
+Multiple carriers,21/02/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,01:15,12:26,11h 11m,2 stops,No info,16551
+Multiple carriers,03/10/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,08:00,02:46,18h 46m,2 stops,No info,24020
+GoAir,03/03/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,17:15,19:40,26h 25m,3 stops,No info,17237
+Multiple carriers,27/07/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,08:00,10:51,2h 51m,non-stop,No info,6198
+Vistara,22/11/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,05:30,09:09,27h 39m,3 stops,No info,33006
+Air India,05/04/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,14:45,21:46,7h 1m,1 stop,No info,9607
+Air India,10/09/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,18:15,00:29,6h 14m,1 stop,No info,6467
+Vistara,26/09/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,03:30,06:01,2h 31m,non-stop,No info,5056
+Vistara,14/11/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,08:15,21:34,13h 19m,2 stops,No info,17203
+IndiGo,26/09/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,02:30,10:54,8h 24m,1 stop,No info,8178
+IndiGo,11/11/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,23:15,01:38,2h 23m,non-stop,No info,2381
+GoAir,12/11/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,12:00,14:35,26h 35m,3 stops,No info,18091
+Multiple carriers,23/05/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,06:45,07:47,25h 2m,3 stops,No info,29970
+Air India,23/02/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,01:30,18:07,16h 37m,2 stops,No info,17463
+GoAir,28/03/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,19:15,21:12,1h 57m,non-stop,No info,3456
+SpiceJet,31/10/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,21:15,05:09,7h 54m,1 stop,No info,5319
+Air India,23/06/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,04:15,03:01,22h 46m,3 stops,No info,21130
+Multiple carriers,15/09/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,01:00,11:25,10h 25m,2 stops,No info,16786
+GoAir,28/08/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,07:00,12:48,5h 48m,1 stop,No info,5568
+Air India,20/12/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,05:30,07:50,26h 20m,3 stops,No info,21987
+Jet Airways,03/09/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,01:45,03:58,26h 13m,3 stops,No info,33472
+Multiple carriers,10/01/2023,Delhi,Cochin,SYNTHETIC_ROUTE,14:45,11:38,20h 53m,3 stops,No info,28821
+SpiceJet,07/07/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,00:30,08:20,7h 50m,1 stop,No info,5145
+SpiceJet,18/05/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,16:30,16:10,23h 40m,3 stops,No info,18325
+Multiple carriers,22/02/2023,Chennai,Delhi,SYNTHETIC_ROUTE,09:15,02:32,17h 17m,2 stops,No info,22340
+Air Asia,24/05/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,04:45,09:08,28h 23m,3 stops,No info,18901
+GoAir,04/11/2023,Delhi,Cochin,SYNTHETIC_ROUTE,18:15,22:17,4h 2m,1 stop,No info,5019
+Multiple carriers,04/07/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,03:45,13:02,9h 17m,1 stop,No info,12736
+Air Asia,07/10/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,02:30,09:46,7h 16m,1 stop,No info,5241
+Air India,19/02/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,15:15,16:41,1h 26m,non-stop,No info,2415
+Air India,16/02/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,10:00,07:44,21h 44m,3 stops,No info,19209
+Air India,20/11/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,11:30,17:14,5h 44m,1 stop,No info,6205
+Vistara,10/05/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,13:45,05:54,16h 9m,2 stops,No info,21858
+Multiple carriers,15/10/2023,Chennai,Cochin,SYNTHETIC_ROUTE,07:15,06:01,22h 46m,3 stops,No info,29529
+SpiceJet,18/08/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,22:30,09:17,10h 47m,2 stops,No info,9666
+Multiple carriers,28/05/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,20:00,03:19,7h 19m,1 stop,No info,12435
+Air Asia,26/12/2023,Chennai,Delhi,SYNTHETIC_ROUTE,08:00,09:37,1h 37m,non-stop,No info,2986
+Vistara,05/05/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,00:45,12:37,11h 52m,2 stops,No info,18305
+Vistara,24/10/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,12:30,22:15,9h 45m,1 stop,No info,13247
+Air Asia,10/08/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,03:45,06:12,2h 27m,non-stop,No info,3777
+Multiple carriers,04/11/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,08:00,09:29,1h 29m,non-stop,No info,3953
+Air India,12/06/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,08:45,17:37,8h 52m,1 stop,No info,8465
+SpiceJet,22/12/2023,Chennai,Cochin,SYNTHETIC_ROUTE,02:00,03:14,1h 14m,non-stop,No info,1500
+IndiGo,09/06/2023,Delhi,Cochin,SYNTHETIC_ROUTE,14:30,19:30,5h 0m,1 stop,No info,6407
+Jet Airways,07/01/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,03:00,04:22,1h 22m,non-stop,No info,6099
+SpiceJet,03/09/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,15:45,17:30,1h 45m,non-stop,No info,2061
+Vistara,04/04/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,13:30,03:54,14h 24m,2 stops,No info,21179
+Jet Airways,19/03/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,01:00,02:52,1h 52m,non-stop,No info,4656
+IndiGo,14/03/2023,Delhi,Cochin,SYNTHETIC_ROUTE,12:30,05:13,16h 43m,2 stops,No info,11486
+Jet Airways,03/01/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,05:45,00:18,18h 33m,2 stops,No info,22656
+Jet Airways,03/02/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,19:45,16:54,21h 9m,3 stops,No info,27465
+GoAir,28/04/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,03:30,06:17,2h 47m,non-stop,No info,3481
+Multiple carriers,13/11/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,05:15,07:42,2h 27m,non-stop,No info,6628
+Air India,09/09/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,04:15,07:32,3h 17m,1 stop,No info,5200
+Jet Airways,17/03/2023,Chennai,Cochin,SYNTHETIC_ROUTE,00:30,02:10,1h 40m,non-stop,No info,4441
+Jet Airways,22/04/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,01:45,05:16,3h 31m,1 stop,No info,10135
+IndiGo,03/07/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,03:00,23:04,20h 4m,3 stops,No info,13957
+SpiceJet,01/02/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,11:45,15:47,4h 2m,1 stop,No info,7052
+Air Asia,15/12/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,18:00,21:27,27h 27m,3 stops,No info,20041
+Air India,23/10/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,21:30,18:26,20h 56m,3 stops,No info,21461
+Vistara,21/08/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,12:15,16:43,4h 28m,1 stop,No info,9582
+Multiple carriers,12/09/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,03:15,23:20,20h 5m,3 stops,No info,27304
+SpiceJet,05/06/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,20:45,02:09,5h 24m,1 stop,No info,6168
+Air Asia,24/08/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,00:45,19:25,18h 40m,2 stops,No info,14089
+Jet Airways,06/08/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,04:45,05:59,1h 14m,non-stop,No info,3194
+Multiple carriers,25/07/2023,Chennai,Cochin,SYNTHETIC_ROUTE,16:00,15:27,23h 27m,3 stops,No info,30272
+SpiceJet,03/02/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,04:30,07:24,2h 54m,non-stop,No info,4539
+IndiGo,19/09/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,16:30,00:43,8h 13m,1 stop,No info,6745
+Air India,11/05/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,20:30,17:51,21h 21m,3 stops,No info,21024
+Air India,05/12/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,15:15,07:41,16h 26m,2 stops,No info,13857
+Air Asia,11/01/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,00:00,13:40,13h 40m,2 stops,No info,9061
+IndiGo,11/02/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,18:15,20:52,2h 37m,non-stop,No info,5016
+IndiGo,07/02/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,10:00,12:41,2h 41m,non-stop,No info,5287
+SpiceJet,16/01/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,01:30,04:20,2h 50m,non-stop,No info,1755
+Air India,20/12/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,20:45,01:06,4h 21m,1 stop,No info,6082
+Multiple carriers,12/01/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,08:30,10:24,25h 54m,3 stops,No info,30871
+IndiGo,23/01/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,12:00,13:51,1h 51m,non-stop,No info,4581
+Jet Airways,30/11/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,22:30,01:11,2h 41m,non-stop,No info,6158
+Air Asia,12/10/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,03:15,14:18,11h 3m,2 stops,No info,10369
+IndiGo,15/10/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,03:15,00:53,21h 38m,3 stops,No info,15837
+Air India,14/09/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,11:30,14:31,3h 1m,1 stop,No info,6488
+Air India,15/05/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,06:45,09:22,2h 37m,non-stop,No info,2564
+GoAir,08/07/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,16:30,20:45,4h 15m,1 stop,No info,4836
+Jet Airways,07/04/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,11:30,19:20,7h 50m,1 stop,No info,10471
+Multiple carriers,08/10/2023,Chennai,Delhi,SYNTHETIC_ROUTE,17:15,17:29,24h 14m,3 stops,No info,29055
+Air India,13/05/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,04:15,16:30,12h 15m,2 stops,No info,11307
+Air India,14/11/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,22:15,17:59,19h 44m,2 stops,No info,17768
+Multiple carriers,02/01/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,01:30,03:02,1h 32m,non-stop,No info,5191
+Vistara,29/08/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,18:00,08:45,14h 45m,2 stops,No info,21140
+Air Asia,29/11/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,16:00,13:03,21h 3m,3 stops,No info,15968
+Air India,27/08/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,09:00,20:03,11h 3m,2 stops,No info,12964
+Multiple carriers,25/04/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,11:15,18:37,7h 22m,1 stop,No info,12508
+Air Asia,30/01/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,04:00,09:26,29h 26m,3 stops,No info,19990
+Jet Airways,09/07/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,21:00,23:43,2h 43m,non-stop,No info,6169
+Air Asia,06/06/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,01:30,04:15,26h 45m,3 stops,No info,19232
+Air Asia,12/12/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,04:30,07:14,2h 44m,non-stop,No info,3460
+Air Asia,05/11/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,09:30,19:58,10h 28m,2 stops,No info,8977
+SpiceJet,07/06/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,15:30,22:13,6h 43m,1 stop,No info,8261
+IndiGo,18/06/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,22:30,03:11,4h 41m,1 stop,No info,3928
+IndiGo,01/12/2023,Chennai,Cochin,SYNTHETIC_ROUTE,04:00,13:13,9h 13m,1 stop,No info,7128
+IndiGo,13/08/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,08:00,00:47,16h 47m,2 stops,No info,10684
+Vistara,01/08/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,17:00,22:40,5h 40m,1 stop,No info,9823
+Air India,14/12/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,11:00,11:11,24h 11m,3 stops,No info,19573
+GoAir,26/11/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,07:15,13:15,30h 0m,3 stops,No info,18611
+Multiple carriers,06/07/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,09:15,11:56,2h 41m,non-stop,No info,5643
+Air India,01/09/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,03:15,23:57,20h 42m,3 stops,No info,20491
+Air Asia,11/03/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,12:00,03:33,15h 33m,2 stops,No info,10133
+SpiceJet,03/04/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,17:15,12:50,19h 35m,2 stops,No info,13252
+Jet Airways,22/06/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,23:45,05:14,29h 29m,3 stops,No info,33136
+Vistara,22/11/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,01:15,07:09,5h 54m,1 stop,No info,10675
+Vistara,22/01/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,16:15,10:42,18h 27m,2 stops,No info,22984
+Multiple carriers,15/09/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,23:00,14:45,15h 45m,2 stops,No info,19107
+Air India,18/12/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,08:30,15:12,6h 42m,1 stop,No info,6723
+GoAir,11/04/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,03:15,04:54,25h 39m,3 stops,No info,19481
+IndiGo,22/06/2023,Chennai,Delhi,SYNTHETIC_ROUTE,20:30,07:00,10h 30m,2 stops,No info,8594
+SpiceJet,27/05/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,00:00,18:05,18h 5m,2 stops,No info,11244
+IndiGo,05/07/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,11:15,02:18,15h 3m,2 stops,No info,10242
+SpiceJet,03/11/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,11:30,10:07,22h 37m,3 stops,No info,16018
+Jet Airways,01/03/2023,Chennai,Delhi,SYNTHETIC_ROUTE,00:30,01:48,1h 18m,non-stop,No info,5755
+SpiceJet,10/10/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,04:30,01:44,21h 14m,3 stops,No info,17231
+Multiple carriers,18/03/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,11:30,21:34,10h 4m,2 stops,No info,14977
+Air Asia,18/10/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,00:00,02:19,2h 19m,non-stop,No info,3042
+Jet Airways,21/12/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,06:30,21:10,14h 40m,2 stops,No info,18088
+Air Asia,07/03/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,14:30,23:29,8h 59m,1 stop,No info,7198
+Air India,25/02/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,09:45,05:39,19h 54m,2 stops,No info,19202
+Vistara,24/02/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,05:00,06:58,1h 58m,non-stop,No info,5407
+Air India,18/08/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,07:45,12:35,28h 50m,3 stops,No info,22950
+SpiceJet,03/09/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,14:45,15:45,1h 0m,non-stop,No info,2655
+SpiceJet,04/03/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,01:15,02:52,1h 37m,non-stop,No info,1630
+Vistara,08/09/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,09:30,10:34,1h 4m,non-stop,No info,2342
+Air India,13/11/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,17:30,15:58,22h 28m,3 stops,No info,21486
+Vistara,21/12/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,13:45,17:20,27h 35m,3 stops,No info,31590
+GoAir,26/10/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,02:30,05:12,2h 42m,non-stop,No info,5154
+Jet Airways,17/03/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,11:15,07:44,20h 29m,3 stops,No info,28399
+Vistara,10/07/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,22:30,21:39,23h 9m,3 stops,No info,29077
+Air Asia,30/07/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,21:15,23:47,2h 32m,non-stop,No info,1500
+Air India,14/10/2023,Chennai,Delhi,SYNTHETIC_ROUTE,12:45,22:38,9h 53m,1 stop,No info,9555
+IndiGo,02/01/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,13:15,21:30,8h 15m,1 stop,No info,7568
+GoAir,03/07/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,16:45,22:07,5h 22m,1 stop,No info,6466
+Air India,15/02/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,08:45,11:01,2h 16m,non-stop,No info,5279
+Air India,14/01/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,12:15,07:52,19h 37m,2 stops,No info,17127
+GoAir,13/04/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,14:30,00:03,9h 33m,1 stop,No info,7893
+Multiple carriers,09/10/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,07:15,00:36,17h 21m,2 stops,No info,20276
+Multiple carriers,30/04/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,04:15,07:07,2h 52m,non-stop,No info,6750
+Multiple carriers,08/10/2023,Chennai,Cochin,SYNTHETIC_ROUTE,00:30,01:52,1h 22m,non-stop,No info,5394
+IndiGo,03/12/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,19:45,22:22,2h 37m,non-stop,No info,4058
+Multiple carriers,24/03/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,14:00,04:57,14h 57m,2 stops,No info,19598
+GoAir,31/08/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,10:30,03:50,17h 20m,2 stops,No info,13903
+Jet Airways,16/12/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,22:00,11:50,13h 50m,2 stops,No info,20189
+SpiceJet,13/01/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,12:45,15:05,2h 20m,non-stop,No info,4780
+GoAir,03/03/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,20:15,03:29,7h 14m,1 stop,No info,5540
+GoAir,14/09/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,11:00,12:51,1h 51m,non-stop,No info,2381
+Vistara,20/10/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,01:00,05:53,4h 53m,1 stop,No info,9990
+Air India,24/04/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,22:15,01:52,3h 37m,1 stop,No info,5244
+Vistara,08/10/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,20:30,22:48,2h 18m,non-stop,No info,5907
+Air India,03/12/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,05:15,15:09,9h 54m,1 stop,No info,9026
+Multiple carriers,19/07/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,04:00,23:59,19h 59m,2 stops,No info,23114
+GoAir,25/11/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,06:45,08:59,26h 14m,3 stops,No info,18533
+Jet Airways,15/11/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,13:45,18:33,4h 48m,1 stop,No info,11345
+IndiGo,19/12/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,02:00,13:44,11h 44m,2 stops,No info,9509
+Air Asia,27/10/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,17:30,19:20,1h 50m,non-stop,No info,3719
+Vistara,15/03/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,02:00,04:02,2h 2m,non-stop,No info,3214
+Multiple carriers,07/12/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,13:00,18:29,29h 29m,3 stops,No info,33127
+Vistara,02/03/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,02:45,14:06,11h 21m,2 stops,No info,15781
+Air Asia,02/04/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,20:15,00:05,3h 50m,1 stop,No info,5584
+Jet Airways,15/07/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,23:45,01:35,1h 50m,non-stop,No info,5460
+Jet Airways,06/02/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,18:00,17:40,23h 40m,3 stops,No info,31334
+SpiceJet,22/12/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,09:30,11:34,2h 4m,non-stop,No info,3720
+Air Asia,22/10/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,05:15,01:05,19h 50m,2 stops,No info,12139
+Jet Airways,08/12/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,23:45,02:01,2h 16m,non-stop,No info,4716
+Multiple carriers,05/12/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,06:15,07:22,1h 7m,non-stop,No info,5086
+Air India,07/07/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,18:00,21:46,3h 46m,1 stop,No info,5712
+Air India,29/11/2023,Delhi,Cochin,SYNTHETIC_ROUTE,11:00,21:41,10h 41m,2 stops,No info,11835
+Air India,07/07/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,15:00,19:15,28h 15m,3 stops,No info,24319
+Multiple carriers,24/02/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,20:30,01:22,28h 52m,3 stops,No info,34555
+SpiceJet,20/05/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,06:00,12:02,6h 2m,1 stop,No info,7641
+SpiceJet,04/04/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,02:45,10:06,7h 21m,1 stop,No info,5491
+IndiGo,28/11/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,23:45,02:36,2h 51m,non-stop,No info,4626
+SpiceJet,04/10/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,13:30,02:34,13h 4m,2 stops,No info,9123
+Air India,10/11/2023,Delhi,Cochin,SYNTHETIC_ROUTE,08:30,04:00,19h 30m,2 stops,No info,19092
+IndiGo,13/12/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,08:45,15:05,6h 20m,1 stop,No info,7063
+Multiple carriers,20/06/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,03:00,04:58,25h 58m,3 stops,No info,32905
+Multiple carriers,20/09/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,12:15,00:12,11h 57m,2 stops,No info,17302
+IndiGo,04/07/2023,Chennai,Delhi,SYNTHETIC_ROUTE,09:00,20:10,11h 10m,2 stops,No info,11441
+Vistara,22/12/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,15:45,21:12,5h 27m,1 stop,No info,10330
+Jet Airways,23/02/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,20:30,04:31,8h 1m,1 stop,No info,13849
+IndiGo,26/10/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,06:00,14:44,8h 44m,1 stop,No info,5731
+Multiple carriers,13/03/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,18:45,20:30,1h 45m,non-stop,No info,4816
+Air Asia,24/08/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,17:30,14:20,20h 50m,3 stops,No info,14961
+Air Asia,29/08/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,16:30,17:49,1h 19m,non-stop,No info,3222
+Air Asia,24/09/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,23:15,00:55,1h 40m,non-stop,No info,4463
+SpiceJet,27/02/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,07:00,08:25,1h 25m,non-stop,No info,3096
+SpiceJet,15/04/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,12:15,13:24,1h 9m,non-stop,No info,3395
+SpiceJet,20/12/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,18:30,22:15,27h 45m,3 stops,No info,19294
+GoAir,29/10/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,07:00,08:59,1h 59m,non-stop,No info,3862
+IndiGo,22/05/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,00:30,09:55,9h 25m,1 stop,No info,9102
+Jet Airways,23/02/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,15:45,10:42,18h 57m,2 stops,No info,24526
+Jet Airways,05/10/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,05:15,01:37,20h 22m,3 stops,No info,26406
+Vistara,22/09/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,19:15,03:02,7h 47m,1 stop,No info,11808
+Jet Airways,19/08/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,20:30,14:21,17h 51m,2 stops,No info,24449
+Air India,02/10/2023,Chennai,Delhi,SYNTHETIC_ROUTE,00:45,03:21,26h 36m,3 stops,No info,23173
+IndiGo,04/03/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,00:30,20:53,20h 23m,3 stops,No info,15328
+SpiceJet,27/07/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,11:45,16:26,4h 41m,1 stop,No info,5709
+GoAir,15/02/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,23:30,09:20,9h 50m,1 stop,No info,8365
+IndiGo,05/04/2023,Chennai,Delhi,SYNTHETIC_ROUTE,11:30,20:19,8h 49m,1 stop,No info,7862
+GoAir,08/04/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,15:00,19:18,4h 18m,1 stop,No info,5796
+IndiGo,25/12/2023,Chennai,Delhi,SYNTHETIC_ROUTE,12:45,20:31,7h 46m,1 stop,No info,5979
+Air Asia,20/04/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,06:30,09:22,2h 52m,non-stop,No info,5042
+GoAir,06/12/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,03:00,07:56,28h 56m,3 stops,No info,20543
+Vistara,06/05/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,00:30,14:50,14h 20m,2 stops,No info,20524
+SpiceJet,28/06/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,08:15,06:02,21h 47m,3 stops,No info,15117
+Air Asia,05/07/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,06:30,14:30,8h 0m,1 stop,No info,5295
+GoAir,07/08/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,03:45,01:24,21h 39m,3 stops,No info,15910
+Air India,17/12/2023,Chennai,Delhi,SYNTHETIC_ROUTE,07:45,11:41,27h 56m,3 stops,No info,22655
+Air India,13/01/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,00:30,13:43,13h 13m,2 stops,No info,14258
+Multiple carriers,28/11/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,11:45,11:56,24h 11m,3 stops,No info,30114
+GoAir,31/12/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,06:30,08:40,2h 10m,non-stop,No info,1620
+Air India,31/10/2023,Delhi,Cochin,SYNTHETIC_ROUTE,16:45,02:41,9h 56m,1 stop,No info,7996
+Multiple carriers,21/05/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,09:30,15:49,6h 19m,1 stop,No info,10576
+Jet Airways,24/07/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,13:45,03:30,13h 45m,2 stops,No info,18107
+Multiple carriers,20/08/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,23:15,04:40,5h 25m,1 stop,No info,8838
+Multiple carriers,09/12/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,20:15,07:17,11h 2m,2 stops,No info,16598
+Multiple carriers,18/09/2023,Delhi,Cochin,SYNTHETIC_ROUTE,05:45,10:38,28h 53m,3 stops,No info,33982
+Air Asia,10/10/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,15:00,19:16,28h 16m,3 stops,No info,19648
+Air Asia,26/09/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,08:45,07:48,23h 3m,3 stops,No info,16292
+Air India,06/07/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,12:30,14:32,2h 2m,non-stop,No info,2656
+IndiGo,28/07/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,09:30,10:39,1h 9m,non-stop,No info,2567
+Multiple carriers,14/03/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,10:45,03:07,16h 22m,2 stops,No info,19317
+SpiceJet,10/12/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,11:45,03:47,16h 2m,2 stops,No info,13238
+Multiple carriers,24/10/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,12:15,08:06,19h 51m,2 stops,No info,25771
+IndiGo,02/04/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,19:00,21:05,2h 5m,non-stop,No info,2922
+Jet Airways,10/11/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,14:15,19:22,5h 7m,1 stop,No info,11175
+Jet Airways,29/08/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,13:15,18:20,29h 5m,3 stops,No info,32222
+Air India,04/10/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,19:30,22:25,2h 55m,non-stop,No info,4350
+Air India,29/11/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,19:15,20:19,1h 4m,non-stop,No info,2780
+Jet Airways,25/01/2023,Chennai,Cochin,SYNTHETIC_ROUTE,02:30,19:56,17h 26m,2 stops,No info,22411
+SpiceJet,29/08/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,19:30,04:41,9h 11m,1 stop,No info,9309
+SpiceJet,03/09/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,06:45,10:47,4h 2m,1 stop,No info,6821
+GoAir,06/09/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,00:15,00:30,24h 15m,3 stops,No info,18640
+Jet Airways,02/11/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,19:45,23:12,3h 27m,1 stop,No info,8464
+Air Asia,15/03/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,09:30,02:23,16h 53m,2 stops,No info,12067
+Multiple carriers,25/03/2023,Chennai,Delhi,SYNTHETIC_ROUTE,12:00,14:10,2h 10m,non-stop,No info,5484
+Air India,06/07/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,10:00,18:04,8h 4m,1 stop,No info,8080
+Jet Airways,13/08/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,15:45,03:37,11h 52m,2 stops,No info,19444
+IndiGo,26/05/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,04:45,14:42,9h 57m,1 stop,No info,6183
+GoAir,23/05/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,10:15,19:57,9h 42m,1 stop,No info,6932
+Air Asia,20/02/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,00:00,20:19,20h 19m,3 stops,No info,16467
+GoAir,25/06/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,18:30,03:16,8h 46m,1 stop,No info,7916
+Vistara,10/01/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,11:00,17:34,6h 34m,1 stop,No info,11663
+Air India,20/04/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,02:30,06:05,3h 35m,1 stop,No info,6325
+IndiGo,05/04/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,11:00,15:58,4h 58m,1 stop,No info,4979
+SpiceJet,25/05/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,05:00,05:42,24h 42m,3 stops,No info,18084
+Air India,19/03/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,14:15,06:11,15h 56m,2 stops,No info,13212
+Air India,19/12/2023,Delhi,Cochin,SYNTHETIC_ROUTE,09:15,12:12,2h 57m,non-stop,No info,3238
+Vistara,02/06/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,18:00,19:26,25h 26m,3 stops,No info,32204
+GoAir,18/06/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,21:15,04:07,6h 52m,1 stop,No info,5851
+Air India,01/05/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,05:15,08:12,2h 57m,non-stop,No info,2293
+Air Asia,24/09/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,13:15,22:43,9h 28m,1 stop,No info,8568
+Air India,24/12/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,04:00,20:14,16h 14m,2 stops,No info,14076
+Air India,28/03/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,07:15,16:18,9h 3m,1 stop,No info,11287
+SpiceJet,09/09/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,09:45,12:13,2h 28m,non-stop,No info,2258
+Vistara,25/04/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,17:15,02:24,9h 9m,1 stop,No info,12768
+SpiceJet,08/12/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,01:00,15:23,14h 23m,2 stops,No info,13353
+Air Asia,09/11/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,10:30,17:23,6h 53m,1 stop,No info,7931
+Multiple carriers,16/10/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,22:45,02:00,3h 15m,1 stop,No info,6687
+GoAir,17/03/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,06:15,14:37,8h 22m,1 stop,No info,6168
+Vistara,07/05/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,15:00,00:30,9h 30m,1 stop,No info,11399
+Air India,26/10/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,10:15,14:20,4h 5m,1 stop,No info,5070
+Air India,17/12/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,10:00,12:31,2h 31m,non-stop,No info,3179
+Vistara,03/01/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,17:45,21:34,27h 49m,3 stops,No info,34747
+GoAir,10/05/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,05:00,04:06,23h 6m,3 stops,No info,17193
+Air India,13/03/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,21:15,20:16,23h 1m,3 stops,No info,21061
+Multiple carriers,25/02/2023,Delhi,Cochin,SYNTHETIC_ROUTE,12:15,18:12,5h 57m,1 stop,No info,10749
+IndiGo,17/11/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,21:15,20:42,23h 27m,3 stops,No info,16021
+Multiple carriers,02/12/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,01:30,20:23,18h 53m,2 stops,No info,24481
+Air India,15/01/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,08:45,10:05,1h 20m,non-stop,No info,3516
+Air Asia,13/01/2023,Delhi,Cochin,SYNTHETIC_ROUTE,03:00,05:42,2h 42m,non-stop,No info,2379
+IndiGo,10/04/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,08:30,11:23,2h 53m,non-stop,No info,2355
+GoAir,16/01/2023,Chennai,Delhi,SYNTHETIC_ROUTE,08:45,16:53,8h 8m,1 stop,No info,5669
+GoAir,13/04/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,07:15,13:47,6h 32m,1 stop,No info,7761
+Vistara,19/07/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,22:15,05:34,7h 19m,1 stop,No info,10597
+Multiple carriers,10/09/2023,Chennai,Delhi,SYNTHETIC_ROUTE,01:45,03:36,25h 51m,3 stops,No info,33123
+IndiGo,09/05/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,14:30,14:04,23h 34m,3 stops,No info,17008
+GoAir,30/03/2023,Delhi,Cochin,SYNTHETIC_ROUTE,12:00,13:09,1h 9m,non-stop,No info,2542
+SpiceJet,18/06/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,00:00,08:16,8h 16m,1 stop,No info,8359
+IndiGo,09/08/2023,Chennai,Delhi,SYNTHETIC_ROUTE,07:30,09:20,25h 50m,3 stops,No info,16312
+Jet Airways,30/12/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,20:00,22:31,2h 31m,non-stop,No info,6131
+GoAir,19/01/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,12:30,13:54,25h 24m,3 stops,No info,19057
+Vistara,25/08/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,22:30,01:16,2h 46m,non-stop,No info,5740
+IndiGo,15/10/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,17:00,22:58,5h 58m,1 stop,No info,6865
+Vistara,13/10/2023,Chennai,Cochin,SYNTHETIC_ROUTE,15:00,09:30,18h 30m,2 stops,No info,23520
+SpiceJet,23/03/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,02:30,02:27,23h 57m,3 stops,No info,17204
+Air India,17/11/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,11:30,09:38,22h 8m,3 stops,No info,18280
+IndiGo,07/11/2023,Chennai,Cochin,SYNTHETIC_ROUTE,07:15,09:41,2h 26m,non-stop,No info,4679
+Jet Airways,13/10/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,18:30,11:42,17h 12m,2 stops,No info,23309
+Air Asia,05/04/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,03:00,05:07,2h 7m,non-stop,No info,1500
+Jet Airways,14/04/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,06:15,09:00,2h 45m,non-stop,No info,6142
+SpiceJet,01/02/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,17:15,21:14,3h 59m,1 stop,No info,6575
+GoAir,15/12/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,05:45,07:46,2h 1m,non-stop,No info,4153
+IndiGo,18/05/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,10:45,03:44,16h 59m,2 stops,No info,13425
+Jet Airways,18/06/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,07:45,01:52,18h 7m,2 stops,No info,23370
+IndiGo,05/10/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,10:00,17:18,7h 18m,1 stop,No info,7667
+IndiGo,26/06/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,05:45,15:59,10h 14m,2 stops,No info,10426
+Air Asia,04/03/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,04:30,06:21,1h 51m,non-stop,No info,1921
+Vistara,08/05/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,17:15,19:34,2h 19m,non-stop,No info,6393
+Multiple carriers,09/01/2023,Chennai,Cochin,SYNTHETIC_ROUTE,14:30,00:33,10h 3m,2 stops,No info,16179
+Jet Airways,21/11/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,13:15,15:40,2h 25m,non-stop,No info,4120
+Multiple carriers,29/08/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,00:45,20:06,19h 21m,2 stops,No info,22867
+Multiple carriers,13/04/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,11:00,17:16,6h 16m,1 stop,No info,9369
+Vistara,15/05/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,03:30,07:32,4h 2m,1 stop,No info,9792
+GoAir,21/11/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,09:30,12:05,2h 35m,non-stop,No info,2146
+Multiple carriers,13/04/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,04:15,09:57,29h 42m,3 stops,No info,34674
+Air India,01/01/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,21:45,00:31,2h 46m,non-stop,No info,4047
+Jet Airways,04/05/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,18:45,21:21,26h 36m,3 stops,No info,30047
+Vistara,30/01/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,18:00,20:03,2h 3m,non-stop,No info,4849
+Multiple carriers,18/04/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,07:45,23:32,15h 47m,2 stops,No info,19054
+IndiGo,12/02/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,10:15,12:49,2h 34m,non-stop,No info,4459
+Multiple carriers,07/12/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,10:30,20:42,10h 12m,2 stops,No info,17265
+Vistara,30/08/2023,Delhi,Cochin,SYNTHETIC_ROUTE,09:15,15:14,29h 59m,3 stops,No info,36256
+Air India,15/04/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,12:00,17:50,5h 50m,1 stop,No info,6659
+SpiceJet,25/05/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,00:45,03:53,27h 8m,3 stops,No info,19245
+Vistara,02/04/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,20:45,02:06,5h 21m,1 stop,No info,10951
+IndiGo,13/06/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,06:15,09:00,26h 45m,3 stops,No info,17536
+GoAir,28/05/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,21:00,13:23,16h 23m,2 stops,No info,11573
+Multiple carriers,09/08/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,08:30,19:20,10h 50m,2 stops,No info,15692
+Multiple carriers,05/08/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,23:30,21:52,22h 22m,3 stops,No info,30197
+Multiple carriers,18/06/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,15:15,18:08,2h 53m,non-stop,No info,7676
+Air Asia,06/10/2023,Delhi,Cochin,SYNTHETIC_ROUTE,04:00,07:31,27h 31m,3 stops,No info,18796
+Air India,05/10/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,13:00,18:32,29h 32m,3 stops,No info,24382
+Jet Airways,14/04/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,10:15,16:46,6h 31m,1 stop,No info,12730
+Air India,08/04/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,08:45,10:49,2h 4m,non-stop,No info,3079
+IndiGo,09/09/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,02:30,04:59,2h 29m,non-stop,No info,3490
+IndiGo,20/01/2023,Chennai,Cochin,SYNTHETIC_ROUTE,17:15,20:19,3h 4m,1 stop,No info,6478
+IndiGo,21/09/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,15:30,17:37,2h 7m,non-stop,No info,3138
+Vistara,22/10/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,16:00,18:37,2h 37m,non-stop,No info,6606
+SpiceJet,01/05/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,17:00,05:53,12h 53m,2 stops,No info,10787
+SpiceJet,15/06/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,08:45,11:22,2h 37m,non-stop,No info,3958
+Air Asia,24/02/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,22:15,19:19,21h 4m,3 stops,No info,17676
+Multiple carriers,26/10/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,22:30,06:59,8h 29m,1 stop,No info,13701
+Air India,17/07/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,21:45,02:17,28h 32m,3 stops,No info,25866
+Air India,04/04/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,22:45,07:19,8h 34m,1 stop,No info,7488
+Air India,10/05/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,17:30,02:21,8h 51m,1 stop,No info,9211
+Air India,03/06/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,21:15,16:32,19h 17m,2 stops,No info,17455
+GoAir,16/02/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,23:00,05:24,6h 24m,1 stop,No info,7323
+Multiple carriers,09/02/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,10:30,12:39,2h 9m,non-stop,No info,5255
+SpiceJet,23/08/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,09:45,14:59,29h 14m,3 stops,No info,19003
+Air Asia,29/08/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,06:15,17:13,10h 58m,2 stops,No info,11318
+Jet Airways,06/08/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,13:45,05:38,15h 53m,2 stops,No info,21519
+GoAir,12/08/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,10:15,14:42,4h 27m,1 stop,No info,3696
+Multiple carriers,20/12/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,05:30,07:22,1h 52m,non-stop,No info,3398
+IndiGo,02/07/2023,Chennai,Delhi,SYNTHETIC_ROUTE,12:45,04:46,16h 1m,2 stops,No info,13968
+SpiceJet,22/02/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,08:15,04:38,20h 23m,3 stops,No info,13538
+Vistara,30/11/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,08:00,10:28,2h 28m,non-stop,No info,4219
+Air Asia,17/04/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,19:00,09:36,14h 36m,2 stops,No info,10352
+Vistara,16/06/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,02:15,03:53,1h 38m,non-stop,No info,4674
+IndiGo,28/03/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,12:30,15:23,26h 53m,3 stops,No info,17245
+GoAir,15/01/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,23:00,03:08,28h 8m,3 stops,No info,17697
+SpiceJet,02/04/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,11:30,14:01,2h 31m,non-stop,No info,5194
+Air India,29/07/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,15:00,18:19,3h 19m,1 stop,No info,7305
+SpiceJet,30/05/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,06:45,07:09,24h 24m,3 stops,No info,15575
+Air India,01/08/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,18:00,20:04,26h 4m,3 stops,No info,21870
+GoAir,10/11/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,04:30,22:17,17h 47m,2 stops,No info,14069
+Air Asia,25/03/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,18:45,04:57,10h 12m,2 stops,No info,8759
+Jet Airways,21/10/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,17:00,18:16,25h 16m,3 stops,No info,31397
+IndiGo,12/09/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,07:15,06:26,23h 11m,3 stops,No info,18548
+Multiple carriers,02/12/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,05:00,21:56,16h 56m,2 stops,No info,23466
+Air India,13/09/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,07:00,19:52,12h 52m,2 stops,No info,14025
+Jet Airways,30/12/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,22:45,01:07,2h 22m,non-stop,No info,4358
+Vistara,14/05/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,07:00,01:18,18h 18m,2 stops,No info,21139
+SpiceJet,24/11/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,15:45,18:23,26h 38m,3 stops,No info,20067
+Air Asia,21/11/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,11:15,10:27,23h 12m,3 stops,No info,17580
+IndiGo,23/06/2023,Chennai,Cochin,SYNTHETIC_ROUTE,05:15,23:49,18h 34m,2 stops,No info,13998
+Vistara,19/05/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,18:45,03:22,8h 37m,1 stop,No info,11199
+IndiGo,26/04/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,10:00,18:34,8h 34m,1 stop,No info,6598
+Jet Airways,11/05/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,02:45,06:58,4h 13m,1 stop,No info,7236
+Air Asia,28/07/2023,Delhi,Cochin,SYNTHETIC_ROUTE,05:15,11:11,5h 56m,1 stop,No info,8084
+Air India,07/02/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,06:30,13:31,7h 1m,1 stop,No info,8788
+IndiGo,08/08/2023,Chennai,Delhi,SYNTHETIC_ROUTE,04:30,11:32,7h 2m,1 stop,No info,4793
+Jet Airways,08/01/2023,Delhi,Cochin,SYNTHETIC_ROUTE,18:45,23:13,4h 28m,1 stop,No info,10331
+SpiceJet,21/01/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,23:30,18:53,19h 23m,2 stops,No info,12260
+SpiceJet,07/04/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,22:00,01:25,3h 25m,1 stop,No info,6123
+Jet Airways,30/10/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,03:30,07:56,4h 26m,1 stop,No info,9075
+Air India,17/07/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,23:30,01:16,1h 46m,non-stop,No info,4742
+IndiGo,06/06/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,12:00,18:05,6h 5m,1 stop,No info,4395
+Air India,03/08/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,05:30,07:36,26h 6m,3 stops,No info,24116
+Vistara,26/11/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,20:30,06:05,9h 35m,1 stop,No info,12740
+IndiGo,16/04/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,17:45,19:16,1h 31m,non-stop,No info,1500
+GoAir,15/07/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,10:45,12:12,1h 27m,non-stop,No info,4428
+Jet Airways,22/01/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,06:00,18:43,12h 43m,2 stops,No info,18158
+Jet Airways,15/12/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,13:00,13:22,24h 22m,3 stops,No info,29294
+IndiGo,26/09/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,07:00,16:45,9h 45m,1 stop,No info,8249
+IndiGo,19/04/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,08:15,12:21,4h 6m,1 stop,No info,3972
+GoAir,20/08/2023,Chennai,Delhi,SYNTHETIC_ROUTE,08:15,01:32,17h 17m,2 stops,No info,14235
+Air India,03/06/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,10:15,05:52,19h 37m,2 stops,No info,18793
+GoAir,20/07/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,05:30,18:03,12h 33m,2 stops,No info,11054
+Vistara,26/08/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,21:00,05:31,8h 31m,1 stop,No info,14253
+Multiple carriers,27/06/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,11:00,13:43,2h 43m,non-stop,No info,6739
+SpiceJet,01/06/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,16:45,18:11,1h 26m,non-stop,No info,2817
+GoAir,11/12/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,08:15,01:00,16h 45m,2 stops,No info,11493
+Air India,22/12/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,14:30,02:53,12h 23m,2 stops,No info,13176
+Vistara,04/04/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,14:45,22:37,7h 52m,1 stop,No info,13760
+Air Asia,27/01/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,20:00,10:15,14h 15m,2 stops,No info,9425
+GoAir,12/12/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,04:15,08:01,27h 46m,3 stops,No info,17560
+GoAir,13/05/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,08:30,10:11,1h 41m,non-stop,No info,4711
+Air Asia,07/09/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,08:30,22:02,13h 32m,2 stops,No info,9607
+IndiGo,16/10/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,04:00,00:11,20h 11m,3 stops,No info,13917
+Jet Airways,05/03/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,13:45,17:42,27h 57m,3 stops,No info,31951
+SpiceJet,05/05/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,01:30,03:10,1h 40m,non-stop,No info,2129
+GoAir,28/06/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,06:30,11:51,29h 21m,3 stops,No info,19216
+IndiGo,05/02/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,00:30,11:14,10h 44m,2 stops,No info,11338
+IndiGo,05/03/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,18:00,02:44,8h 44m,1 stop,No info,6945
+SpiceJet,01/07/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,04:30,21:05,16h 35m,2 stops,No info,12902
+Vistara,29/06/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,19:15,23:28,4h 13m,1 stop,No info,7759
+Air India,23/11/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,01:30,07:01,5h 31m,1 stop,No info,6789
+Vistara,05/09/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,00:15,04:01,3h 46m,1 stop,No info,9375
+Air Asia,10/11/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,01:00,04:39,27h 39m,3 stops,No info,20953
+Air India,10/12/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,11:45,13:58,2h 13m,non-stop,No info,3340
+IndiGo,05/01/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,01:15,01:42,24h 27m,3 stops,No info,19020
+SpiceJet,06/03/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,23:30,16:44,17h 14m,2 stops,No info,12419
+Multiple carriers,12/08/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,10:00,13:04,3h 4m,1 stop,No info,9752
+GoAir,13/02/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,13:00,17:52,4h 52m,1 stop,No info,3954
+IndiGo,13/11/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,11:00,10:34,23h 34m,3 stops,No info,16463
+SpiceJet,12/01/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,10:30,20:11,9h 41m,1 stop,No info,7018
+Air India,05/10/2023,Chennai,Cochin,SYNTHETIC_ROUTE,17:00,05:48,12h 48m,2 stops,No info,12789
+SpiceJet,22/12/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,00:15,15:38,15h 23m,2 stops,No info,10652
+GoAir,15/12/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,22:45,10:53,12h 8m,2 stops,No info,9761
+Air India,24/09/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,23:00,01:04,2h 4m,non-stop,No info,5022
+GoAir,12/11/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,09:00,10:27,1h 27m,non-stop,No info,3336
+SpiceJet,30/08/2023,Chennai,Delhi,SYNTHETIC_ROUTE,17:30,06:49,13h 19m,2 stops,No info,9497
+Air Asia,23/03/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,04:30,08:36,4h 6m,1 stop,No info,7204
+Multiple carriers,19/10/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,07:30,09:35,26h 5m,3 stops,No info,30348
+Vistara,26/09/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,07:30,16:05,8h 35m,1 stop,No info,14013
+Vistara,31/01/2023,Chennai,Cochin,SYNTHETIC_ROUTE,16:00,21:43,5h 43m,1 stop,No info,9120
+Jet Airways,29/10/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,05:45,07:46,2h 1m,non-stop,No info,6807
+GoAir,20/11/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,09:00,10:20,1h 20m,non-stop,No info,1810
+SpiceJet,13/01/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,23:00,20:54,21h 54m,3 stops,No info,17851
+Vistara,07/02/2023,Chennai,Cochin,SYNTHETIC_ROUTE,19:45,03:39,7h 54m,1 stop,No info,11196
+Air Asia,11/11/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,15:15,17:56,2h 41m,non-stop,No info,5002
+Vistara,28/02/2023,Chennai,Cochin,SYNTHETIC_ROUTE,00:00,15:06,15h 6m,2 stops,No info,21156
+Air Asia,16/08/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,10:30,11:18,24h 48m,3 stops,No info,18350
+IndiGo,13/07/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,05:00,08:11,27h 11m,3 stops,No info,18967
+Air India,24/12/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,18:00,22:06,4h 6m,1 stop,No info,8220
+Multiple carriers,23/04/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,15:45,17:38,1h 53m,non-stop,No info,3294
+Vistara,18/05/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,20:00,22:04,2h 4m,non-stop,No info,5457
+GoAir,24/04/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,20:00,22:32,2h 32m,non-stop,No info,2676
+Jet Airways,07/02/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,03:30,11:32,8h 2m,1 stop,No info,11088
+Jet Airways,13/09/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,10:00,06:03,20h 3m,3 stops,No info,26827
+Air Asia,09/03/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,23:15,06:59,7h 44m,1 stop,No info,8343
+Air India,17/09/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,21:45,11:44,13h 59m,2 stops,No info,13535
+GoAir,30/06/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,04:45,20:53,16h 8m,2 stops,No info,10993
+GoAir,29/12/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,06:30,07:51,1h 21m,non-stop,No info,2840
+Air India,05/04/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,19:15,21:54,2h 39m,non-stop,No info,3695
+Air India,07/03/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,10:00,11:54,1h 54m,non-stop,No info,4512
+GoAir,25/08/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,21:00,13:50,16h 50m,2 stops,No info,11917
+Jet Airways,24/09/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,20:45,00:11,27h 26m,3 stops,No info,34562
+GoAir,23/12/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,01:30,13:39,12h 9m,2 stops,No info,11484
+Multiple carriers,18/11/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,14:00,04:25,14h 25m,2 stops,No info,17737
+Jet Airways,09/03/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,20:30,01:39,5h 9m,1 stop,No info,10447
+Multiple carriers,16/12/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,06:00,03:36,21h 36m,3 stops,No info,26631
+SpiceJet,03/05/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,21:00,23:46,2h 46m,non-stop,No info,4917
+Jet Airways,06/12/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,10:15,10:16,24h 1m,3 stops,No info,28828
+IndiGo,27/02/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,14:45,17:24,26h 39m,3 stops,No info,16780
+Vistara,02/04/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,16:30,06:47,14h 17m,2 stops,No info,18020
+Vistara,18/12/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,22:00,16:57,18h 57m,2 stops,No info,22603
+IndiGo,05/07/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,02:45,20:32,17h 47m,2 stops,No info,13399
+Jet Airways,20/08/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,01:45,08:12,6h 27m,1 stop,No info,10783
+Air Asia,08/03/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,01:45,07:53,6h 8m,1 stop,No info,5741
+Multiple carriers,11/04/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,03:30,16:33,13h 3m,2 stops,No info,19930
+Air Asia,25/01/2023,Chennai,Delhi,SYNTHETIC_ROUTE,06:15,08:43,2h 28m,non-stop,No info,4856
+SpiceJet,15/07/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,15:45,15:36,23h 51m,3 stops,No info,15278
+GoAir,16/09/2023,Chennai,Cochin,SYNTHETIC_ROUTE,04:45,07:15,2h 30m,non-stop,No info,2467
+GoAir,03/03/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,08:15,22:54,14h 39m,2 stops,No info,12004
+Air Asia,19/10/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,22:00,09:18,11h 18m,2 stops,No info,10750
+GoAir,14/08/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,02:45,15:09,12h 24m,2 stops,No info,10496
+IndiGo,20/07/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,06:45,13:32,6h 47m,1 stop,No info,7802
+GoAir,31/12/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,20:45,14:05,17h 20m,2 stops,No info,10825
+SpiceJet,12/12/2023,Delhi,Cochin,SYNTHETIC_ROUTE,08:15,22:23,14h 8m,2 stops,No info,9811
+Multiple carriers,15/08/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,07:45,10:12,2h 27m,non-stop,No info,4215
+IndiGo,22/06/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,23:00,18:52,19h 52m,2 stops,No info,13180
+Air Asia,17/03/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,22:30,00:32,2h 2m,non-stop,No info,2584
+Air India,04/04/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,00:30,03:34,27h 4m,3 stops,No info,23787
+Multiple carriers,21/05/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,16:45,02:01,9h 16m,1 stop,No info,13733
+Air Asia,12/02/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,09:45,09:40,23h 55m,3 stops,No info,19046
+GoAir,11/04/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,17:30,19:27,1h 57m,non-stop,No info,1500
+GoAir,03/01/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,03:30,23:49,20h 19m,3 stops,No info,15877
+Air India,07/11/2023,Chennai,Delhi,SYNTHETIC_ROUTE,16:15,19:05,26h 50m,3 stops,No info,22974
+Multiple carriers,13/10/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,04:15,07:38,3h 23m,1 stop,No info,6958
+Air India,11/10/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,03:00,04:55,1h 55m,non-stop,No info,3397
+GoAir,26/04/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,06:30,07:36,1h 6m,non-stop,No info,1576
+Jet Airways,26/08/2023,Delhi,Cochin,SYNTHETIC_ROUTE,00:30,18:13,17h 43m,2 stops,No info,21213
+Jet Airways,06/07/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,19:30,11:39,16h 9m,2 stops,No info,21418
+Air Asia,03/04/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,21:15,00:23,3h 8m,1 stop,No info,3171
+Multiple carriers,03/06/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,20:45,01:32,4h 47m,1 stop,No info,9515
+SpiceJet,09/01/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,17:45,20:40,26h 55m,3 stops,No info,17145
+Vistara,14/08/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,19:30,15:51,20h 21m,3 stops,No info,25263
+Jet Airways,11/04/2023,Chennai,Delhi,SYNTHETIC_ROUTE,22:45,10:43,11h 58m,2 stops,No info,19161
+SpiceJet,01/12/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,15:15,03:52,12h 37m,2 stops,No info,12325
+Multiple carriers,23/03/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,07:15,18:12,10h 57m,2 stops,No info,15955
+Jet Airways,29/06/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,22:45,01:40,2h 55m,non-stop,No info,7144
+Vistara,24/08/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,23:45,22:10,22h 25m,3 stops,No info,28770
+Vistara,09/01/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,14:30,20:04,5h 34m,1 stop,No info,9668
+SpiceJet,27/06/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,21:15,22:25,25h 10m,3 stops,No info,17529
+Air India,18/08/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,18:30,20:17,1h 47m,non-stop,No info,5084
+Air Asia,07/01/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,18:00,20:04,26h 4m,3 stops,No info,17136
+IndiGo,18/12/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,08:00,04:23,20h 23m,3 stops,No info,15907
+GoAir,16/12/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,00:15,01:48,1h 33m,non-stop,No info,3585
+GoAir,08/04/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,23:45,04:44,28h 59m,3 stops,No info,18761
+Air Asia,19/08/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,06:45,08:18,1h 33m,non-stop,No info,2895
+Air India,09/01/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,17:30,13:16,19h 46m,2 stops,No info,17610
+Vistara,19/09/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,19:30,01:26,5h 56m,1 stop,No info,11258
+Air Asia,01/02/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,00:45,00:43,23h 58m,3 stops,No info,18534
+SpiceJet,28/05/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,19:45,22:32,2h 47m,non-stop,No info,4089
+IndiGo,26/02/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,06:45,09:30,2h 45m,non-stop,No info,5051
+GoAir,15/12/2023,Chennai,Delhi,SYNTHETIC_ROUTE,07:00,09:46,2h 46m,non-stop,No info,3237
+Air India,21/02/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,00:45,02:27,1h 42m,non-stop,No info,2276
+Multiple carriers,17/01/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,14:00,23:49,9h 49m,1 stop,No info,13306
+Air Asia,04/02/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,20:00,00:55,4h 55m,1 stop,No info,6533
+Air Asia,26/08/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,16:15,16:46,24h 31m,3 stops,No info,16609
+Vistara,06/02/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,14:15,16:53,26h 38m,3 stops,No info,30989
+Multiple carriers,08/04/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,00:15,12:16,12h 1m,2 stops,No info,18015
+Multiple carriers,16/06/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,23:00,03:57,4h 57m,1 stop,No info,7927
+Vistara,31/07/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,06:15,08:45,2h 30m,non-stop,No info,6476
+Air Asia,09/03/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,23:00,04:06,29h 6m,3 stops,No info,20784
+Multiple carriers,06/08/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,09:45,10:53,1h 8m,non-stop,No info,5404
+GoAir,30/10/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,09:45,03:25,17h 40m,2 stops,No info,14296
+Vistara,03/11/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,11:30,13:59,26h 29m,3 stops,No info,31190
+GoAir,29/04/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,01:00,04:03,3h 3m,1 stop,No info,5683
+IndiGo,08/09/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,14:00,15:06,1h 6m,non-stop,No info,2879
+IndiGo,27/08/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,12:30,23:44,11h 14m,2 stops,No info,10536
+SpiceJet,16/08/2023,Chennai,Cochin,SYNTHETIC_ROUTE,09:45,10:47,1h 2m,non-stop,No info,3430
+Vistara,18/09/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,10:30,20:12,9h 42m,1 stop,No info,13563
+GoAir,15/01/2023,Chennai,Cochin,SYNTHETIC_ROUTE,14:15,01:19,11h 4m,2 stops,No info,9939
+Multiple carriers,03/04/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,19:00,18:50,23h 50m,3 stops,No info,30786
+Vistara,05/03/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,05:15,07:01,1h 46m,non-stop,No info,5529
+Jet Airways,16/01/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,04:15,05:38,1h 23m,non-stop,No info,5935
+SpiceJet,29/07/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,15:15,16:39,1h 24m,non-stop,No info,1500
+SpiceJet,26/04/2023,Delhi,Cochin,SYNTHETIC_ROUTE,05:45,18:05,12h 20m,2 stops,No info,11501
+Air India,30/03/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,12:15,10:34,22h 19m,3 stops,No info,19974
+Air India,07/03/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,16:30,05:15,12h 45m,2 stops,No info,11719
+Air Asia,14/05/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,23:30,21:41,22h 11m,3 stops,No info,15130
+Air India,21/04/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,14:15,20:05,5h 50m,1 stop,No info,8579
+GoAir,12/04/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,00:45,23:27,22h 42m,3 stops,No info,15151
+Air Asia,19/02/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,03:30,06:48,3h 18m,1 stop,No info,5014
+GoAir,17/11/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,16:45,21:49,5h 4m,1 stop,No info,7110
+GoAir,20/04/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,03:45,00:50,21h 5m,3 stops,No info,16462
+SpiceJet,11/08/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,20:30,19:06,22h 36m,3 stops,No info,16988
+Vistara,02/10/2023,Chennai,Delhi,SYNTHETIC_ROUTE,05:30,07:45,2h 15m,non-stop,No info,3904
+GoAir,26/11/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,07:30,12:23,28h 53m,3 stops,No info,20540
+Jet Airways,11/10/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,18:45,17:46,23h 1m,3 stops,No info,30525
+GoAir,04/09/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,14:15,08:18,18h 3m,2 stops,No info,13482
+Vistara,23/01/2023,Delhi,Cochin,SYNTHETIC_ROUTE,14:00,18:23,4h 23m,1 stop,No info,9742
+Multiple carriers,05/01/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,22:00,12:06,14h 6m,2 stops,No info,17880
+Multiple carriers,18/08/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,22:15,23:43,1h 28m,non-stop,No info,4413
+Multiple carriers,11/05/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,19:00,04:38,9h 38m,1 stop,No info,14717
+Jet Airways,12/10/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,10:30,19:42,9h 12m,1 stop,No info,13842
+SpiceJet,12/12/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,22:45,06:20,7h 35m,1 stop,No info,7320
+GoAir,28/01/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,00:00,01:38,25h 38m,3 stops,No info,16936
+Multiple carriers,20/08/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,02:15,10:33,8h 18m,1 stop,No info,13710
+GoAir,25/05/2023,Chennai,Delhi,SYNTHETIC_ROUTE,01:30,01:18,23h 48m,3 stops,No info,15128
+SpiceJet,16/09/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,03:30,12:11,8h 41m,1 stop,No info,8210
+Jet Airways,16/08/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,15:45,17:03,1h 18m,non-stop,No info,2931
+Jet Airways,28/12/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,10:30,16:41,6h 11m,1 stop,No info,8835
+IndiGo,23/09/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,09:15,13:29,4h 14m,1 stop,No info,5037
+Multiple carriers,09/07/2023,Chennai,Cochin,SYNTHETIC_ROUTE,06:00,16:51,10h 51m,2 stops,No info,17604
+Air Asia,31/08/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,05:00,07:31,2h 31m,non-stop,No info,3758
+Jet Airways,18/04/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,22:00,05:02,7h 2m,1 stop,No info,9954
+SpiceJet,20/04/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,02:15,12:30,10h 15m,2 stops,No info,9076
+IndiGo,05/06/2023,Chennai,Cochin,SYNTHETIC_ROUTE,16:45,08:41,15h 56m,2 stops,No info,12002
+SpiceJet,13/12/2023,Delhi,Cochin,SYNTHETIC_ROUTE,12:45,01:41,12h 56m,2 stops,No info,11968
+SpiceJet,15/06/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,07:00,08:39,25h 39m,3 stops,No info,16255
+SpiceJet,16/07/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,01:15,02:17,1h 2m,non-stop,No info,2849
+SpiceJet,18/04/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,08:00,06:15,22h 15m,3 stops,No info,17356
+GoAir,15/08/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,01:30,19:46,18h 16m,2 stops,No info,11575
+IndiGo,27/12/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,21:15,13:36,16h 21m,2 stops,No info,13851
+IndiGo,07/02/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,13:45,16:02,2h 17m,non-stop,No info,4924
+Multiple carriers,25/04/2023,Chennai,Delhi,SYNTHETIC_ROUTE,17:30,16:32,23h 2m,3 stops,No info,29444
+IndiGo,23/02/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,23:45,02:45,3h 0m,non-stop,No info,4585
+IndiGo,07/01/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,11:00,19:40,8h 40m,1 stop,No info,9002
+Multiple carriers,18/07/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,06:15,17:43,11h 28m,2 stops,No info,17488
+Jet Airways,22/02/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,13:30,16:01,2h 31m,non-stop,No info,7231
+Air India,11/01/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,06:45,10:25,3h 40m,1 stop,No info,6209
+Multiple carriers,20/01/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,23:00,05:33,6h 33m,1 stop,No info,8936
+IndiGo,28/07/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,04:30,06:47,2h 17m,non-stop,No info,4732
+SpiceJet,30/04/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,17:45,04:16,10h 31m,2 stops,No info,8500
+SpiceJet,30/03/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,14:30,03:31,13h 1m,2 stops,No info,8822
+Air Asia,17/06/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,20:45,00:48,4h 3m,1 stop,No info,5601
+SpiceJet,31/07/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,06:30,17:15,10h 45m,2 stops,No info,10548
+GoAir,17/01/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,22:00,05:34,7h 34m,1 stop,No info,6767
+GoAir,23/03/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,16:30,03:32,11h 2m,2 stops,No info,11021
+IndiGo,20/08/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,09:30,13:19,27h 49m,3 stops,No info,19307
+GoAir,28/07/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,02:00,14:19,12h 19m,2 stops,No info,10399
+GoAir,09/06/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,05:30,10:43,5h 13m,1 stop,No info,5569
+Multiple carriers,29/07/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,17:15,19:39,2h 24m,non-stop,No info,5957
+SpiceJet,15/09/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,11:00,16:48,5h 48m,1 stop,No info,5422
+Multiple carriers,21/09/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,01:00,20:30,19h 30m,2 stops,No info,22741
+Vistara,07/03/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,17:00,17:16,24h 16m,3 stops,No info,30061
+IndiGo,02/11/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,18:00,00:20,6h 20m,1 stop,No info,4880
+Air India,29/01/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,21:45,20:15,22h 30m,3 stops,No info,19756
+Air India,21/08/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,11:00,13:35,2h 35m,non-stop,No info,4697
+Air Asia,27/10/2023,Delhi,Cochin,SYNTHETIC_ROUTE,15:15,00:07,8h 52m,1 stop,No info,9053
+Multiple carriers,20/01/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,19:45,21:09,1h 24m,non-stop,No info,5119
+GoAir,05/07/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,15:15,10:18,19h 3m,2 stops,No info,13680
+Multiple carriers,08/01/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,06:45,07:59,1h 14m,non-stop,No info,2336
+Jet Airways,14/04/2023,Chennai,Delhi,SYNTHETIC_ROUTE,19:45,22:28,2h 43m,non-stop,No info,7309
+Jet Airways,26/12/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,07:15,07:49,24h 34m,3 stops,No info,29941
+SpiceJet,10/08/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,15:00,07:46,16h 46m,2 stops,No info,13206
+Multiple carriers,19/01/2023,Chennai,Cochin,SYNTHETIC_ROUTE,23:15,02:19,3h 4m,1 stop,No info,7664
+SpiceJet,30/12/2023,Delhi,Cochin,SYNTHETIC_ROUTE,09:30,11:46,2h 16m,non-stop,No info,4872
+Air Asia,07/10/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,05:00,10:11,29h 11m,3 stops,No info,18383
+Multiple carriers,26/05/2023,Chennai,Delhi,SYNTHETIC_ROUTE,08:15,10:06,1h 51m,non-stop,No info,4732
+IndiGo,12/06/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,14:00,15:34,1h 34m,non-stop,No info,2578
+Air Asia,18/10/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,13:45,18:09,4h 24m,1 stop,No info,6099
+Air Asia,18/02/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,05:00,07:17,2h 17m,non-stop,No info,2850
+GoAir,08/01/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,03:45,13:12,9h 27m,1 stop,No info,7271
+Jet Airways,28/07/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,16:45,11:46,19h 1m,2 stops,No info,23595
+SpiceJet,24/08/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,11:00,14:20,27h 20m,3 stops,No info,19869
+SpiceJet,25/02/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,02:00,01:03,23h 3m,3 stops,No info,15510
+GoAir,22/03/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,05:00,14:03,9h 3m,1 stop,No info,6538
+Jet Airways,19/06/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,16:00,20:08,28h 8m,3 stops,No info,34092
+GoAir,16/06/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,05:30,07:28,1h 58m,non-stop,No info,3956
+Multiple carriers,02/07/2023,Chennai,Cochin,SYNTHETIC_ROUTE,22:00,11:14,13h 14m,2 stops,No info,17638
+Jet Airways,15/07/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,18:30,01:53,7h 23m,1 stop,No info,12617
+Multiple carriers,29/04/2023,Chennai,Cochin,SYNTHETIC_ROUTE,22:00,09:30,11h 30m,2 stops,No info,15380
+Multiple carriers,11/03/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,19:00,05:44,10h 44m,2 stops,No info,16854
+Air Asia,24/04/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,09:15,13:51,28h 36m,3 stops,No info,18366
+Vistara,21/08/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,16:45,19:24,2h 39m,non-stop,No info,3783
+GoAir,13/11/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,21:00,01:54,28h 54m,3 stops,No info,21329
+SpiceJet,30/09/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,13:15,14:35,1h 20m,non-stop,No info,1523
+Vistara,05/07/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,15:00,16:48,1h 48m,non-stop,No info,5370
+Jet Airways,14/09/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,13:30,15:35,2h 5m,non-stop,No info,5018
+Multiple carriers,31/08/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,05:15,21:56,16h 41m,2 stops,No info,21648
+GoAir,05/10/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,02:45,04:46,2h 1m,non-stop,No info,1687
+IndiGo,26/06/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,16:00,08:52,16h 52m,2 stops,No info,11516
+GoAir,26/12/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,11:15,12:39,1h 24m,non-stop,No info,3362
+Jet Airways,04/08/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,04:00,14:53,10h 53m,2 stops,No info,15421
+Air India,21/05/2023,Delhi,Cochin,SYNTHETIC_ROUTE,16:00,13:08,21h 8m,3 stops,No info,17950
+GoAir,25/12/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,17:15,03:16,10h 1m,2 stops,No info,11189
+Air Asia,10/10/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,08:15,11:52,3h 37m,1 stop,No info,6893
+Multiple carriers,27/06/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,18:45,22:04,27h 19m,3 stops,No info,34346
+GoAir,22/12/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,17:15,03:22,10h 7m,2 stops,No info,8749
+Air India,11/05/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,11:45,22:43,10h 58m,2 stops,No info,13815
+Vistara,27/08/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,10:00,07:06,21h 6m,3 stops,No info,26298
+GoAir,11/05/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,15:45,11:37,19h 52m,2 stops,No info,13301
+Multiple carriers,02/01/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,19:15,08:49,13h 34m,2 stops,No info,20005
+Vistara,13/01/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,21:15,01:18,4h 3m,1 stop,No info,6831
+Jet Airways,14/02/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,16:30,18:45,2h 15m,non-stop,No info,4025
+Multiple carriers,19/02/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,16:30,19:10,26h 40m,3 stops,No info,32928
+SpiceJet,06/02/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,02:30,20:05,17h 35m,2 stops,No info,14124
+Jet Airways,09/07/2023,Delhi,Cochin,SYNTHETIC_ROUTE,15:45,17:45,2h 0m,non-stop,No info,4024
+IndiGo,06/02/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,04:30,05:38,25h 8m,3 stops,No info,18825
+Vistara,02/02/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,11:30,19:13,7h 43m,1 stop,No info,12699
+Vistara,10/05/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,20:15,21:28,1h 13m,non-stop,No info,3866
+Air Asia,09/01/2023,Chennai,Delhi,SYNTHETIC_ROUTE,09:15,10:49,1h 34m,non-stop,No info,3800
+Vistara,18/05/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,06:45,02:30,19h 45m,2 stops,No info,25673
+Air Asia,10/04/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,09:30,09:55,24h 25m,3 stops,No info,19254
+SpiceJet,19/05/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,12:00,07:42,19h 42m,2 stops,No info,13171
+Air India,25/10/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,23:45,07:11,7h 26m,1 stop,No info,9064
+Multiple carriers,05/06/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,15:30,10:36,19h 6m,2 stops,No info,23883
+Vistara,16/09/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,15:45,22:17,6h 32m,1 stop,No info,11427
+Air India,24/11/2023,Delhi,Cochin,SYNTHETIC_ROUTE,08:45,22:43,13h 58m,2 stops,No info,14409
+Air India,18/01/2023,Delhi,Cochin,SYNTHETIC_ROUTE,15:00,02:51,11h 51m,2 stops,No info,10907
+Air Asia,27/05/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,04:45,07:20,2h 35m,non-stop,No info,1717
+IndiGo,04/02/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,03:15,11:11,7h 56m,1 stop,No info,7278
+IndiGo,23/02/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,02:45,04:45,2h 0m,non-stop,No info,1500
+Air Asia,26/03/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,07:45,04:54,21h 9m,3 stops,No info,15099
+Air Asia,11/08/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,18:15,19:32,1h 17m,non-stop,No info,1951
+Multiple carriers,03/05/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,05:45,05:42,23h 57m,3 stops,No info,31597
+Vistara,23/09/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,11:00,16:36,5h 36m,1 stop,No info,11032
+Air Asia,25/03/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,06:15,23:11,16h 56m,2 stops,No info,12982
+Air Asia,29/04/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,04:00,05:13,1h 13m,non-stop,No info,2215
+Jet Airways,03/10/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,14:30,03:48,13h 18m,2 stops,No info,19133
+Multiple carriers,25/11/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,21:00,23:21,2h 21m,non-stop,No info,4343
+Air India,01/04/2023,Delhi,Cochin,SYNTHETIC_ROUTE,05:00,07:36,26h 36m,3 stops,No info,23283
+Vistara,19/03/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,01:15,03:12,1h 57m,non-stop,No info,3925
+Air Asia,15/05/2023,Chennai,Delhi,SYNTHETIC_ROUTE,04:45,06:58,2h 13m,non-stop,No info,4657
+Vistara,09/10/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,15:45,06:19,14h 34m,2 stops,No info,20585
+Jet Airways,22/04/2023,Chennai,Cochin,SYNTHETIC_ROUTE,13:30,20:10,6h 40m,1 stop,No info,12409
+Jet Airways,08/04/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,12:15,12:40,24h 25m,3 stops,No info,30407
+SpiceJet,14/04/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,06:00,09:39,27h 39m,3 stops,No info,17264
+Air Asia,03/08/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,23:00,00:10,1h 10m,non-stop,No info,4326
+GoAir,15/08/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,01:15,03:15,2h 0m,non-stop,No info,2242
+SpiceJet,20/10/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,18:00,19:42,25h 42m,3 stops,No info,19996
+Vistara,20/03/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,17:15,19:47,26h 32m,3 stops,No info,32613
+Air Asia,12/06/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,06:00,23:42,17h 42m,2 stops,No info,14762
+Air Asia,30/01/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,12:30,23:33,11h 3m,2 stops,No info,8322
+IndiGo,09/11/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,10:00,14:14,4h 14m,1 stop,No info,6392
+Multiple carriers,20/11/2023,Delhi,Cochin,SYNTHETIC_ROUTE,07:45,06:59,23h 14m,3 stops,No info,29129
+SpiceJet,11/07/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,20:45,23:42,2h 57m,non-stop,No info,2368
+Jet Airways,27/02/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,03:30,00:51,21h 21m,3 stops,No info,26345
+Multiple carriers,11/04/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,01:45,03:38,1h 53m,non-stop,No info,5182
+Air Asia,23/05/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,04:30,06:55,2h 25m,non-stop,No info,2357
+Multiple carriers,04/08/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,15:15,16:21,1h 6m,non-stop,No info,6000
+Air Asia,11/09/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,07:45,05:18,21h 33m,3 stops,No info,15502
+Multiple carriers,19/06/2023,Chennai,Cochin,SYNTHETIC_ROUTE,05:00,06:45,1h 45m,non-stop,No info,3001
+SpiceJet,12/02/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,17:00,23:40,6h 40m,1 stop,No info,7335
+Air India,08/05/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,03:15,18:12,14h 57m,2 stops,No info,12568
+GoAir,21/02/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,09:00,11:55,2h 55m,non-stop,No info,3628
+Multiple carriers,05/01/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,01:30,05:08,3h 38m,1 stop,No info,8116
+IndiGo,22/01/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,23:00,14:32,15h 32m,2 stops,No info,11460
+IndiGo,25/08/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,01:45,21:56,20h 11m,3 stops,No info,15711
+Air India,20/07/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,14:45,22:30,7h 45m,1 stop,No info,7243
+Air Asia,25/04/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,06:00,09:54,3h 54m,1 stop,No info,5161
+Vistara,08/07/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,06:15,11:58,5h 43m,1 stop,No info,11878
+Air Asia,18/10/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,04:00,05:27,1h 27m,non-stop,No info,1964
+Air Asia,28/10/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,15:15,01:55,10h 40m,2 stops,No info,9063
+Vistara,13/09/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,20:00,09:43,13h 43m,2 stops,No info,17411
+Jet Airways,24/09/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,06:15,11:59,29h 44m,3 stops,No info,34768
+Jet Airways,27/04/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,07:00,12:39,5h 39m,1 stop,No info,11978
+Multiple carriers,26/03/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,19:45,05:05,9h 20m,1 stop,No info,13998
+IndiGo,12/09/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,23:45,11:44,11h 59m,2 stops,No info,9614
+IndiGo,05/12/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,05:00,07:31,2h 31m,non-stop,No info,2698
+Air India,01/07/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,19:45,00:06,28h 21m,3 stops,No info,25347
+Jet Airways,24/01/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,05:00,08:48,3h 48m,1 stop,No info,7555
+GoAir,09/07/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,14:00,05:07,15h 7m,2 stops,No info,10896
+SpiceJet,05/01/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,15:00,17:04,2h 4m,non-stop,No info,1860
+Multiple carriers,06/04/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,10:45,12:32,1h 47m,non-stop,No info,5943
+Vistara,07/09/2023,Delhi,Cochin,SYNTHETIC_ROUTE,13:30,04:06,14h 36m,2 stops,No info,20764
+IndiGo,20/04/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,09:30,08:54,23h 24m,3 stops,No info,18545
+Air India,18/06/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,22:30,04:00,5h 30m,1 stop,No info,8663
+GoAir,17/11/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,07:45,10:40,2h 55m,non-stop,No info,1612
+Air India,25/04/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,01:15,07:27,6h 12m,1 stop,No info,6299
+SpiceJet,01/02/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,20:45,23:29,2h 44m,non-stop,No info,2591
+Multiple carriers,25/10/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,10:00,14:30,4h 30m,1 stop,No info,9363
+Air Asia,28/04/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,15:45,17:03,1h 18m,non-stop,No info,3790
+Air Asia,08/06/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,14:00,16:36,2h 36m,non-stop,No info,4783
+GoAir,25/07/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,15:30,19:58,28h 28m,3 stops,No info,19791
+Air India,27/05/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,20:15,19:01,22h 46m,3 stops,No info,19131
+SpiceJet,19/12/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,19:45,21:19,1h 34m,non-stop,No info,3314
+IndiGo,20/06/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,12:15,13:54,1h 39m,non-stop,No info,4040
+Multiple carriers,24/04/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,11:45,15:46,28h 1m,3 stops,No info,33632
+Jet Airways,06/05/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,03:15,07:56,4h 41m,1 stop,No info,11187
+Vistara,04/06/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,05:15,11:27,6h 12m,1 stop,No info,9929
+Vistara,22/01/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,09:00,16:08,7h 8m,1 stop,No info,11822
+Air Asia,05/03/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,17:15,12:38,19h 23m,2 stops,No info,12190
+IndiGo,12/02/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,14:00,02:29,12h 29m,2 stops,No info,12423
+Air Asia,01/11/2023,Delhi,Cochin,SYNTHETIC_ROUTE,22:45,01:43,26h 58m,3 stops,No info,18106
+Multiple carriers,07/05/2023,Delhi,Cochin,SYNTHETIC_ROUTE,23:15,00:38,1h 23m,non-stop,No info,5997
+Multiple carriers,15/01/2023,Delhi,Cochin,SYNTHETIC_ROUTE,02:45,11:12,8h 27m,1 stop,No info,13341
+Air Asia,31/12/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,10:15,03:58,17h 43m,2 stops,No info,11529
+GoAir,11/04/2023,Delhi,Cochin,SYNTHETIC_ROUTE,06:45,08:32,1h 47m,non-stop,No info,2607
+Air Asia,20/05/2023,Chennai,Delhi,SYNTHETIC_ROUTE,07:45,09:09,1h 24m,non-stop,No info,3218
+Multiple carriers,18/12/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,12:45,14:11,25h 26m,3 stops,No info,29450
+SpiceJet,06/06/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,01:45,02:48,1h 3m,non-stop,No info,3214
+SpiceJet,02/08/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,03:45,12:16,8h 31m,1 stop,No info,8139
+Vistara,19/10/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,17:00,23:57,6h 57m,1 stop,No info,9972
+GoAir,06/02/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,22:30,04:15,29h 45m,3 stops,No info,18309
+Jet Airways,21/12/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,12:45,03:30,14h 45m,2 stops,No info,19846
+Vistara,29/12/2023,Chennai,Delhi,SYNTHETIC_ROUTE,15:00,17:48,2h 48m,non-stop,No info,5178
+IndiGo,15/01/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,16:00,20:34,4h 34m,1 stop,No info,4336
+GoAir,10/04/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,20:15,22:38,2h 23m,non-stop,No info,3357
+Air Asia,24/11/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,00:30,00:09,23h 39m,3 stops,No info,18532
+Vistara,09/11/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,08:30,13:26,28h 56m,3 stops,No info,32650
+Air Asia,15/09/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,14:00,16:04,26h 4m,3 stops,No info,20056
+GoAir,13/10/2023,Chennai,Delhi,SYNTHETIC_ROUTE,07:00,15:23,8h 23m,1 stop,No info,8187
+Air India,13/10/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,14:15,18:54,4h 39m,1 stop,No info,5699
+Air India,21/04/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,04:45,02:52,22h 7m,3 stops,No info,22049
+Jet Airways,17/07/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,00:00,17:58,17h 58m,2 stops,No info,22630
+Air Asia,07/04/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,15:15,21:46,6h 31m,1 stop,No info,8009
+Multiple carriers,17/01/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,09:00,15:19,6h 19m,1 stop,No info,11998
+Air India,18/05/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,09:00,04:05,19h 5m,2 stops,No info,18444
+SpiceJet,16/11/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,20:30,22:19,25h 49m,3 stops,No info,19258
+Vistara,21/09/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,03:15,19:23,16h 8m,2 stops,No info,19115
+Multiple carriers,16/07/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,19:00,19:06,24h 6m,3 stops,No info,31259
+GoAir,19/08/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,14:00,15:12,25h 12m,3 stops,No info,19429
+GoAir,24/06/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,05:45,14:28,8h 43m,1 stop,No info,7328
+Air India,27/04/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,21:30,21:46,24h 16m,3 stops,No info,19568
+Air India,24/01/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,01:30,20:37,19h 7m,2 stops,No info,18571
+GoAir,05/02/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,06:30,06:55,24h 25m,3 stops,No info,17619
+Multiple carriers,05/08/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,11:30,14:10,26h 40m,3 stops,No info,30010
+Air Asia,22/07/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,16:45,16:52,24h 7m,3 stops,No info,18494
+Jet Airways,03/09/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,10:00,15:12,5h 12m,1 stop,No info,10544
+Vistara,21/02/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,01:00,17:25,16h 25m,2 stops,No info,22548
+Air India,21/12/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,09:30,11:56,2h 26m,non-stop,No info,5093
+IndiGo,07/07/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,16:00,02:25,10h 25m,2 stops,No info,8846
+GoAir,12/03/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,02:15,06:59,28h 44m,3 stops,No info,17637
+Jet Airways,18/06/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,08:00,18:50,10h 50m,2 stops,No info,16700
+Multiple carriers,29/04/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,05:30,08:10,2h 40m,non-stop,No info,6597
+GoAir,15/11/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,15:45,18:09,2h 24m,non-stop,No info,3153
+GoAir,02/10/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,00:15,02:02,1h 47m,non-stop,No info,1500
+IndiGo,17/07/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,23:15,17:52,18h 37m,2 stops,No info,12159
+IndiGo,22/07/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,01:00,18:38,17h 38m,2 stops,No info,13043
+IndiGo,18/12/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,09:45,21:20,11h 35m,2 stops,No info,11405
+Multiple carriers,13/11/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,11:15,14:41,27h 26m,3 stops,No info,33270
+Multiple carriers,24/01/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,17:45,20:52,27h 7m,3 stops,No info,32293
+Jet Airways,31/12/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,02:00,10:36,8h 36m,1 stop,No info,11178
+SpiceJet,23/07/2023,Delhi,Cochin,SYNTHETIC_ROUTE,21:45,05:46,8h 1m,1 stop,No info,6931
+SpiceJet,16/06/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,18:00,20:50,2h 50m,non-stop,No info,1905
+IndiGo,14/11/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,04:00,05:41,1h 41m,non-stop,No info,4563
+Multiple carriers,01/09/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,06:45,16:41,9h 56m,1 stop,No info,12323
+GoAir,05/02/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,16:00,04:27,12h 27m,2 stops,No info,8739
+Vistara,30/04/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,23:00,10:48,11h 48m,2 stops,No info,18293
+IndiGo,20/06/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,16:00,22:31,6h 31m,1 stop,No info,6939
+GoAir,01/02/2023,Delhi,Cochin,SYNTHETIC_ROUTE,23:30,02:00,2h 30m,non-stop,No info,4909
+IndiGo,02/11/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,20:45,23:42,2h 57m,non-stop,No info,1757
+GoAir,18/02/2023,Chennai,Delhi,SYNTHETIC_ROUTE,16:30,00:25,7h 55m,1 stop,No info,5261
+IndiGo,27/10/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,22:30,04:05,5h 35m,1 stop,No info,7575
+Jet Airways,22/08/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,03:30,06:20,2h 50m,non-stop,No info,5992
+Vistara,27/11/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,22:00,15:32,17h 32m,2 stops,No info,20620
+SpiceJet,18/07/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,19:15,20:52,1h 37m,non-stop,No info,1827
+SpiceJet,15/12/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,23:45,23:08,23h 23m,3 stops,No info,17524
+GoAir,10/04/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,07:00,18:04,11h 4m,2 stops,No info,7861
+Air India,01/03/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,19:30,21:48,2h 18m,non-stop,No info,5525
+Jet Airways,01/06/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,10:00,15:51,5h 51m,1 stop,No info,9074
+IndiGo,17/10/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,16:00,15:55,23h 55m,3 stops,No info,17422
+Air India,31/01/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,20:15,04:04,7h 49m,1 stop,No info,9712
+Air India,11/07/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,02:30,20:10,17h 40m,2 stops,No info,17199
+IndiGo,06/04/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,12:45,00:28,11h 43m,2 stops,No info,10621
+Air India,22/08/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,20:15,21:18,1h 3m,non-stop,No info,2432
+Vistara,21/10/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,23:00,19:39,20h 39m,3 stops,No info,28575
+Air Asia,03/06/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,05:15,00:06,18h 51m,2 stops,No info,13730
+Air India,28/12/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,03:30,17:25,13h 55m,2 stops,No info,13056
+Air Asia,18/12/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,22:00,00:08,26h 8m,3 stops,No info,20199
+Multiple carriers,01/09/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,13:45,17:15,3h 30m,1 stop,No info,7843
+Jet Airways,15/04/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,09:45,16:52,7h 7m,1 stop,No info,9811
+IndiGo,09/09/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,07:45,10:56,27h 11m,3 stops,No info,18625
+SpiceJet,04/08/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,20:30,05:32,9h 2m,1 stop,No info,5872
+Jet Airways,01/05/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,07:45,16:22,8h 37m,1 stop,No info,12886
+Vistara,07/07/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,09:30,15:33,6h 3m,1 stop,No info,11575
+Air Asia,25/06/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,09:30,01:19,15h 49m,2 stops,No info,11312
+Jet Airways,21/08/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,01:45,13:07,11h 22m,2 stops,No info,16599
+GoAir,15/05/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,01:30,18:11,16h 41m,2 stops,No info,13000
+Air India,10/04/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,13:45,10:58,21h 13m,3 stops,No info,21241
+Air Asia,15/06/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,15:15,04:05,12h 50m,2 stops,No info,8743
+Vistara,21/08/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,05:00,08:35,27h 35m,3 stops,No info,33069
+Air India,17/10/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,05:45,12:53,7h 8m,1 stop,No info,8924
+Air India,15/11/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,21:15,23:07,1h 52m,non-stop,No info,2914
+GoAir,20/02/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,17:30,04:51,11h 21m,2 stops,No info,8395
+Jet Airways,03/03/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,02:00,12:49,10h 49m,2 stops,No info,17491
+Air India,29/01/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,17:00,18:45,1h 45m,non-stop,No info,2110
+Air Asia,10/01/2023,Delhi,Cochin,SYNTHETIC_ROUTE,14:15,15:50,25h 35m,3 stops,No info,16864
+Air Asia,26/05/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,10:45,12:07,1h 22m,non-stop,No info,3653
+Jet Airways,08/12/2023,Delhi,Cochin,SYNTHETIC_ROUTE,17:30,04:17,10h 47m,2 stops,No info,15342
+GoAir,02/07/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,18:45,23:32,28h 47m,3 stops,No info,19056
+Jet Airways,23/12/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,06:30,22:53,16h 23m,2 stops,No info,20806
+SpiceJet,19/04/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,09:15,12:38,3h 23m,1 stop,No info,3499
+Jet Airways,28/12/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,04:30,21:45,17h 15m,2 stops,No info,22200
+GoAir,19/11/2023,Delhi,Cochin,SYNTHETIC_ROUTE,17:30,07:38,14h 8m,2 stops,No info,10793
+Multiple carriers,16/03/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,16:45,16:35,23h 50m,3 stops,No info,29923
+Multiple carriers,04/08/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,16:45,06:25,13h 40m,2 stops,No info,18364
+GoAir,18/11/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,19:15,20:21,1h 6m,non-stop,No info,2572
+GoAir,07/10/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,14:15,14:45,24h 30m,3 stops,No info,16659
+SpiceJet,18/12/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,05:00,07:40,2h 40m,non-stop,No info,2050
+GoAir,09/03/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,08:30,09:42,1h 12m,non-stop,No info,2321
+GoAir,20/06/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,18:00,20:42,26h 42m,3 stops,No info,18884
+Air Asia,29/12/2023,Chennai,Delhi,SYNTHETIC_ROUTE,07:15,09:22,2h 7m,non-stop,No info,1581
+Jet Airways,07/12/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,00:45,02:56,26h 11m,3 stops,No info,31885
+SpiceJet,09/09/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,10:30,21:19,10h 49m,2 stops,No info,11193
+Multiple carriers,22/02/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,15:45,15:04,23h 19m,3 stops,No info,29817
+Air Asia,09/11/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,11:30,13:59,2h 29m,non-stop,No info,5177
+Vistara,28/04/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,01:00,16:53,15h 53m,2 stops,No info,19963
+Jet Airways,19/06/2023,Chennai,Cochin,SYNTHETIC_ROUTE,22:45,00:18,1h 33m,non-stop,No info,3366
+Jet Airways,24/11/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,07:15,12:04,28h 49m,3 stops,No info,34014
+Air India,02/01/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,22:00,05:43,7h 43m,1 stop,No info,9089
+Jet Airways,08/02/2023,Chennai,Delhi,SYNTHETIC_ROUTE,13:45,22:23,8h 38m,1 stop,No info,11678
+Multiple carriers,10/09/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,15:45,17:39,1h 54m,non-stop,No info,6386
+Air India,20/06/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,13:30,07:13,17h 43m,2 stops,No info,17729
+Air India,15/11/2023,Chennai,Cochin,SYNTHETIC_ROUTE,16:00,17:27,25h 27m,3 stops,No info,22752
+GoAir,25/04/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,19:15,07:16,12h 1m,2 stops,No info,11862
+SpiceJet,01/05/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,05:00,19:59,14h 59m,2 stops,No info,12257
+SpiceJet,07/01/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,01:15,13:38,12h 23m,2 stops,No info,9155
+Air Asia,16/08/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,23:30,02:29,26h 59m,3 stops,No info,16889
+Air India,06/01/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,22:30,03:40,29h 10m,3 stops,No info,23595
+GoAir,15/07/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,20:30,18:02,21h 32m,3 stops,No info,15037
+Air India,18/04/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,18:15,19:24,1h 9m,non-stop,No info,1500
+SpiceJet,25/05/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,00:30,12:29,11h 59m,2 stops,No info,10539
+Vistara,24/01/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,02:15,16:48,14h 33m,2 stops,No info,18916
+SpiceJet,31/03/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,07:30,02:21,18h 51m,2 stops,No info,13551
+GoAir,25/09/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,05:15,12:53,7h 38m,1 stop,No info,4983
+Air Asia,15/01/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,00:30,02:50,2h 20m,non-stop,No info,3942
+Jet Airways,13/11/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,02:15,07:33,29h 18m,3 stops,No info,32318
+Vistara,29/05/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,22:30,14:32,16h 2m,2 stops,No info,19230
+Air Asia,12/04/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,09:00,17:59,8h 59m,1 stop,No info,8260
+Air Asia,12/11/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,14:45,09:19,18h 34m,2 stops,No info,11907
+Jet Airways,02/01/2023,Delhi,Cochin,SYNTHETIC_ROUTE,20:15,21:19,1h 4m,non-stop,No info,3572
+Air Asia,10/07/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,10:00,02:05,16h 5m,2 stops,No info,10985
+Air India,03/03/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,13:30,13:42,24h 12m,3 stops,No info,21018
+Air Asia,24/03/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,07:15,10:08,2h 53m,non-stop,No info,4041
+GoAir,09/06/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,12:15,17:31,5h 16m,1 stop,No info,5566
+Air India,23/10/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,21:15,10:34,13h 19m,2 stops,No info,14312
+Air India,31/01/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,10:15,20:21,10h 6m,2 stops,No info,12978
+Jet Airways,08/01/2023,Chennai,Cochin,SYNTHETIC_ROUTE,09:00,12:25,3h 25m,1 stop,No info,7091
+Air India,30/08/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,06:15,07:20,1h 5m,non-stop,No info,1579
+Multiple carriers,16/07/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,06:30,17:06,10h 36m,2 stops,No info,14857
+GoAir,26/03/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,02:15,11:51,9h 36m,1 stop,No info,6701
+SpiceJet,14/12/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,22:30,01:11,2h 41m,non-stop,No info,4219
+IndiGo,25/06/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,18:30,18:09,23h 39m,3 stops,No info,17608
+Jet Airways,10/10/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,07:45,03:36,19h 51m,2 stops,No info,22381
+IndiGo,05/06/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,15:15,15:33,24h 18m,3 stops,No info,18893
+IndiGo,04/08/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,23:15,04:45,5h 30m,1 stop,No info,6952
+Air India,30/06/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,03:45,08:29,4h 44m,1 stop,No info,7466
+GoAir,12/08/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,03:30,07:00,3h 30m,1 stop,No info,6301
+Vistara,27/07/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,10:30,12:28,1h 58m,non-stop,No info,5946
+SpiceJet,21/06/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,12:00,13:57,1h 57m,non-stop,No info,4131
+Air India,05/07/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,16:30,06:02,13h 32m,2 stops,No info,14902
+IndiGo,15/12/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,16:00,00:34,8h 34m,1 stop,No info,8523
+SpiceJet,31/01/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,15:15,07:19,16h 4m,2 stops,No info,10295
+SpiceJet,01/07/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,20:15,19:53,23h 38m,3 stops,No info,17720
+SpiceJet,21/11/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,19:45,21:32,1h 47m,non-stop,No info,4205
+GoAir,23/04/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,02:00,08:14,6h 14m,1 stop,No info,7078
+Vistara,21/12/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,04:00,20:07,16h 7m,2 stops,No info,20084
+GoAir,29/05/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,03:15,11:25,8h 10m,1 stop,No info,5511
+Jet Airways,23/09/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,11:45,04:31,16h 46m,2 stops,No info,22890
+Vistara,20/02/2023,Chennai,Delhi,SYNTHETIC_ROUTE,06:45,10:01,3h 16m,1 stop,No info,7104
+Air Asia,09/05/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,10:45,11:52,1h 7m,non-stop,No info,2828
+IndiGo,03/10/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,02:00,04:19,2h 19m,non-stop,No info,1500
+Air India,05/04/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,20:00,23:49,27h 49m,3 stops,No info,22377
+Air Asia,30/09/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,16:45,19:18,2h 33m,non-stop,No info,1640
+Jet Airways,23/08/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,23:00,08:29,9h 29m,1 stop,No info,12350
+GoAir,22/03/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,11:45,16:16,4h 31m,1 stop,No info,5793
+SpiceJet,13/07/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,23:00,01:16,2h 16m,non-stop,No info,3741
+Air India,26/11/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,13:45,15:42,1h 57m,non-stop,No info,5531
+Multiple carriers,19/10/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,13:15,14:46,1h 31m,non-stop,No info,3284
+Air India,02/01/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,03:00,05:56,2h 56m,non-stop,No info,3146
+SpiceJet,22/07/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,23:00,08:05,9h 5m,1 stop,No info,7091
+Air Asia,10/11/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,04:15,11:15,7h 0m,1 stop,No info,4716
+Jet Airways,18/10/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,06:00,16:44,10h 44m,2 stops,No info,17312
+GoAir,12/02/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,03:15,22:50,19h 35m,2 stops,No info,14094
+GoAir,05/02/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,19:45,18:00,22h 15m,3 stops,No info,14551
+Air India,04/12/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,16:00,16:32,24h 32m,3 stops,No info,21004
+Multiple carriers,17/07/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,19:00,23:10,4h 10m,1 stop,No info,9070
+IndiGo,12/09/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,12:45,14:27,1h 42m,non-stop,No info,3487
+Multiple carriers,17/03/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,21:45,21:14,23h 29m,3 stops,No info,29878
+SpiceJet,21/10/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,08:00,01:43,17h 43m,2 stops,No info,13670
+Vistara,06/05/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,05:15,06:15,1h 0m,non-stop,No info,4154
+SpiceJet,06/12/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,04:00,01:01,21h 1m,3 stops,No info,17030
+Jet Airways,30/03/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,19:15,20:49,1h 34m,non-stop,No info,4691
+GoAir,20/03/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,13:15,08:44,19h 29m,2 stops,No info,12589
+Air India,03/09/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,02:30,05:19,2h 49m,non-stop,No info,4789
+Multiple carriers,11/02/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,03:00,22:34,19h 34m,2 stops,No info,22916
+Air Asia,31/10/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,22:30,04:36,6h 6m,1 stop,No info,4417
+Vistara,18/04/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,19:30,21:57,26h 27m,3 stops,No info,33548
+IndiGo,16/09/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,11:45,21:39,9h 54m,1 stop,No info,8657
+IndiGo,24/07/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,15:45,01:03,9h 18m,1 stop,No info,9481
+Air India,17/11/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,01:15,20:35,19h 20m,2 stops,No info,18395
+Air India,21/05/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,02:00,06:12,28h 12m,3 stops,No info,25007
+Multiple carriers,03/12/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,15:00,07:02,16h 2m,2 stops,No info,22478
+Air India,08/08/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,09:30,15:25,5h 55m,1 stop,No info,5764
+IndiGo,10/11/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,21:30,23:41,2h 11m,non-stop,No info,3245
+IndiGo,24/01/2023,Chennai,Delhi,SYNTHETIC_ROUTE,21:30,02:00,4h 30m,1 stop,No info,6883
+SpiceJet,09/02/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,16:15,20:53,4h 38m,1 stop,No info,4335
+SpiceJet,12/11/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,09:45,15:41,29h 56m,3 stops,No info,20380
+Air Asia,06/11/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,05:45,08:34,2h 49m,non-stop,No info,1606
+GoAir,30/08/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,05:30,07:56,2h 26m,non-stop,No info,3703
+IndiGo,18/10/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,17:00,07:45,14h 45m,2 stops,No info,12505
+Jet Airways,09/03/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,18:00,23:11,29h 11m,3 stops,No info,33149
+IndiGo,17/06/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,12:15,19:50,7h 35m,1 stop,No info,7283
+IndiGo,15/12/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,11:45,09:08,21h 23m,3 stops,No info,15299
+Air India,10/08/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,04:15,05:36,1h 21m,non-stop,No info,3936
+Air Asia,31/01/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,11:45,14:19,26h 34m,3 stops,No info,18204
+Vistara,25/10/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,06:30,07:50,1h 20m,non-stop,No info,4870
+Air Asia,29/09/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,07:45,10:35,2h 50m,non-stop,No info,5129
+Multiple carriers,13/07/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,23:00,16:04,17h 4m,2 stops,No info,20601
+Jet Airways,23/06/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,01:30,11:22,9h 52m,1 stop,No info,13752
+SpiceJet,18/01/2023,Chennai,Cochin,SYNTHETIC_ROUTE,19:45,05:01,9h 16m,1 stop,No info,8646
+Vistara,15/03/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,11:30,16:01,4h 31m,1 stop,No info,7361
+Multiple carriers,01/04/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,15:00,03:33,12h 33m,2 stops,No info,16654
+Vistara,27/01/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,16:30,17:42,25h 12m,3 stops,No info,29589
+Multiple carriers,30/08/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,22:30,16:09,17h 39m,2 stops,No info,21701
+Multiple carriers,14/05/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,20:30,22:02,1h 32m,non-stop,No info,6122
+Vistara,10/02/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,00:30,02:22,1h 52m,non-stop,No info,6811
+Air Asia,16/10/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,18:45,13:29,18h 44m,2 stops,No info,11846
+Jet Airways,18/12/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,16:45,04:38,11h 53m,2 stops,No info,19319
+Multiple carriers,17/12/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,22:45,22:06,23h 21m,3 stops,No info,30957
+Multiple carriers,15/11/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,04:00,20:08,16h 8m,2 stops,No info,20881
+GoAir,23/01/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,12:15,11:53,23h 38m,3 stops,No info,18519
+GoAir,12/03/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,03:45,21:07,17h 22m,2 stops,No info,14270
+IndiGo,09/03/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,15:15,18:05,2h 50m,non-stop,No info,2929
+GoAir,06/04/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,01:30,03:00,1h 30m,non-stop,No info,4555
+IndiGo,20/04/2023,Delhi,Cochin,SYNTHETIC_ROUTE,23:00,20:08,21h 8m,3 stops,No info,17483
+Vistara,22/09/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,13:45,20:04,6h 19m,1 stop,No info,12625
+Vistara,04/01/2023,Chennai,Cochin,SYNTHETIC_ROUTE,00:30,06:50,6h 20m,1 stop,No info,12681
+IndiGo,26/11/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,03:45,20:21,16h 36m,2 stops,No info,14098
+Air Asia,01/09/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,23:30,04:32,29h 2m,3 stops,No info,21292
+Multiple carriers,06/05/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,15:00,14:31,23h 31m,3 stops,No info,30800
+Air India,26/03/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,15:00,15:34,24h 34m,3 stops,No info,20012
+GoAir,21/09/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,05:45,12:25,6h 40m,1 stop,No info,8374
+Air Asia,30/03/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,03:45,08:24,4h 39m,1 stop,No info,4963
+IndiGo,24/06/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,06:30,01:28,18h 58m,2 stops,No info,12844
+Air Asia,04/11/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,21:30,12:36,15h 6m,2 stops,No info,12519
+Vistara,26/03/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,18:00,20:10,2h 10m,non-stop,No info,5023
+Jet Airways,12/07/2023,Chennai,Cochin,SYNTHETIC_ROUTE,00:30,18:52,18h 22m,2 stops,No info,22484
+GoAir,11/02/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,12:30,05:31,17h 1m,2 stops,No info,12752
+Multiple carriers,11/04/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,03:30,06:29,2h 59m,non-stop,No info,6053
+Jet Airways,17/03/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,16:15,12:25,20h 10m,3 stops,No info,26956
+Vistara,04/06/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,06:15,09:08,26h 53m,3 stops,No info,33052
+Vistara,20/12/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,03:15,22:15,19h 0m,2 stops,No info,23688
+GoAir,23/12/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,04:30,02:21,21h 51m,3 stops,No info,17484
+SpiceJet,17/05/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,23:45,20:09,20h 24m,3 stops,No info,16833
+SpiceJet,16/10/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,19:00,20:45,1h 45m,non-stop,No info,4891
+Air India,01/06/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,06:15,17:46,11h 31m,2 stops,No info,13550
+IndiGo,19/10/2023,Delhi,Cochin,SYNTHETIC_ROUTE,19:15,21:33,2h 18m,non-stop,No info,3171
+Multiple carriers,30/06/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,07:15,21:56,14h 41m,2 stops,No info,21688
+SpiceJet,22/02/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,07:45,02:02,18h 17m,2 stops,No info,14153
+Vistara,15/12/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,22:45,05:00,6h 15m,1 stop,No info,10513
+SpiceJet,18/08/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,12:00,22:42,10h 42m,2 stops,No info,11550
+Jet Airways,15/06/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,11:00,19:16,8h 16m,1 stop,No info,12651
+Multiple carriers,11/03/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,09:15,22:43,13h 28m,2 stops,No info,18818
+Air Asia,20/06/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,12:45,13:57,1h 12m,non-stop,No info,3869
+Multiple carriers,30/06/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,09:45,01:46,16h 1m,2 stops,No info,20173
+Air Asia,17/03/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,01:45,05:26,27h 41m,3 stops,No info,17389
+Jet Airways,04/09/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,17:00,21:56,4h 56m,1 stop,No info,9113
+Multiple carriers,09/04/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,13:45,02:50,13h 5m,2 stops,No info,18122
+Air Asia,07/07/2023,Chennai,Cochin,SYNTHETIC_ROUTE,13:30,23:02,9h 32m,1 stop,No info,8765
+Jet Airways,01/05/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,02:30,06:11,3h 41m,1 stop,No info,7574
+GoAir,05/12/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,04:15,09:17,29h 2m,3 stops,No info,18580
+Vistara,24/12/2023,Delhi,Cochin,SYNTHETIC_ROUTE,14:30,12:20,21h 50m,3 stops,No info,28576
+Vistara,09/06/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,17:30,00:08,6h 38m,1 stop,No info,9853
+Air Asia,04/11/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,04:30,13:26,8h 56m,1 stop,No info,7524
+Multiple carriers,22/01/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,10:00,12:24,2h 24m,non-stop,No info,3838
+GoAir,12/11/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,20:45,01:55,5h 10m,1 stop,No info,5120
+GoAir,18/09/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,06:30,12:18,5h 48m,1 stop,No info,6230
+Jet Airways,14/04/2023,Delhi,Cochin,SYNTHETIC_ROUTE,07:30,15:23,7h 53m,1 stop,No info,12986
+IndiGo,22/11/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,18:45,21:07,2h 22m,non-stop,No info,2284
+Air India,06/03/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,06:30,12:30,6h 0m,1 stop,No info,6852
+IndiGo,11/08/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,21:15,11:37,14h 22m,2 stops,No info,12517
+Air Asia,19/02/2023,Delhi,Cochin,SYNTHETIC_ROUTE,16:15,17:54,1h 39m,non-stop,No info,3891
+Vistara,13/06/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,11:00,07:17,20h 17m,3 stops,No info,25910
+Air Asia,24/07/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,01:15,02:15,25h 0m,3 stops,No info,16241
+Air India,03/10/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,19:30,03:09,7h 39m,1 stop,No info,6863
+Jet Airways,09/09/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,00:15,05:52,29h 37m,3 stops,No info,33852
+IndiGo,24/07/2023,Delhi,Cochin,SYNTHETIC_ROUTE,11:30,02:53,15h 23m,2 stops,No info,12006
+Air Asia,12/09/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,09:30,06:39,21h 9m,3 stops,No info,14710
+Air India,13/09/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,14:45,14:31,23h 46m,3 stops,No info,21460
+Vistara,19/07/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,22:45,14:32,15h 47m,2 stops,No info,20814
+Air Asia,12/03/2023,Chennai,Cochin,SYNTHETIC_ROUTE,08:30,14:51,6h 21m,1 stop,No info,4817
+IndiGo,26/09/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,05:00,10:56,5h 56m,1 stop,No info,4614
+SpiceJet,18/10/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,18:15,07:10,12h 55m,2 stops,No info,8835
+Air Asia,22/04/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,19:30,03:41,8h 11m,1 stop,No info,6133
+GoAir,10/04/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,04:45,06:19,25h 34m,3 stops,No info,18357
+SpiceJet,10/11/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,14:45,09:50,19h 5m,2 stops,No info,13375
+IndiGo,01/01/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,08:00,06:26,22h 26m,3 stops,No info,17759
+Air India,25/09/2023,Delhi,Cochin,SYNTHETIC_ROUTE,11:00,11:12,24h 12m,3 stops,No info,23320
+IndiGo,20/09/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,01:30,08:13,6h 43m,1 stop,No info,4685
+SpiceJet,16/12/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,07:00,20:46,13h 46m,2 stops,No info,11051
+Air India,27/09/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,07:00,02:53,19h 53m,2 stops,No info,19304
+SpiceJet,16/07/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,12:30,18:35,6h 5m,1 stop,No info,7360
+Air Asia,15/09/2023,Delhi,Cochin,SYNTHETIC_ROUTE,17:45,20:27,26h 42m,3 stops,No info,18503
+Air Asia,07/06/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,19:45,11:49,16h 4m,2 stops,No info,10217
+Air Asia,23/01/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,01:00,04:09,27h 9m,3 stops,No info,20719
+Air Asia,06/01/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,09:45,17:50,8h 5m,1 stop,No info,6789
+Multiple carriers,17/02/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,10:45,17:01,6h 16m,1 stop,No info,10551
+Vistara,25/10/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,06:45,21:12,14h 27m,2 stops,No info,18575
+Jet Airways,08/12/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,22:45,04:27,29h 42m,3 stops,No info,32550
+Vistara,24/09/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,10:15,21:32,11h 17m,2 stops,No info,17829
+Multiple carriers,31/01/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,05:00,07:00,2h 0m,non-stop,No info,4316
+GoAir,25/09/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,08:45,04:48,20h 3m,3 stops,No info,15994
+Air India,26/09/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,11:00,08:50,21h 50m,3 stops,No info,19647
+GoAir,19/10/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,11:15,16:10,28h 55m,3 stops,No info,18931
+GoAir,23/11/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,08:15,13:59,29h 44m,3 stops,No info,19711
+Air India,16/06/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,05:30,08:23,2h 53m,non-stop,No info,2807
+SpiceJet,03/02/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,06:30,08:16,1h 46m,non-stop,No info,2652
+Vistara,24/10/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,00:00,19:36,19h 36m,2 stops,No info,22498
+Vistara,17/04/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,13:30,14:29,24h 59m,3 stops,No info,30074
+Air Asia,17/05/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,01:15,08:37,7h 22m,1 stop,No info,6435
+Air Asia,15/11/2023,Chennai,Delhi,SYNTHETIC_ROUTE,01:30,19:45,18h 15m,2 stops,No info,14153
+SpiceJet,02/01/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,05:45,14:41,8h 56m,1 stop,No info,9429
+IndiGo,08/06/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,21:30,23:00,1h 30m,non-stop,No info,2288
+IndiGo,17/09/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,01:45,20:26,18h 41m,2 stops,No info,15142
+IndiGo,09/05/2023,Chennai,Delhi,SYNTHETIC_ROUTE,10:15,01:20,15h 5m,2 stops,No info,10981
+IndiGo,24/12/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,09:15,12:39,3h 24m,1 stop,No info,6664
+GoAir,31/01/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,10:30,18:07,7h 37m,1 stop,No info,6867
+SpiceJet,28/01/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,07:00,14:57,7h 57m,1 stop,No info,8805
+IndiGo,03/03/2023,Delhi,Cochin,SYNTHETIC_ROUTE,14:30,22:08,7h 38m,1 stop,No info,7439
+Air India,25/05/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,10:45,19:35,8h 50m,1 stop,No info,7786
+Air India,09/12/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,00:00,10:00,10h 0m,1 stop,No info,8780
+Air Asia,21/11/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,07:30,14:17,6h 47m,1 stop,No info,5328
+Multiple carriers,27/09/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,17:45,13:46,20h 1m,3 stops,No info,25007
+Air Asia,24/12/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,21:15,22:21,1h 6m,non-stop,No info,1500
+Multiple carriers,31/01/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,09:45,20:15,10h 30m,2 stops,No info,16682
+Jet Airways,26/10/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,22:00,00:14,2h 14m,non-stop,No info,5357
+Air India,30/06/2023,Delhi,Cochin,SYNTHETIC_ROUTE,13:15,11:34,22h 19m,3 stops,No info,20256
+Jet Airways,10/06/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,23:00,03:53,4h 53m,1 stop,No info,10212
+Air India,17/02/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,06:30,17:08,10h 38m,2 stops,No info,11099
+Jet Airways,15/02/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,11:00,15:57,4h 57m,1 stop,No info,8748
+Vistara,24/01/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,22:00,05:37,7h 37m,1 stop,No info,13245
+Vistara,14/10/2023,Chennai,Cochin,SYNTHETIC_ROUTE,18:45,20:01,1h 16m,non-stop,No info,3170
+Multiple carriers,04/09/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,19:45,20:11,24h 26m,3 stops,No info,30163
+IndiGo,06/01/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,09:00,15:35,6h 35m,1 stop,No info,5464
+GoAir,16/02/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,20:15,15:02,18h 47m,2 stops,No info,14670
+Air India,23/12/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,13:45,15:41,1h 56m,non-stop,No info,4615
+Air Asia,02/08/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,09:45,11:06,1h 21m,non-stop,No info,4419
+GoAir,23/08/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,04:30,02:55,22h 25m,3 stops,No info,14774
+Air Asia,03/01/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,05:00,06:19,1h 19m,non-stop,No info,2651
+Jet Airways,14/08/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,23:45,04:16,4h 31m,1 stop,No info,10556
+SpiceJet,31/10/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,20:45,22:23,1h 38m,non-stop,No info,2026
+SpiceJet,10/06/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,01:15,08:58,7h 43m,1 stop,No info,7142
+Vistara,03/09/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,19:30,20:53,1h 23m,non-stop,No info,3373
+Vistara,09/07/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,09:00,07:30,22h 30m,3 stops,No info,27454
+Jet Airways,13/11/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,13:00,17:37,4h 37m,1 stop,No info,7425
+IndiGo,12/10/2023,Chennai,Cochin,SYNTHETIC_ROUTE,04:45,07:11,2h 26m,non-stop,No info,4591
+IndiGo,18/12/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,16:30,18:05,1h 35m,non-stop,No info,4738
+Air Asia,18/06/2023,Chennai,Cochin,SYNTHETIC_ROUTE,16:45,21:06,28h 21m,3 stops,No info,20801
+Multiple carriers,18/05/2023,Delhi,Cochin,SYNTHETIC_ROUTE,21:15,22:53,1h 38m,non-stop,No info,4021
+Multiple carriers,25/02/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,14:30,06:59,16h 29m,2 stops,No info,23299
+IndiGo,05/02/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,05:30,21:02,15h 32m,2 stops,No info,10085
+GoAir,16/01/2023,Delhi,Cochin,SYNTHETIC_ROUTE,17:15,10:35,17h 20m,2 stops,No info,14068
+Multiple carriers,16/04/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,01:30,02:49,1h 19m,non-stop,No info,5610
+IndiGo,13/01/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,00:15,23:05,22h 50m,3 stops,No info,17693
+IndiGo,27/06/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,09:30,04:24,18h 54m,2 stops,No info,11614
+Vistara,15/06/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,17:30,05:42,12h 12m,2 stops,No info,17158
+Multiple carriers,28/04/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,15:30,00:15,8h 45m,1 stop,No info,11841
+Air Asia,25/06/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,19:45,22:43,2h 58m,non-stop,No info,4506
+Jet Airways,06/07/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,09:30,14:19,28h 49m,3 stops,No info,31948
+Vistara,08/08/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,18:30,21:34,27h 4m,3 stops,No info,33134
+Air India,09/02/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,11:45,14:20,2h 35m,non-stop,No info,4116
+IndiGo,24/03/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,10:30,02:44,16h 14m,2 stops,No info,14109
+Air India,09/06/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,11:45,15:32,3h 47m,1 stop,No info,5663
+SpiceJet,20/05/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,19:00,21:23,2h 23m,non-stop,No info,4026
+Vistara,10/04/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,23:30,01:51,2h 21m,non-stop,No info,5813
+Multiple carriers,21/10/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,03:15,05:02,1h 47m,non-stop,No info,3650
+Jet Airways,20/09/2023,Delhi,Cochin,SYNTHETIC_ROUTE,10:30,18:03,7h 33m,1 stop,No info,12460
+Air India,14/09/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,11:30,13:39,2h 9m,non-stop,No info,4177
+SpiceJet,28/02/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,01:45,06:19,4h 34m,1 stop,No info,5876
+Air Asia,25/01/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,08:00,10:57,2h 57m,non-stop,No info,4253
+IndiGo,09/11/2023,Delhi,Cochin,SYNTHETIC_ROUTE,14:30,17:18,2h 48m,non-stop,No info,3590
+Jet Airways,22/06/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,23:00,01:45,2h 45m,non-stop,No info,6369
+Air India,05/04/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,14:15,08:41,18h 26m,2 stops,No info,17821
+SpiceJet,17/11/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,05:45,00:09,18h 24m,2 stops,No info,12436
+Vistara,16/12/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,03:15,04:27,1h 12m,non-stop,No info,5764
+Vistara,14/07/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,16:30,19:18,26h 48m,3 stops,No info,32297
+SpiceJet,11/05/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,01:30,04:01,2h 31m,non-stop,No info,2220
+GoAir,09/05/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,07:00,03:55,20h 55m,3 stops,No info,14745
+Multiple carriers,29/10/2023,Chennai,Delhi,SYNTHETIC_ROUTE,06:45,12:29,5h 44m,1 stop,No info,10538
+Jet Airways,27/05/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,17:15,00:58,7h 43m,1 stop,No info,11512
+IndiGo,30/03/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,17:00,17:49,24h 49m,3 stops,No info,18918
+Jet Airways,30/04/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,12:15,13:36,1h 21m,non-stop,No info,2960
+Vistara,29/11/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,08:30,10:39,2h 9m,non-stop,No info,6010
+Multiple carriers,12/03/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,19:15,01:01,5h 46m,1 stop,No info,11997
+Air India,23/06/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,18:15,02:33,8h 18m,1 stop,No info,8094
+SpiceJet,05/04/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,08:45,11:28,26h 43m,3 stops,No info,19601
+Multiple carriers,03/12/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,08:15,09:15,1h 0m,non-stop,No info,2872
+SpiceJet,11/04/2023,Delhi,Cochin,SYNTHETIC_ROUTE,04:45,07:39,2h 54m,non-stop,No info,2676
+Air India,15/04/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,14:30,20:43,6h 13m,1 stop,No info,8380
+Air Asia,07/03/2023,Chennai,Delhi,SYNTHETIC_ROUTE,09:30,13:05,3h 35m,1 stop,No info,5159
+Jet Airways,10/10/2023,Chennai,Delhi,SYNTHETIC_ROUTE,18:00,20:40,2h 40m,non-stop,No info,3706
+Air India,02/04/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,10:00,15:38,5h 38m,1 stop,No info,7206
+GoAir,23/08/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,10:30,06:00,19h 30m,2 stops,No info,13253
+Multiple carriers,28/08/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,11:15,21:16,10h 1m,2 stops,No info,15455
+Air India,03/02/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,11:00,08:26,21h 26m,3 stops,No info,18352
+Vistara,21/07/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,19:30,11:58,16h 28m,2 stops,No info,20639
+IndiGo,25/08/2023,Delhi,Cochin,SYNTHETIC_ROUTE,23:15,08:02,8h 47m,1 stop,No info,8840
+Multiple carriers,20/06/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,10:15,20:33,10h 18m,2 stops,No info,17510
+Air India,18/12/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,18:15,08:47,14h 32m,2 stops,No info,15812
+Air Asia,16/12/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,07:15,09:20,26h 5m,3 stops,No info,16992
+IndiGo,24/05/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,23:15,18:51,19h 36m,2 stops,No info,13561
+Multiple carriers,09/11/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,20:15,15:21,19h 6m,2 stops,No info,25165
+IndiGo,10/06/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,11:30,18:04,6h 34m,1 stop,No info,8233
+Multiple carriers,26/05/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,04:15,07:58,3h 43m,1 stop,No info,9180
+Vistara,08/06/2023,Chennai,Cochin,SYNTHETIC_ROUTE,05:30,15:37,10h 7m,2 stops,No info,15413
+IndiGo,03/06/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,09:45,11:31,1h 46m,non-stop,No info,2430
+Air Asia,15/12/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,02:45,22:35,19h 50m,2 stops,No info,13055
+Air Asia,10/08/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,11:30,18:06,6h 36m,1 stop,No info,4740
+SpiceJet,16/11/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,17:00,19:26,2h 26m,non-stop,No info,4411
+Air India,22/03/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,22:00,00:01,26h 1m,3 stops,No info,22045
+Air India,16/05/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,07:00,22:49,15h 49m,2 stops,No info,14347
+Air Asia,20/12/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,07:00,11:04,28h 4m,3 stops,No info,19454
+Vistara,23/02/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,16:45,19:05,2h 20m,non-stop,No info,4215
+Air India,08/02/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,02:15,20:31,18h 16m,2 stops,No info,15579
+Jet Airways,17/06/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,19:15,21:48,2h 33m,non-stop,No info,3569
+Vistara,04/01/2023,Chennai,Cochin,SYNTHETIC_ROUTE,00:45,04:01,3h 16m,1 stop,No info,7075
+IndiGo,22/07/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,08:15,21:02,12h 47m,2 stops,No info,11715
+Air Asia,30/04/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,07:15,09:12,25h 57m,3 stops,No info,19511
+Air India,07/04/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,11:15,12:39,1h 24m,non-stop,No info,1905
+Vistara,31/01/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,01:15,11:13,9h 58m,1 stop,No info,12857
+Multiple carriers,21/11/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,06:45,23:30,16h 45m,2 stops,No info,21361
+SpiceJet,06/09/2023,Chennai,Cochin,SYNTHETIC_ROUTE,12:00,13:03,1h 3m,non-stop,No info,1500
+IndiGo,28/02/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,23:45,10:26,10h 41m,2 stops,No info,7638
+GoAir,28/10/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,06:30,10:30,4h 0m,1 stop,No info,5216
+GoAir,22/12/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,08:15,22:50,14h 35m,2 stops,No info,12075
+SpiceJet,19/05/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,22:00,23:58,1h 58m,non-stop,No info,4206
+IndiGo,30/07/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,17:30,19:58,2h 28m,non-stop,No info,4919
+Air India,10/08/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,21:15,06:14,8h 59m,1 stop,No info,8548
+Air Asia,07/09/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,17:45,23:07,5h 22m,1 stop,No info,6805
+IndiGo,15/05/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,23:45,00:49,1h 4m,non-stop,No info,2648
+GoAir,20/04/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,15:45,06:23,14h 38m,2 stops,No info,10231
+IndiGo,08/09/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,08:00,10:18,2h 18m,non-stop,No info,1519
+Vistara,24/04/2023,Delhi,Cochin,SYNTHETIC_ROUTE,11:15,13:10,1h 55m,non-stop,No info,5252
+Multiple carriers,25/06/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,14:00,02:28,12h 28m,2 stops,No info,16987
+GoAir,04/11/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,22:00,12:15,14h 15m,2 stops,No info,11465
+Air India,25/11/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,11:30,15:56,4h 26m,1 stop,No info,6661
+IndiGo,18/12/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,22:30,15:12,16h 42m,2 stops,No info,14150
+IndiGo,14/03/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,15:30,03:22,11h 52m,2 stops,No info,9132
+GoAir,11/06/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,21:45,05:32,7h 47m,1 stop,No info,8482
+SpiceJet,11/10/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,15:00,17:44,2h 44m,non-stop,No info,2771
+Air India,10/11/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,19:30,20:11,24h 41m,3 stops,No info,22427
+Air India,21/09/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,12:00,03:21,15h 21m,2 stops,No info,16526
+Air Asia,10/07/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,09:45,23:08,13h 23m,2 stops,No info,9579
+Vistara,05/11/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,11:45,14:43,2h 58m,non-stop,No info,6131
+IndiGo,16/10/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,04:00,00:05,20h 5m,3 stops,No info,17237
+Vistara,03/07/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,17:15,07:57,14h 42m,2 stops,No info,19282
+Vistara,07/03/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,07:45,10:45,3h 0m,non-stop,No info,5988
+Air India,24/10/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,13:00,15:37,26h 37m,3 stops,No info,22041
+Air Asia,09/07/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,22:15,23:40,1h 25m,non-stop,No info,2724
+Air Asia,04/09/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,03:15,04:31,1h 16m,non-stop,No info,4498
+GoAir,16/03/2023,Delhi,Cochin,SYNTHETIC_ROUTE,02:00,02:38,24h 38m,3 stops,No info,16669
+IndiGo,14/08/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,03:00,22:39,19h 39m,2 stops,No info,14561
+Air Asia,26/08/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,16:45,17:49,1h 4m,non-stop,No info,1500
+Vistara,01/05/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,17:00,08:25,15h 25m,2 stops,No info,22241
+GoAir,21/09/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,00:15,01:16,1h 1m,non-stop,No info,3534
+IndiGo,28/04/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,05:30,03:09,21h 39m,3 stops,No info,16436
+GoAir,28/03/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,13:30,14:53,1h 23m,non-stop,No info,1500
+GoAir,28/02/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,16:30,19:21,2h 51m,non-stop,No info,4973
+SpiceJet,28/03/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,15:45,17:16,1h 31m,non-stop,No info,1500
+Air India,06/05/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,12:45,11:22,22h 37m,3 stops,No info,19933
+Air Asia,25/03/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,13:00,15:41,2h 41m,non-stop,No info,1587
+Multiple carriers,29/09/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,03:15,15:32,12h 17m,2 stops,No info,19013
+Air Asia,17/03/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,05:30,06:17,24h 47m,3 stops,No info,19356
+Jet Airways,02/05/2023,Chennai,Delhi,SYNTHETIC_ROUTE,01:30,15:08,13h 38m,2 stops,No info,20591
+Multiple carriers,28/10/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,12:30,14:00,25h 30m,3 stops,No info,31284
+Vistara,19/03/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,13:15,19:03,5h 48m,1 stop,No info,9279
+GoAir,14/04/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,22:30,01:59,3h 29m,1 stop,No info,3122
+GoAir,02/12/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,02:30,11:51,9h 21m,1 stop,No info,7367
+GoAir,10/06/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,18:15,17:44,23h 29m,3 stops,No info,15433
+Vistara,17/10/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,17:15,02:39,9h 24m,1 stop,No info,13429
+GoAir,17/12/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,23:45,02:35,2h 50m,non-stop,No info,2123
+Air Asia,27/08/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,16:00,20:54,4h 54m,1 stop,No info,6183
+IndiGo,19/01/2023,Delhi,Cochin,SYNTHETIC_ROUTE,22:30,15:15,16h 45m,2 stops,No info,13319
+Air India,20/12/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,18:45,16:20,21h 35m,3 stops,No info,21221
+Air Asia,17/08/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,22:30,12:06,13h 36m,2 stops,No info,9777
+GoAir,01/03/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,08:30,02:06,17h 36m,2 stops,No info,12883
+GoAir,31/01/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,01:00,05:43,28h 43m,3 stops,No info,20733
+GoAir,18/06/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,07:00,08:36,1h 36m,non-stop,No info,3141
+Multiple carriers,11/04/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,19:00,07:31,12h 31m,2 stops,No info,18169
+Multiple carriers,21/07/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,16:15,18:48,2h 33m,non-stop,No info,7230
+Air India,25/07/2023,Chennai,Delhi,SYNTHETIC_ROUTE,15:30,09:43,18h 13m,2 stops,No info,17003
+Air India,14/01/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,21:00,23:25,2h 25m,non-stop,No info,3166
+Vistara,31/07/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,08:30,05:50,21h 20m,3 stops,No info,29451
+Multiple carriers,22/01/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,08:30,21:07,12h 37m,2 stops,No info,16754
+Multiple carriers,17/08/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,09:30,22:25,12h 55m,2 stops,No info,19922
+GoAir,17/11/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,02:45,20:40,17h 55m,2 stops,No info,13428
+Jet Airways,18/02/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,20:45,09:32,12h 47m,2 stops,No info,16340
+Air Asia,02/10/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,10:15,11:34,1h 19m,non-stop,No info,2778
+SpiceJet,14/07/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,22:15,00:07,1h 52m,non-stop,No info,2548
+GoAir,15/01/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,20:45,01:02,4h 17m,1 stop,No info,5865
+Air Asia,16/08/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,23:30,22:02,22h 32m,3 stops,No info,16918
+Vistara,18/04/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,00:30,02:24,25h 54m,3 stops,No info,29980
+Air India,09/03/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,02:45,04:05,1h 20m,non-stop,No info,5032
+GoAir,03/05/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,16:45,17:55,1h 10m,non-stop,No info,4374
+IndiGo,03/10/2023,Chennai,Delhi,SYNTHETIC_ROUTE,15:45,13:14,21h 29m,3 stops,No info,17179
+Vistara,25/08/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,14:30,20:25,29h 55m,3 stops,No info,35185
+Multiple carriers,05/12/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,22:00,02:20,4h 20m,1 stop,No info,8983
+Air India,21/05/2023,Delhi,Cochin,SYNTHETIC_ROUTE,20:00,18:32,22h 32m,3 stops,No info,19792
+Air India,08/06/2023,Chennai,Delhi,SYNTHETIC_ROUTE,22:15,02:08,3h 53m,1 stop,No info,7956
+Jet Airways,27/03/2023,Chennai,Delhi,SYNTHETIC_ROUTE,04:30,08:29,3h 59m,1 stop,No info,8319
+Air Asia,04/10/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,05:00,18:49,13h 49m,2 stops,No info,10634
+Multiple carriers,06/10/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,05:00,10:41,5h 41m,1 stop,No info,8716
+Vistara,05/06/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,01:45,04:46,27h 1m,3 stops,No info,33223
+Multiple carriers,04/12/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,16:30,14:28,21h 58m,3 stops,No info,29919
+IndiGo,02/09/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,16:15,19:20,27h 5m,3 stops,No info,16740
+Air Asia,18/11/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,23:45,03:04,27h 19m,3 stops,No info,16971
+GoAir,06/12/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,11:00,06:43,19h 43m,2 stops,No info,13653
+GoAir,18/12/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,22:00,19:43,21h 43m,3 stops,No info,14829
+SpiceJet,19/01/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,04:30,10:24,5h 54m,1 stop,No info,5564
+Jet Airways,15/12/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,12:45,08:32,19h 47m,2 stops,No info,22637
+Jet Airways,19/10/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,14:00,15:00,25h 0m,3 stops,No info,32225
+Multiple carriers,08/08/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,22:15,06:23,8h 8m,1 stop,No info,13587
+GoAir,19/05/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,09:00,12:03,3h 3m,1 stop,No info,5796
+Jet Airways,04/12/2023,Delhi,Cochin,SYNTHETIC_ROUTE,19:15,22:23,3h 8m,1 stop,No info,8688
+Multiple carriers,24/12/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,15:00,04:27,13h 27m,2 stops,No info,19776
+IndiGo,19/11/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,16:30,18:44,2h 14m,non-stop,No info,3912
+Multiple carriers,05/12/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,00:45,03:40,2h 55m,non-stop,No info,6128
+GoAir,01/12/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,22:15,13:15,15h 0m,2 stops,No info,12320
+SpiceJet,24/05/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,20:30,19:45,23h 15m,3 stops,No info,16895
+Jet Airways,19/08/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,08:30,15:14,6h 44m,1 stop,No info,11010
+Jet Airways,30/01/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,21:30,08:14,10h 44m,2 stops,No info,17343
+Multiple carriers,11/04/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,20:15,00:40,4h 25m,1 stop,No info,9044
+Vistara,08/09/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,22:15,01:41,3h 26m,1 stop,No info,6796
+Jet Airways,22/10/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,15:15,21:53,6h 38m,1 stop,No info,10055
+GoAir,21/04/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,19:00,05:43,10h 43m,2 stops,No info,8253
+Vistara,21/07/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,15:15,15:52,24h 37m,3 stops,No info,28845
+Air Asia,21/04/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,21:30,11:49,14h 19m,2 stops,No info,11448
+Air Asia,24/02/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,19:30,01:23,29h 53m,3 stops,No info,18862
+Multiple carriers,09/11/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,21:30,02:47,5h 17m,1 stop,No info,8685
+Air Asia,08/03/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,03:00,07:59,4h 59m,1 stop,No info,6256
+Multiple carriers,01/08/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,15:45,05:24,13h 39m,2 stops,No info,20927
+SpiceJet,22/03/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,14:30,04:38,14h 8m,2 stops,No info,11425
+Air India,22/04/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,14:45,13:22,22h 37m,3 stops,No info,22269
+Multiple carriers,09/02/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,10:30,14:50,4h 20m,1 stop,No info,8191
+GoAir,19/09/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,20:45,23:36,2h 51m,non-stop,No info,3320
+SpiceJet,26/10/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,15:30,15:31,24h 1m,3 stops,No info,17209
+Air India,22/04/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,00:30,19:42,19h 12m,2 stops,No info,18392
+Jet Airways,25/11/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,23:15,02:11,2h 56m,non-stop,No info,5460
+Vistara,30/11/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,02:15,06:24,28h 9m,3 stops,No info,35118
+Jet Airways,07/02/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,23:00,00:52,1h 52m,non-stop,No info,4192
+Vistara,02/10/2023,Delhi,Cochin,SYNTHETIC_ROUTE,22:15,00:15,2h 0m,non-stop,No info,3135
+SpiceJet,06/06/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,02:00,05:51,27h 51m,3 stops,No info,19692
+Vistara,16/08/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,10:30,12:16,1h 46m,non-stop,No info,3394
+Air Asia,03/05/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,22:45,00:24,25h 39m,3 stops,No info,16487
+Air Asia,20/08/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,15:30,22:20,6h 50m,1 stop,No info,7906
+SpiceJet,07/05/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,07:45,18:22,10h 37m,2 stops,No info,9829
+Jet Airways,26/01/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,15:45,17:37,25h 52m,3 stops,No info,30133
+Air India,09/07/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,15:15,06:46,15h 31m,2 stops,No info,16405
+Air India,30/10/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,01:30,01:54,24h 24m,3 stops,No info,20896
+Jet Airways,29/06/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,11:30,19:11,7h 41m,1 stop,No info,11569
+SpiceJet,16/03/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,23:45,20:57,21h 12m,3 stops,No info,17367
+Jet Airways,07/06/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,05:15,17:27,12h 12m,2 stops,No info,17390
+Air India,09/06/2023,Chennai,Cochin,SYNTHETIC_ROUTE,13:00,15:25,26h 25m,3 stops,No info,22297
+IndiGo,25/09/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,21:15,00:16,27h 1m,3 stops,No info,16898
+Vistara,27/08/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,10:30,09:03,22h 33m,3 stops,No info,28155
+Multiple carriers,06/10/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,12:30,13:42,1h 12m,non-stop,No info,3077
+GoAir,17/10/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,03:15,06:22,3h 7m,1 stop,No info,4326
+Air India,29/10/2023,Delhi,Cochin,SYNTHETIC_ROUTE,10:45,11:58,1h 13m,non-stop,No info,2713
+Air Asia,04/03/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,18:45,07:58,13h 13m,2 stops,No info,12765
+Air Asia,15/01/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,15:45,05:07,13h 22m,2 stops,No info,10026
+GoAir,28/07/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,22:00,22:07,24h 7m,3 stops,No info,17247
+Air India,10/10/2023,Chennai,Delhi,SYNTHETIC_ROUTE,21:30,11:22,13h 52m,2 stops,No info,11841
+Air India,30/08/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,02:45,04:07,1h 22m,non-stop,No info,2472
+Air Asia,27/11/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,00:15,01:59,1h 44m,non-stop,No info,3531
+IndiGo,26/10/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,00:15,18:29,18h 14m,2 stops,No info,14237
+Multiple carriers,16/02/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,00:00,01:52,1h 52m,non-stop,No info,3384
+SpiceJet,05/10/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,18:30,06:25,11h 55m,2 stops,No info,11038
+GoAir,07/09/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,16:15,20:47,4h 32m,1 stop,No info,4202
+SpiceJet,19/05/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,02:00,07:33,29h 33m,3 stops,No info,20334
+Air Asia,28/11/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,10:45,00:46,14h 1m,2 stops,No info,10573
+Jet Airways,11/02/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,03:15,06:05,26h 50m,3 stops,No info,33159
+Multiple carriers,18/06/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,17:15,15:06,21h 51m,3 stops,No info,29765
+Multiple carriers,29/06/2023,Delhi,Cochin,SYNTHETIC_ROUTE,13:15,18:41,5h 26m,1 stop,No info,10865
+Jet Airways,20/03/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,03:15,11:14,7h 59m,1 stop,No info,10449
+GoAir,12/11/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,12:30,20:17,7h 47m,1 stop,No info,6697
+Air Asia,07/05/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,05:00,06:54,1h 54m,non-stop,No info,3528
+IndiGo,05/12/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,04:30,11:41,7h 11m,1 stop,No info,6615
+Air Asia,24/03/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,19:15,09:02,13h 47m,2 stops,No info,11500
+Multiple carriers,11/08/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,20:15,09:48,13h 33m,2 stops,No info,18201
+GoAir,23/01/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,23:45,01:32,1h 47m,non-stop,No info,2076
+IndiGo,13/12/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,13:00,14:09,1h 9m,non-stop,No info,1500
+Multiple carriers,04/01/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,13:45,05:19,15h 34m,2 stops,No info,19202
+Vistara,30/10/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,07:15,16:04,8h 49m,1 stop,No info,10863
+Jet Airways,30/07/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,11:45,13:50,2h 5m,non-stop,No info,5882
+Jet Airways,14/08/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,10:30,15:51,29h 21m,3 stops,No info,34806
+Multiple carriers,09/03/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,23:00,03:29,4h 29m,1 stop,No info,11011
+IndiGo,13/01/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,06:15,08:34,2h 19m,non-stop,No info,1500
+Jet Airways,19/11/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,15:00,17:39,2h 39m,non-stop,No info,5935
+GoAir,17/02/2023,Chennai,Cochin,SYNTHETIC_ROUTE,17:45,11:17,17h 32m,2 stops,No info,12622
+Jet Airways,28/12/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,23:45,13:35,13h 50m,2 stops,No info,19016
+Vistara,11/04/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,16:00,18:13,2h 13m,non-stop,No info,4053
+Jet Airways,29/05/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,06:00,10:14,4h 14m,1 stop,No info,10363
+Multiple carriers,21/02/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,04:15,01:12,20h 57m,3 stops,No info,29015
+Air India,20/08/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,12:45,06:14,17h 29m,2 stops,No info,17885
+GoAir,15/03/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,16:45,12:52,20h 7m,3 stops,No info,17173
+Vistara,08/08/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,14:30,13:10,22h 40m,3 stops,No info,28709
+SpiceJet,04/02/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,00:15,03:13,2h 58m,non-stop,No info,4599
+Multiple carriers,10/07/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,15:00,20:18,29h 18m,3 stops,No info,35202
+Air India,20/10/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,05:30,15:54,10h 24m,2 stops,No info,10319
+Jet Airways,02/08/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,21:45,05:56,8h 11m,1 stop,No info,11665
+Air India,09/01/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,10:00,01:39,15h 39m,2 stops,No info,15382
+Air India,18/03/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,04:30,15:44,11h 14m,2 stops,No info,11486
+IndiGo,02/03/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,14:00,15:06,1h 6m,non-stop,No info,4142
+Vistara,31/03/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,11:15,18:26,7h 11m,1 stop,No info,12304
+GoAir,16/07/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,18:30,19:42,1h 12m,non-stop,No info,3762
+Multiple carriers,23/05/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,17:45,23:52,6h 7m,1 stop,No info,12507
+IndiGo,29/05/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,14:30,16:25,1h 55m,non-stop,No info,2935
+SpiceJet,19/03/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,17:15,23:06,5h 51m,1 stop,No info,6957
+IndiGo,25/08/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,11:45,17:13,5h 28m,1 stop,No info,6371
+Air India,06/09/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,08:15,15:53,7h 38m,1 stop,No info,10028
+IndiGo,26/08/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,19:15,12:39,17h 24m,2 stops,No info,14315
+Air Asia,11/01/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,04:30,07:42,27h 12m,3 stops,No info,18158
+Multiple carriers,08/02/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,03:30,21:22,17h 52m,2 stops,No info,22082
+SpiceJet,17/08/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,00:45,03:16,2h 31m,non-stop,No info,1696
+Air India,15/04/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,13:30,13:09,23h 39m,3 stops,No info,23046
+Jet Airways,09/11/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,09:00,18:42,9h 42m,1 stop,No info,14360
+Air India,14/01/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,07:45,10:35,2h 50m,non-stop,No info,5181
+Vistara,19/09/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,13:30,18:19,28h 49m,3 stops,No info,32322
+Multiple carriers,20/02/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,22:15,15:00,16h 45m,2 stops,No info,21072
+Multiple carriers,23/06/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,23:15,04:54,5h 39m,1 stop,No info,10261
+Air India,20/07/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,21:00,21:56,24h 56m,3 stops,No info,22100
+IndiGo,02/12/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,18:00,20:18,2h 18m,non-stop,No info,1798
+GoAir,24/01/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,21:45,09:23,11h 38m,2 stops,No info,9428
+Air Asia,14/03/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,04:15,22:12,17h 57m,2 stops,No info,12428
+Jet Airways,01/06/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,11:00,04:09,17h 9m,2 stops,No info,20140
+Air India,25/10/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,13:45,18:10,4h 25m,1 stop,No info,7014
+IndiGo,07/10/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,21:15,22:19,25h 4m,3 stops,No info,19178
+Multiple carriers,26/02/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,21:45,00:18,2h 33m,non-stop,No info,5865
+Multiple carriers,10/08/2023,Chennai,Delhi,SYNTHETIC_ROUTE,22:15,07:20,9h 5m,1 stop,No info,11201
+SpiceJet,09/02/2023,Delhi,Cochin,SYNTHETIC_ROUTE,19:00,03:44,8h 44m,1 stop,No info,8009
+IndiGo,07/08/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,18:00,20:50,26h 50m,3 stops,No info,20016
+Air India,04/05/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,10:15,21:48,11h 33m,2 stops,No info,12855
+Jet Airways,22/02/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,04:00,17:19,13h 19m,2 stops,No info,20454
+GoAir,01/11/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,13:15,06:32,17h 17m,2 stops,No info,11462
+GoAir,28/11/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,02:30,21:05,18h 35m,2 stops,No info,15280
+Air India,06/02/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,02:00,04:15,26h 15m,3 stops,No info,21795
+GoAir,07/01/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,16:30,17:47,25h 17m,3 stops,No info,17246
+IndiGo,26/08/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,10:00,09:23,23h 23m,3 stops,No info,16207
+GoAir,10/02/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,17:30,09:43,16h 13m,2 stops,No info,13206
+SpiceJet,11/03/2023,Chennai,Delhi,SYNTHETIC_ROUTE,07:45,12:04,4h 19m,1 stop,No info,3584
+Air Asia,11/11/2023,Mumbai,New Delhi,SYNTHETIC_ROUTE,13:45,06:48,17h 3m,2 stops,No info,11345
+IndiGo,03/04/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,05:45,12:00,6h 15m,1 stop,No info,4584
+Vistara,28/06/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,15:15,04:04,12h 49m,2 stops,No info,16369
+Air Asia,28/05/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,23:00,04:32,29h 32m,3 stops,No info,18641
+SpiceJet,02/05/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,22:45,03:19,4h 34m,1 stop,No info,3558
+SpiceJet,24/04/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,10:00,07:00,21h 0m,3 stops,No info,14565
+GoAir,11/11/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,17:15,05:10,11h 55m,2 stops,No info,11836
+Air Asia,15/06/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,01:00,09:21,8h 21m,1 stop,No info,6004
+IndiGo,10/10/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,00:15,22:39,22h 24m,3 stops,No info,17802
+Multiple carriers,09/04/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,10:30,19:02,8h 32m,1 stop,No info,13060
+Jet Airways,12/12/2023,Delhi,Cochin,SYNTHETIC_ROUTE,17:30,20:07,2h 37m,non-stop,No info,6123
+Air India,20/11/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,16:00,16:26,24h 26m,3 stops,No info,23173
+GoAir,06/08/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,14:00,12:27,22h 27m,3 stops,No info,14749
+Air Asia,19/02/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,10:15,13:24,3h 9m,1 stop,No info,3709
+Air India,02/07/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,13:45,15:31,25h 46m,3 stops,No info,23066
+GoAir,06/08/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,05:30,16:54,11h 24m,2 stops,No info,8369
+Air Asia,29/10/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,12:00,14:56,2h 56m,non-stop,No info,3614
+IndiGo,24/09/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,17:30,19:56,26h 26m,3 stops,No info,18819
+Multiple carriers,22/11/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,16:45,20:03,3h 18m,1 stop,No info,6814
+Jet Airways,31/07/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,17:45,14:08,20h 23m,3 stops,No info,26692
+Air Asia,06/11/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,13:30,14:31,25h 1m,3 stops,No info,16879
+Air India,17/07/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,22:15,11:52,13h 37m,2 stops,No info,11931
+SpiceJet,12/09/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,14:30,21:25,6h 55m,1 stop,No info,4690
+SpiceJet,24/04/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,00:00,08:31,8h 31m,1 stop,No info,6666
+Air Asia,15/08/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,23:15,01:57,2h 42m,non-stop,No info,2316
+Air Asia,31/01/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,12:15,14:12,1h 57m,non-stop,No info,2361
+Jet Airways,22/12/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,19:00,20:05,1h 5m,non-stop,No info,3290
+Air India,26/03/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,09:15,12:49,3h 34m,1 stop,No info,4931
+Air India,08/11/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,04:15,22:36,18h 21m,2 stops,No info,17200
+Multiple carriers,17/01/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,12:15,14:43,2h 28m,non-stop,No info,7110
+IndiGo,12/07/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,21:00,02:26,5h 26m,1 stop,No info,5731
+Air India,29/12/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,22:00,17:17,19h 17m,2 stops,No info,15187
+IndiGo,12/02/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,05:30,09:55,28h 25m,3 stops,No info,19335
+Air India,11/03/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,21:45,23:17,1h 32m,non-stop,No info,3460
+Multiple carriers,02/10/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,08:00,09:52,1h 52m,non-stop,No info,4806
+Multiple carriers,15/06/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,13:45,16:14,2h 29m,non-stop,No info,4997
+SpiceJet,23/11/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,08:00,10:32,26h 32m,3 stops,No info,18062
+Jet Airways,08/05/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,00:45,04:48,28h 3m,3 stops,No info,31391
+SpiceJet,26/07/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,06:00,10:29,28h 29m,3 stops,No info,19592
+Vistara,12/02/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,01:15,05:57,4h 42m,1 stop,No info,10286
+SpiceJet,30/11/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,19:30,02:14,6h 44m,1 stop,No info,7125
+Air Asia,20/12/2023,Chennai,Delhi,SYNTHETIC_ROUTE,05:30,06:45,25h 15m,3 stops,No info,19303
+Jet Airways,24/09/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,19:45,06:54,11h 9m,2 stops,No info,16255
+Air Asia,12/07/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,08:00,09:16,1h 16m,non-stop,No info,3977
+IndiGo,15/06/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,13:00,21:40,8h 40m,1 stop,No info,7616
+Vistara,22/08/2023,Chennai,Bangalore,SYNTHETIC_ROUTE,11:30,17:49,6h 19m,1 stop,No info,12097
+Multiple carriers,02/07/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,16:30,18:01,1h 31m,non-stop,No info,4351
+Jet Airways,10/04/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,15:15,21:11,29h 56m,3 stops,No info,35835
+Multiple carriers,05/12/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,12:00,12:59,24h 59m,3 stops,No info,29856
+SpiceJet,15/03/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,09:15,14:35,5h 20m,1 stop,No info,7609
+GoAir,04/06/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,23:30,06:50,7h 20m,1 stop,No info,5627
+Multiple carriers,09/10/2023,Kolkata,New Delhi,SYNTHETIC_ROUTE,17:30,22:20,28h 50m,3 stops,No info,33613
+GoAir,01/09/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,11:15,02:03,14h 48m,2 stops,No info,12059
+Jet Airways,18/02/2023,Kolkata,Delhi,SYNTHETIC_ROUTE,00:15,03:10,2h 55m,non-stop,No info,4232
+Jet Airways,31/12/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,17:30,20:20,2h 50m,non-stop,No info,7606
+IndiGo,06/12/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,05:00,23:52,18h 52m,2 stops,No info,11788
+Jet Airways,23/06/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,02:45,19:54,17h 9m,2 stops,No info,22038
+Air Asia,10/11/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,08:45,07:58,23h 13m,3 stops,No info,17558
+Air Asia,28/03/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,03:15,10:22,7h 7m,1 stop,No info,7193
+Air Asia,21/07/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,23:00,04:08,5h 8m,1 stop,No info,7133
+Air India,04/01/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,23:30,02:47,27h 17m,3 stops,No info,23066
+Jet Airways,26/10/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,15:45,16:32,24h 47m,3 stops,No info,32203
+IndiGo,14/11/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,04:30,12:58,8h 28m,1 stop,No info,7471
+GoAir,21/10/2023,Mumbai,Kolkata,SYNTHETIC_ROUTE,20:30,06:04,9h 34m,1 stop,No info,6058
+Multiple carriers,08/04/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,07:00,23:27,16h 27m,2 stops,No info,21438
+Air India,19/06/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,15:30,20:21,28h 51m,3 stops,No info,24479
+SpiceJet,27/03/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,04:00,09:45,5h 45m,1 stop,No info,6947
+Multiple carriers,27/12/2023,Chennai,Hyderabad,SYNTHETIC_ROUTE,07:00,12:21,5h 21m,1 stop,No info,10299
+GoAir,10/10/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,04:45,17:15,12h 30m,2 stops,No info,10881
+Air India,27/06/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,16:15,02:58,10h 43m,2 stops,No info,11457
+Air India,18/03/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,16:15,22:55,6h 40m,1 stop,No info,8122
+Multiple carriers,21/01/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,22:30,02:42,4h 12m,1 stop,No info,10465
+Jet Airways,15/05/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,19:00,21:59,2h 59m,non-stop,No info,6577
+Air India,27/09/2023,Mumbai,Bangalore,SYNTHETIC_ROUTE,17:45,20:06,2h 21m,non-stop,No info,2293
+Jet Airways,15/04/2023,Mumbai,Cochin,SYNTHETIC_ROUTE,00:45,03:22,26h 37m,3 stops,No info,31436
+Air Asia,30/03/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,01:30,14:30,13h 0m,2 stops,No info,11373
+Air India,07/02/2023,Delhi,New Delhi,SYNTHETIC_ROUTE,07:15,07:41,24h 26m,3 stops,No info,20586
+Air Asia,07/04/2023,Bangalore,Delhi,SYNTHETIC_ROUTE,07:30,08:37,25h 7m,3 stops,No info,15757
+Jet Airways,16/06/2023,Kolkata,Bangalore,SYNTHETIC_ROUTE,05:30,05:51,24h 21m,3 stops,No info,30946
+Jet Airways,02/02/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,02:00,07:41,29h 41m,3 stops,No info,33990
+Air India,29/06/2023,Chennai,Kolkata,SYNTHETIC_ROUTE,16:45,18:12,1h 27m,non-stop,No info,3179
+GoAir,24/08/2023,Mumbai,Delhi,SYNTHETIC_ROUTE,21:15,11:30,14h 15m,2 stops,No info,11620
+IndiGo,07/03/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,19:45,21:56,2h 11m,non-stop,No info,4578
+IndiGo,24/05/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,06:15,00:04,17h 49m,2 stops,No info,14572
+SpiceJet,07/06/2023,Kolkata,Cochin,SYNTHETIC_ROUTE,03:00,06:23,3h 23m,1 stop,No info,3611
+Jet Airways,11/07/2023,Kolkata,Hyderabad,SYNTHETIC_ROUTE,11:15,06:29,19h 14m,2 stops,No info,21929
+Jet Airways,13/08/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,15:45,13:18,21h 33m,3 stops,No info,28238
+IndiGo,05/04/2023,Chennai,New Delhi,SYNTHETIC_ROUTE,15:00,16:15,1h 15m,non-stop,No info,4432
+SpiceJet,27/03/2023,Delhi,Kolkata,SYNTHETIC_ROUTE,20:15,22:46,2h 31m,non-stop,No info,3190
+Multiple carriers,21/02/2023,Mumbai,Hyderabad,SYNTHETIC_ROUTE,15:00,03:54,12h 54m,2 stops,No info,16776
+Multiple carriers,30/12/2023,Delhi,Cochin,SYNTHETIC_ROUTE,00:45,03:20,26h 35m,3 stops,No info,30644
+Air Asia,11/02/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,00:00,10:03,10h 3m,2 stops,No info,7902
+Air Asia,24/10/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,04:45,10:58,6h 13m,1 stop,No info,6624
+Vistara,26/05/2023,Chennai,Delhi,SYNTHETIC_ROUTE,18:15,06:32,12h 17m,2 stops,No info,17117
+Air Asia,12/06/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,14:30,17:04,2h 34m,non-stop,No info,2543
+GoAir,25/03/2023,Bangalore,Hyderabad,SYNTHETIC_ROUTE,01:00,22:52,21h 52m,3 stops,No info,17988
+Jet Airways,04/01/2023,Bangalore,New Delhi,SYNTHETIC_ROUTE,21:00,10:11,13h 11m,2 stops,No info,18677
+Vistara,08/11/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,14:30,01:42,11h 12m,2 stops,No info,15448
+Vistara,30/04/2023,Delhi,Bangalore,SYNTHETIC_ROUTE,16:45,00:06,7h 21m,1 stop,No info,10406
+SpiceJet,01/07/2023,Delhi,Hyderabad,SYNTHETIC_ROUTE,20:45,22:02,1h 17m,non-stop,No info,4125
+Jet Airways,11/12/2023,Bangalore,Cochin,SYNTHETIC_ROUTE,12:45,17:46,5h 1m,1 stop,No info,9273
+GoAir,10/07/2023,Bangalore,Kolkata,SYNTHETIC_ROUTE,20:30,05:22,8h 52m,1 stop,No info,9363

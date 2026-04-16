@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<section class="hero-section text-center d-flex align-items-center">
+    <div class="container hero-container position-relative z-1">
+        <h1 class="display-3 fw-bold mb-4">
+            Predict Flight Prices with <br> <span class="text-gradient">Machine Learning</span>
+        </h1>
+        <p class="lead mb-5 hero-subtitle">
+            Upload your flight dataset, analyze hidden pricing trends, and accurately estimate ticket costs using our state-of-the-art Regression Pipeline.
+        </p>
+        <div class="d-flex justify-content-center gap-3">
+            <a href="{{ url_for('upload') }}" class="btn btn-primary btn-lg px-5 py-3 rounded-pill btn-glow">Get Started</a>
+            <a href="{{ url_for('predict') }}" class="btn btn-outline-light btn-lg px-5 py-3 rounded-pill glass-btn">Try Prediction</a>
+        </div>
+    </div>
+    
+    <!-- Decorative Blur Orbs -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+</section>
+{% endblock %}
